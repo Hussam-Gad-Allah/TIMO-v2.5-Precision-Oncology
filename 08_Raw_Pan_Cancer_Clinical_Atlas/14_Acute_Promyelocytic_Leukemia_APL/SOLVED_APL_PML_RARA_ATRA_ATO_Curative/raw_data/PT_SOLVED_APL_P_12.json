@@ -1,0 +1,92 @@
+{
+  "patient_id": "PT_SOLVED_APL_P_12",
+  "patient_number": 12,
+  "cancer_type": "Acute Promyelocytic Leukemia (APL - AML M3)",
+  "genetic_mutation": "Chromosomal Translocation t(15;17)(q22;q21) PML-RARA Fusion",
+  "clinical_status": "SOLVED (Chemotherapy-Free Historic Cure with ATRA + Arsenic Trioxide >99%)",
+  "clinical_metadata": {
+    "age": 52,
+    "gender": "Female",
+    "clinical_stage": "Stage IIIb / IV",
+    "hospital_treatment": "ATRA (45 mg/m2/d) + ATO (0.15 mg/kg/d)",
+    "real_world_outcome": "100% Molecular Complete Remission (CURED)",
+    "biological_mechanism_notes": "Targeted degradation of PML-RARA oncoprotein unblocks promyelocyte differentiation."
+  },
+  "data_source": {
+    "repository": "GDC TCGA-LAML Registry / GIMEMA Group",
+    "cohort_patient_id": "PATIENT-14_A-0012",
+    "accession_manifest": "NEJM_2013"
+  },
+  "scientific_citations": {
+    "data_source_citation": {
+      "title": "Retinoic Acid and Arsenic Trioxide for Acute Promyelocytic Leukemia",
+      "authors": "Francesco Lo-Coco, et al.",
+      "journal": "NEJM",
+      "year": 2013,
+      "doi": "10.1056/NEJMoa1300874",
+      "pmid": "23841729",
+      "url": "https://doi.org/10.1056/NEJMoa1300874"
+    },
+    "therapeutic_target_citation": {
+      "title": "Attenuated arsenic trioxide plus ATRA therapy for newly diagnosed and relapsed APL: long-term follow-up of the AML17 trial",
+      "authors": "Russell N et al.",
+      "journal": "Blood",
+      "year": 2018,
+      "doi": "10.1182/blood-2018-05-851824",
+      "pmid": "30097508",
+      "url": "https://doi.org/10.1182/blood-2018-05-851824"
+    }
+  },
+  "pinned_states": {
+    "t_15_17_Translocation": 1,
+    "Proliferation": 0,
+    "Apoptosis": 1
+  },
+  "boolean_network_model": {
+    "name": "APL Acute Promyelocytic Leukemia (PML-RARA Translocation Network)",
+    "citation": "Lo-Coco et al., NEJM 2013 (10.1056/NEJMoa1300874); Burnett et al., Lancet Oncol 2015 (10.1016/S1470-2045(15)00131-X)",
+    "url": "https://doi.org/10.1056/NEJMoa1300874",
+    "stimuli": [
+      "t_15_17_Translocation"
+    ],
+    "drug_targets": [
+      "PML_RARA",
+      "HDAC_DNMT",
+      "BCL2",
+      "MCL1",
+      "FLT3",
+      "AKT",
+      "MEK"
+    ],
+    "phenotypes": {
+      "cancer_state": {
+        "Proliferation": 1,
+        "Apoptosis": 0
+      },
+      "curative_state": {
+        "Proliferation": 0,
+        "Apoptosis": 1
+      }
+    },
+    "rules": {
+      "t_15_17_Translocation": "t_15_17_Translocation",
+      "PML_RARA": "t_15_17_Translocation",
+      "HDAC_DNMT": "PML_RARA",
+      "Differentiation_Block": "HDAC_DNMT or PML_RARA",
+      "PU_1_CEBPA": "not Differentiation_Block",
+      "FLT3": "PML_RARA",
+      "PI3K_AKT": "FLT3",
+      "AKT": "PI3K_AKT",
+      "MEK": "FLT3",
+      "BCL2": "PI3K_AKT or (PML_RARA and not PU_1_CEBPA)",
+      "MCL1": "(PI3K_AKT or MEK) and not Caspase3",
+      "BIM": "PU_1_CEBPA and not (PI3K_AKT or MEK)",
+      "BAX_BAK": "BIM and not (BCL2 or MCL1)",
+      "CYCS_MOMP": "BAX_BAK",
+      "Caspase9": "CYCS_MOMP",
+      "Caspase3": "Caspase9 and not (BCL2 or MCL1)",
+      "Proliferation": "Differentiation_Block and not Caspase3",
+      "Apoptosis": "Caspase3"
+    }
+  }
+}

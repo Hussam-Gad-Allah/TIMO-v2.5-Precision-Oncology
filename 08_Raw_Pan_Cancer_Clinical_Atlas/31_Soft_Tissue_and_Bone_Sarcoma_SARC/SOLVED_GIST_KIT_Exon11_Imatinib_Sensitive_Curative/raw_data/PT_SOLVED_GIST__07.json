@@ -1,0 +1,123 @@
+{
+  "patient_id": "PT_SOLVED_GIST__07",
+  "patient_number": 7,
+  "cancer_type": "Gastrointestinal Stromal Tumor (GIST / Sarcoma)",
+  "genetic_mutation": "KIT Exon 11 In-Frame Deletion (Juxtamembrane Domain)",
+  "clinical_status": "SOLVED (FDA-Approved Targeted Kinase Inhibitor Imatinib Standard)",
+  "clinical_metadata": {
+    "age": 70,
+    "gender": "Male",
+    "clinical_stage": "Stage IIIb / IV",
+    "hospital_treatment": "Imatinib (400 mg once daily)",
+    "real_world_outcome": "Objective Response (ORR 82%), Sustained Long-Term Remission",
+    "biological_mechanism_notes": "Inhibition of KIT autophosphorylation halts downstream proliferation and induces apoptosis."
+  },
+  "data_source": {
+    "repository": "B2222 Trial Cohort / TCGA-SARC",
+    "cohort_patient_id": "PATIENT-31_S-0007",
+    "accession_manifest": "Cell_2017"
+  },
+  "scientific_citations": {
+    "data_source_citation": {
+      "title": "Comprehensive and Integrated Genomic Characterization of Adult Soft Tissue Sarcomas",
+      "authors": "TCGA Network",
+      "journal": "Cell",
+      "year": 2017,
+      "doi": "10.1016/j.cell.2017.10.014",
+      "pmid": "29100075",
+      "url": "https://doi.org/10.1016/j.cell.2017.10.014"
+    },
+    "therapeutic_target_citation": {
+      "title": "Efficacy and Safety of Imatinib Mesylate in Advanced GIST",
+      "authors": "George D. Demetri, et al.",
+      "journal": "NEJM",
+      "year": 2002,
+      "doi": "10.1056/NEJMoa020461",
+      "pmid": "12181401",
+      "url": "https://doi.org/10.1056/NEJMoa020461"
+    }
+  },
+  "pinned_states": {
+    "Chemo_DNA_damage": 1,
+    "Proliferation": 0,
+    "Apoptosis": 1
+  },
+  "boolean_network_model": {
+    "name": "Soft Tissue Sarcoma & GIST (SARC)",
+    "citation": "TCGA-SARC (Cell 2017, 171:562-575); Demetri et al. (2002) NEJM (Imatinib in GIST); Tap et al. (2016) Lancet (Doxorubicin + Olaratumab)",
+    "url": "https://doi.org/10.1016/j.cell.2017.10.014",
+    "stimuli": [
+      "PDGF_stim",
+      "Chemo_DNA_damage",
+      "KIT_mut",
+      "PDGFRA_mut",
+      "MDM2_amp",
+      "CDK4_amp",
+      "TP53_mut",
+      "RB1_loss"
+    ],
+    "drug_targets": [
+      "cKIT",
+      "PDGFR",
+      "MEK",
+      "ERK",
+      "PI3K",
+      "AKT",
+      "mTOR",
+      "MDM2",
+      "CDK4_6",
+      "STAT3",
+      "NFkB",
+      "MCL1",
+      "BCL2",
+      "BCLxL",
+      "XIAP"
+    ],
+    "phenotypes": {
+      "cancer_state": {
+        "Proliferation": 1,
+        "Apoptosis": 0
+      },
+      "curative_state": {
+        "Proliferation": 0,
+        "Apoptosis": 1
+      }
+    },
+    "rules": {
+      "PDGF_stim": "PDGF_stim",
+      "Chemo_DNA_damage": "Chemo_DNA_damage",
+      "KIT_mut": "KIT_mut",
+      "PDGFRA_mut": "PDGFRA_mut",
+      "MDM2_amp": "MDM2_amp",
+      "CDK4_amp": "CDK4_amp",
+      "TP53_mut": "TP53_mut",
+      "RB1_loss": "RB1_loss",
+      "cKIT": "KIT_mut",
+      "PDGFR": "PDGFRA_mut  or  PDGF_stim",
+      "RAS": "cKIT  or  PDGFR",
+      "MEK": "RAS",
+      "ERK": "MEK",
+      "PI3K": "cKIT  or  PDGFR",
+      "AKT": "PI3K",
+      "mTOR": "AKT",
+      "STAT3": "cKIT  or  ERK",
+      "NFkB": "AKT  or  Chemo_DNA_damage",
+      "CDK4_6": "CDK4_amp",
+      "MDM2": "MDM2_amp  or  AKT",
+      "ATM_ATR": "Chemo_DNA_damage",
+      "P53": "ATM_ATR  and  not MDM2  and  not TP53_mut",
+      "BCL2": "(NFkB  or  STAT3)  and  not BAX",
+      "BCLxL": "(NFkB  or  STAT3  or  ERK)  and  not BAX",
+      "MCL1": "(AKT  or  ERK  or  STAT3)  and  not BAX",
+      "XIAP": "AKT  and  not SMAC",
+      "BAX": "(P53  or  not BCL2  or  not BCLxL)  and  not MCL1",
+      "CytoC": "BAX",
+      "SMAC": "BAX",
+      "Caspase9": "CytoC  and  not XIAP",
+      "Caspase8": "Chemo_DNA_damage",
+      "Caspase3": "(Caspase9  or  Caspase8)  and  not XIAP",
+      "Apoptosis": "Caspase3",
+      "Proliferation": "(ERK  or  AKT  or  CDK4_6)  and  not Apoptosis"
+    }
+  }
+}

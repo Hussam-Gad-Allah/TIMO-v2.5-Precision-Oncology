@@ -1,0 +1,31 @@
+
+[Live Verification Solve] Running TIMO-v2.5 (Track 4b) on PT_UNRESOLVED_A_01.cnf (seed=42)...
+[FlyOncologySolver] Loading connectome graph from: E:\Research II - PhD\TIMO_v2_Precision_Oncology\04_Connectome_and_Cancer_Benchmarks\connectome_tensor\graph_core.pt...
+[FlyOncologySolver] Connectome: N=23,214 | Sensory ORNs=2,281 | Motor=1,411
+======================================================================
+Virtual Fly SNN Engine | Prospective Unsolved & Orphan Cancers Discovery Cohort (12 Refractory Lineages)
+Variables: 52 | Clauses: 132 | Pinned Locked: 4
+[Step      5] New best unsat: 20 unsatisfied clauses
+[Step      8] New best unsat: 16 unsatisfied clauses
+[Step      9] New best unsat: 15 unsatisfied clauses
+
+[Step    30] In-Loop Validation Candidate: ['PIM'] (unsat: 15)
+    --> Calling Coupled Dual-Cell Simulator (Cancer Eradication + Normal Tissue 0.0% Toxicity, 2000 trajectories)...
+    [-] CLOSED-LOOP REJECTION: Ineffective in asynchronous dynamics (REJECTED_INEFFECTIVE_OR_UNSTABLE, clean=100.0%, noisy=95.05%)
+    [-] Safe candidate repelled cleanly (Triplets kept open). unsat refreshed to 15.
+
+[Step    129] New best unsat: 13 unsatisfied clauses
+[Step    136] New best unsat: 12 unsatisfied clauses
+
+[Step   150] In-Loop Validation Candidate: ['FLT3'] (unsat: 12)
+    --> Calling Coupled Dual-Cell Simulator (Cancer Eradication + Normal Tissue 0.0% Toxicity, 2000 trajectories)...
+    [-] CLOSED-LOOP REJECTION: Ineffective in asynchronous dynamics (REJECTED_INEFFECTIVE_OR_UNSTABLE, clean=100.0%, noisy=95.3%)
+    [-] Safe candidate repelled cleanly (Triplets kept open). unsat refreshed to 13.
+
+
+[Step   180] In-Loop Validation Candidate: ['BCL2', 'PIM'] (unsat: 13)
+    --> Calling Coupled Dual-Cell Simulator (Cancer Eradication + Normal Tissue 0.0% Toxicity, 2000 trajectories)...
+    [+] SUCCESS! Verification PASSED (98.05% CLINICAL REMISSION (0.0% Toxicity) | TIER_1_DURABLE_INDUCTION_DOUBLET (85.0% Immunity))
+    [+] Discovered Curative Target(s): ['BCL2', 'PIM']
+
+  Result: status=biomedical_verified | drugs=['BCL2', 'PIM'] | noisy_kill=98.05% | normal_tox=0.0% | steps=180

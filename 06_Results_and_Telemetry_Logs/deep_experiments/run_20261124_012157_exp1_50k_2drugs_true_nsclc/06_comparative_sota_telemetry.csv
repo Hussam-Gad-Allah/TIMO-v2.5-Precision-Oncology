@@ -1,0 +1,2 @@
+benchmark,algorithm,seed,status,cancer_kill_clean_pct,cancer_kill_noisy_pct,normal_toxicity_pct,therapeutic_index,discovered_drugs,drug_count,steps_to_solution,total_steps,wall_clock_seconds,cpu_percent,ram_rss_mb,ram_peak_mb,blocking_clauses_count,noise_percent,clinical_safety_verdict
+Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network,TIMO-v2_Fly_SNN,42,biomedical_verified,100.0,96.42,0.0,9999.0,BCL2+KRAS,2,19890,19890,232.81,0.0,1246.51,1248.57,32,10.0,VERIFIED_GOLDEN_SELECTIVE_CURE

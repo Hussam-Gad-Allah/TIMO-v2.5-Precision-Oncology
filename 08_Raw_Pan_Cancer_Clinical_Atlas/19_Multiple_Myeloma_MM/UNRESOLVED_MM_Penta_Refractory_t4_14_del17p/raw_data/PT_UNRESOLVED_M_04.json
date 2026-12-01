@@ -1,0 +1,117 @@
+{
+  "patient_id": "PT_UNRESOLVED_M_04",
+  "patient_number": 4,
+  "cancer_type": "Multiple Myeloma (Penta-Drug Refractory High Risk)",
+  "genetic_mutation": "Translocation t(4;14)(p16;q32) + del(17p) TP53 Biallelic Loss",
+  "clinical_status": "UNRESOLVED (Refractory to CD38, IMiDs, and Proteasome Inhibitors)",
+  "clinical_metadata": {
+    "age": 58,
+    "gender": "Female",
+    "clinical_stage": "Stage IV Metastatic",
+    "hospital_treatment": "Selinexor + Belantamab mafodotin",
+    "real_world_outcome": "Extramedullary Plasmacytomas, Hypercalcemia (Death at 4.1 mos)",
+    "biological_mechanism_notes": "Biallelic loss of TP53 coupled with FGFR3/MMSET overexpression disables all pro-apoptotic cascades."
+  },
+  "data_source": {
+    "repository": "MAMMOTH Study Cohort / CoMMpass",
+    "cohort_patient_id": "PATIENT-19_M-0004",
+    "accession_manifest": "Clin Cancer Res_2019"
+  },
+  "scientific_citations": {
+    "data_source_citation": {
+      "title": "Overall survival of patients with triple-class refractory multiple myeloma treated with selinexor plus dexamethasone vs standard of care in MAMMOTH",
+      "authors": "Cornell R et al.",
+      "journal": "American journal of hematology",
+      "year": 2021,
+      "doi": "10.1002/ajh.26010",
+      "pmid": "32974944",
+      "url": "https://doi.org/10.1002/ajh.26010"
+    },
+    "therapeutic_target_citation": {
+      "title": "European Myeloma Network Consensus Statement on Functional High-Risk Multiple Myeloma",
+      "authors": "Lim SL et al.",
+      "journal": "American journal of hematology",
+      "year": 2025,
+      "doi": "10.1002/ajh.70070",
+      "pmid": "40926508",
+      "url": "https://doi.org/10.1002/ajh.70070"
+    }
+  },
+  "pinned_states": {
+    "Chemo_DNA_damage": 1,
+    "Proliferation": 0,
+    "Apoptosis": 1
+  },
+  "boolean_network_model": {
+    "name": "Multiple Myeloma (MM)",
+    "citation": "Dimopoulos et al. (2016) NEJM (POLLUX - Daratumumab); San Miguel et al. (2008) NEJM (VISTA - Bortezomib); Kumar et al. (2017) Lancet Oncol",
+    "url": "https://doi.org/10.1056/NEJMoa1607751",
+    "stimuli": [
+      "IL6_stim",
+      "Chemo_DNA_damage",
+      "T_11_14",
+      "DEL17P",
+      "T_4_14_MMSET",
+      "MYC_transloc",
+      "KRAS_mut",
+      "NRAS_mut"
+    ],
+    "drug_targets": [
+      "Proteasome",
+      "CD38",
+      "MEK",
+      "ERK",
+      "PI3K",
+      "AKT",
+      "mTOR",
+      "STAT3",
+      "NFkB",
+      "MCL1",
+      "BCL2",
+      "BCLxL",
+      "XIAP"
+    ],
+    "phenotypes": {
+      "cancer_state": {
+        "Proliferation": 1,
+        "Apoptosis": 0
+      },
+      "curative_state": {
+        "Proliferation": 0,
+        "Apoptosis": 1
+      }
+    },
+    "rules": {
+      "IL6_stim": "IL6_stim",
+      "Chemo_DNA_damage": "Chemo_DNA_damage",
+      "T_11_14": "T_11_14",
+      "DEL17P": "DEL17P",
+      "T_4_14_MMSET": "T_4_14_MMSET",
+      "MYC_transloc": "MYC_transloc",
+      "KRAS_mut": "KRAS_mut",
+      "NRAS_mut": "NRAS_mut",
+      "RAS": "KRAS_mut  or  NRAS_mut",
+      "MEK": "RAS",
+      "ERK": "MEK",
+      "PI3K": "IL6_stim  or  RAS",
+      "AKT": "PI3K",
+      "mTOR": "AKT",
+      "STAT3": "IL6_stim",
+      "NFkB": "AKT  or  Chemo_DNA_damage",
+      "ATM_ATR": "Chemo_DNA_damage",
+      "P53": "ATM_ATR  and  not DEL17P",
+      "BCL2": "(T_11_14  or  NFkB)  and  not BAX",
+      "BCLxL": "(NFkB  or  STAT3)  and  not BAX",
+      "MCL1": "(AKT  or  STAT3  or  IL6_stim)  and  not BAX",
+      "XIAP": "AKT  and  not SMAC",
+      "BAX": "(P53  or  not BCL2  or  not BCLxL)  and  not MCL1",
+      "CytoC": "BAX",
+      "SMAC": "BAX",
+      "Caspase9": "CytoC  and  not XIAP",
+      "Caspase8": "Chemo_DNA_damage",
+      "Caspase3": "(Caspase9  or  Caspase8)  and  not XIAP",
+      "Apoptosis": "Caspase3",
+      "Proliferation": "(MYC_transloc  or  AKT  or  STAT3)  and  not Apoptosis"
+    }
+  }
+}

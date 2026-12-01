@@ -1,0 +1,95 @@
+{
+  "patient_id": "PT_UNRESOLVED_A_07",
+  "patient_number": 7,
+  "cancer_type": "Acute Myeloid Leukemia (AML - Poor Prognosis Subtype)",
+  "genetic_mutation": "FLT3-ITD High Allelic Ratio + Secondary F691L Gatekeeper",
+  "clinical_status": "UNRESOLVED (Relapsed/Refractory Post-Gilteritinib TKI Failure)",
+  "clinical_metadata": {
+    "age": 70,
+    "gender": "Male",
+    "clinical_stage": "Stage IV Metastatic",
+    "hospital_treatment": "Gilteritinib (120 mg daily) salvage",
+    "real_world_outcome": "Leukemic Blast Surge at 4.2 mos (Death at 7.1 mos)",
+    "biological_mechanism_notes": "F691L steric clash with Gilteritinib coupled with RAS bypass signaling."
+  },
+  "data_source": {
+    "repository": "Beat AML Waves 1-4 / ADMIRAL Trial",
+    "cohort_patient_id": "PATIENT-15_A-0007",
+    "accession_manifest": "Nature_2018"
+  },
+  "scientific_citations": {
+    "data_source_citation": {
+      "title": "Functional Genomic Landscape of Acute Myeloid Leukemia",
+      "authors": "Jeffrey W. Tyner, et al.",
+      "journal": "Nature",
+      "year": 2018,
+      "doi": "10.1038/s41586-018-0623-z",
+      "pmid": "30333627",
+      "url": "https://doi.org/10.1038/s41586-018-0623-z"
+    },
+    "therapeutic_target_citation": {
+      "title": "Gilteritinib in Relapsed or Refractory FLT3-Mutated AML",
+      "authors": "Alexander E. Perl, et al.",
+      "journal": "NEJM",
+      "year": 2019,
+      "doi": "10.1056/NEJMoa1902688",
+      "pmid": "31664195",
+      "url": "https://doi.org/10.1056/NEJMoa1902688"
+    }
+  },
+  "pinned_states": {
+    "FLT3_ITD": 1,
+    "Microenv": 1,
+    "Proliferation": 0,
+    "Apoptosis": 1
+  },
+  "boolean_network_model": {
+    "name": "AML FLT3-ITD Patient-Specific Drug Resistance Network",
+    "citation": "Palma et al. (2021) J. Pers. Med. 11(2):117",
+    "url": "https://raw.githubusercontent.com/colomoto/colomoto-models/master/models/AML_Palma2021.bnet",
+    "stimuli": [
+      "FLT3_ITD",
+      "Microenv",
+      "NPM1_mut",
+      "DNMT3A_mut"
+    ],
+    "drug_targets": [
+      "FLT3",
+      "PI3K_AKT",
+      "PIM",
+      "MAPK",
+      "BCL2",
+      "MCL1",
+      "STAT5"
+    ],
+    "phenotypes": {
+      "cancer_state": {
+        "Proliferation": 1,
+        "Apoptosis": 0
+      },
+      "curative_state": {
+        "Proliferation": 0,
+        "Apoptosis": 1
+      }
+    },
+    "rules": {
+      "FLT3_ITD": "FLT3_ITD",
+      "Microenv": "Microenv",
+      "NPM1_mut": "NPM1_mut",
+      "DNMT3A_mut": "DNMT3A_mut",
+      "FLT3": "FLT3_ITD",
+      "STAT5": "FLT3  and   not P53",
+      "PI3K_AKT": "FLT3  or  Microenv",
+      "PIM": "STAT5  or  FLT3",
+      "MAPK": "FLT3",
+      "MYC": "MAPK  or  STAT5  or  PIM",
+      "BCL2": "(STAT5  or  PI3K_AKT  or  NPM1_mut)  and   not P53",
+      "MCL1": "(PI3K_AKT  or  PIM  or  STAT5)  and   not BAX_BAK",
+      "MDM2": "PI3K_AKT  and   not P53",
+      "P53": " not DNMT3A_mut  and   not MDM2  and   not BCL2",
+      "BAX_BAK": "(P53  or   not BCL2)  and   not MCL1",
+      "Proliferation": "(MYC  or  STAT5  or  PI3K_AKT)  and   not Apoptosis",
+      "Apoptosis": "BAX_BAK  and   not BCL2  and   not MCL1"
+    }
+  }
+}

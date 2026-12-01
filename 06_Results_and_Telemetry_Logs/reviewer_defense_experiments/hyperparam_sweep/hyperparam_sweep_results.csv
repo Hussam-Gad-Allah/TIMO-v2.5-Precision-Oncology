@@ -1,0 +1,22 @@
+config,subtype,patient_id,gaba_gain,gaba_decay,weight_interval,escalation_step,status,steps_taken,elapsed_s,active_drugs,drug_count,clean_kill,noisy_kill,normal_tox
+baseline_default,NSCLC_T790M,PT_UNRESOLVED_N_01,0.6,0.998,300,20000,biomedical_verified,23340,88.45,BCL2 + EGFR,2,100.0,96.32,0.0
+baseline_default,CML_T315I,PT_UNRESOLVED_C_01,0.6,0.998,300,20000,biomedical_verified,52200,180.71,AKT + RAF + STAT5,3,100.0,99.94,0.0
+baseline_default,Medullo_MYC,PT_UNRESOLVED_M_01,0.6,0.998,300,20000,biomedical_verified,20820,84.44,AKT + ERK + MEK,3,100.0,99.98,0.0
+gaba_low_0.3,NSCLC_T790M,PT_UNRESOLVED_N_01,0.3,0.995,300,20000,biomedical_verified,120,5.31,BCL2 + EGFR,2,100.0,96.08,0.0
+gaba_low_0.3,CML_T315I,PT_UNRESOLVED_C_01,0.3,0.995,300,20000,biomedical_verified,57570,209.64,AKT + RAF + STAT5,3,100.0,99.98,0.0
+gaba_low_0.3,Medullo_MYC,PT_UNRESOLVED_M_01,0.3,0.995,300,20000,biomedical_verified,24960,105.2,AKT + BCL2 + MEK,3,100.0,99.96,0.0
+gaba_high_1.0,NSCLC_T790M,PT_UNRESOLVED_N_01,1.0,0.999,300,20000,biomedical_verified,17580,71.15,BCL2 + EGFR,2,100.0,96.82,0.0
+gaba_high_1.0,CML_T315I,PT_UNRESOLVED_C_01,1.0,0.999,300,20000,biomedical_verified,43920,145.71,AKT + ERK + STAT5,3,100.0,100.0,0.0
+gaba_high_1.0,Medullo_MYC,PT_UNRESOLVED_M_01,1.0,0.999,300,20000,biomedical_verified,28800,116.17,AKT + CDK4 + ERK,3,100.0,100.0,0.0
+weight_fast_150,NSCLC_T790M,PT_UNRESOLVED_N_01,0.6,0.998,150,20000,biomedical_verified,18810,79.48,BCL2 + EGFR,2,100.0,96.04,0.0
+weight_fast_150,CML_T315I,PT_UNRESOLVED_C_01,0.6,0.998,150,20000,biomedical_verified,36750,134.82,MEK + PI3K + STAT5,3,100.0,99.92,0.0
+weight_fast_150,Medullo_MYC,PT_UNRESOLVED_M_01,0.6,0.998,150,20000,biomedical_verified,23400,96.76,AKT + EGFR + MEK,3,100.0,100.0,0.0
+weight_slow_600,NSCLC_T790M,PT_UNRESOLVED_N_01,0.6,0.998,600,20000,biomedical_verified,35910,132.56,BCL2 + EGFR,2,100.0,96.02,0.0
+weight_slow_600,CML_T315I,PT_UNRESOLVED_C_01,0.6,0.998,600,20000,biomedical_verified,24270,83.74,AKT + MEK + STAT5,3,100.0,99.94,0.0
+weight_slow_600,Medullo_MYC,PT_UNRESOLVED_M_01,0.6,0.998,600,20000,biomedical_verified,21210,81.78,AKT + ERK + MEK,3,100.0,99.98,0.0
+esc_early_10k,NSCLC_T790M,PT_UNRESOLVED_N_01,0.6,0.998,300,10000,biomedical_verified,20610,76.69,BCL2 + EGFR + mTOR,3,100.0,96.06,0.0
+esc_early_10k,CML_T315I,PT_UNRESOLVED_C_01,0.6,0.998,300,10000,biomedical_verified,33660,110.3,AKT + RAF + STAT5,3,100.0,99.96,0.0
+esc_early_10k,Medullo_MYC,PT_UNRESOLVED_M_01,0.6,0.998,300,10000,biomedical_verified,18330,65.53,AKT + ERK,2,100.0,100.0,0.0
+esc_late_30k,NSCLC_T790M,PT_UNRESOLVED_N_01,0.6,0.998,300,30000,biomedical_verified,27990,90.84,BCL2 + EGFR,2,100.0,96.3,0.0
+esc_late_30k,CML_T315I,PT_UNRESOLVED_C_01,0.6,0.998,300,30000,biomedical_verified,57480,160.97,BCR_ABL1 + PI3K + STAT5,3,100.0,99.72,0.0
+esc_late_30k,Medullo_MYC,PT_UNRESOLVED_M_01,0.6,0.998,300,30000,biomedical_verified,30870,102.85,CDK4 + EGFR + MET,3,100.0,99.1,0.0

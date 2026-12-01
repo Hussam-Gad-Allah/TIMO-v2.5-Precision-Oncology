@@ -1,0 +1,126 @@
+{
+  "patient_id": "PT_SOLVED_PDAC__15",
+  "patient_number": 15,
+  "cancer_type": "Pancreatic Ductal Adenocarcinoma (PDAC)",
+  "genetic_mutation": "Germline BRCA1/2 Pathogenic Variant (HR-Deficient)",
+  "clinical_status": "SOLVED (FDA-Approved Maintenance Olaparib PARP Inhibitor)",
+  "clinical_metadata": {
+    "age": 64,
+    "gender": "Male",
+    "clinical_stage": "Stage IIIb / IV",
+    "hospital_treatment": "Platinum induction followed by Olaparib (300 mg bid)",
+    "real_world_outcome": "PFS Doubling (7.4 vs 3.8 mos), Sustained Remission",
+    "biological_mechanism_notes": "PARP trapping creates catastrophic replication fork collapse in HRD cells."
+  },
+  "data_source": {
+    "repository": "POLO Trial Cohort / TCGA-PAAD",
+    "cohort_patient_id": "PATIENT-03_P-0015",
+    "accession_manifest": "NEJM_2019"
+  },
+  "scientific_citations": {
+    "data_source_citation": {
+      "title": "Maintenance Olaparib for Germline BRCA-Mutated Metastatic Pancreatic Cancer",
+      "authors": "Talia Golan, et al.",
+      "journal": "NEJM",
+      "year": 2019,
+      "doi": "10.1056/NEJMoa1903387",
+      "pmid": "31157963",
+      "url": "https://doi.org/10.1056/NEJMoa1903387"
+    },
+    "therapeutic_target_citation": {
+      "title": "Maintenance Olaparib for Metastatic Pancreatic Cancer. Reply",
+      "authors": "Golan T et al.",
+      "journal": "The New England journal of medicine",
+      "year": 2019,
+      "doi": "10.1056/NEJMc1911185",
+      "pmid": "31597029",
+      "url": "https://doi.org/10.1056/NEJMc1911185"
+    }
+  },
+  "pinned_states": {
+    "Chemo_DNA_damage": 1,
+    "KRAS_mut": 1,
+    "Proliferation": 0,
+    "Apoptosis": 1
+  },
+  "boolean_network_model": {
+    "name": "Pancreatic Ductal Adenocarcinoma (PDAC) KRAS-G12D Survival Network",
+    "citation": "Eduati et al. (2020) Mol. Syst. Biol. 16:e8664; Briones-Andrade et al. (2024) R. Soc. Open Sci.",
+    "url": "https://doi.org/10.15252/msb.20188664",
+    "stimuli": [
+      "KRAS_mut",
+      "P53_mut",
+      "EGFR_stim",
+      "TGFB_stim",
+      "Hypoxia_stim",
+      "TNF_stim"
+    ],
+    "drug_targets": [
+      "KRAS",
+      "BRAF",
+      "MEK",
+      "ERK",
+      "PI3K",
+      "AKT",
+      "mTOR",
+      "EGFR",
+      "SRC",
+      "NFkB",
+      "STAT3",
+      "MCL1",
+      "BCLxL",
+      "BCL2",
+      "XIAP"
+    ],
+    "phenotypes": {
+      "cancer_state": {
+        "Proliferation": 1,
+        "Apoptosis": 0
+      },
+      "curative_state": {
+        "Proliferation": 0,
+        "Apoptosis": 1
+      }
+    },
+    "rules": {
+      "KRAS_mut": "KRAS_mut",
+      "EGFR_stim": "EGFR_stim",
+      "TGFB_stim": "TGFB_stim",
+      "Hypoxia_stim": "Hypoxia_stim",
+      "TNF_stim": "TNF_stim",
+      "P53_mut": "P53_mut",
+      "EGFR": "EGFR_stim  or  ERK",
+      "KRAS": "KRAS_mut  or  EGFR",
+      "BRAF": "KRAS",
+      "MEK": "BRAF",
+      "ERK": "MEK",
+      "PI3K": "KRAS  or  EGFR",
+      "AKT": "PI3K  and   not PTEN",
+      "PTEN": "P53  and   not Hypoxia_stim",
+      "mTOR": "AKT  and   not AMPK",
+      "AMPK": "Hypoxia_stim  and   not AKT",
+      "NFkB": "AKT  or  TNF_stim  or  ERK",
+      "STAT3": "SRC  or  IL6",
+      "IL6": "NFkB",
+      "SRC": "EGFR",
+      "MYC": "ERK  or  AKT  or  STAT3",
+      "HIF1A": "Hypoxia_stim  or  mTOR",
+      "MDM2": "AKT  or  NFkB",
+      "P53": " not MDM2  and   not P53_mut",
+      "MCL1": "(STAT3  or  NFkB  or  ERK)  and   not BAX_BAK",
+      "BCLxL": "(NFkB  or  STAT3  or  AKT)  and   not BAX_BAK",
+      "BCL2": "(NFkB  or  STAT3)  and   not BAX_BAK",
+      "XIAP": "(NFkB  or  AKT)  and   not SMAC",
+      "SMAC": "BAX_BAK",
+      "BAX_BAK": "(P53  or   not BCL2  or   not BCLxL)  and   not MCL1",
+      "CytoC": "BAX_BAK",
+      "Caspase9": "CytoC  and   not XIAP",
+      "Caspase8": "TNF_stim  and   not cFLIP",
+      "cFLIP": "NFkB",
+      "Caspase3": "(Caspase9  or  Caspase8)  and   not XIAP",
+      "Apoptosis": "Caspase3",
+      "CyclinD": "MYC  or  ERK  or  AKT",
+      "Proliferation": "(MYC  or  CyclinD  or  ERK  or  AKT)  and   not Apoptosis"
+    }
+  }
+}

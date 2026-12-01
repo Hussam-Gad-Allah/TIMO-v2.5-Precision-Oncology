@@ -1,0 +1,140 @@
+{
+  "patient_id": "PT_UNRESOLVED_N_05",
+  "patient_number": 5,
+  "cancer_type": "Non-Small Cell Lung Cancer (NSCLC - SAK Co-Mutant)",
+  "genetic_mutation": "KRAS G12C + STK11 Loss + KEAP1 Inactivating Mutation",
+  "clinical_status": "UNRESOLVED (Intrinsic Resistance to Sotorasib / Adagrasib Monotherapy)",
+  "clinical_metadata": {
+    "age": 62,
+    "gender": "Male",
+    "clinical_stage": "Stage IV Metastatic",
+    "hospital_treatment": "Sotorasib + Pembrolizumab",
+    "real_world_outcome": "Early Refractory Progression (PFS 2.4 mos)",
+    "biological_mechanism_notes": "NRF2 hyper-activation coupled with mTORC1 drives metabolic escape."
+  },
+  "data_source": {
+    "repository": "CodeBreaK 100 Cohort / TCGA-LUAD",
+    "cohort_patient_id": "PATIENT-01_L-0005",
+    "accession_manifest": "NEJM_2021"
+  },
+  "scientific_citations": {
+    "data_source_citation": {
+      "title": "Sotorasib for Lung Cancers with KRAS p.G12C Mutation",
+      "authors": "Ferdinandos Skoulidis, et al.",
+      "journal": "NEJM",
+      "year": 2021,
+      "doi": "10.1056/NEJMoa2103695",
+      "pmid": "34096690",
+      "url": "https://doi.org/10.1056/NEJMoa2103695"
+    },
+    "therapeutic_target_citation": {
+      "title": "STK11/LKB1 Mutations and PD-1 Resistance in KRAS-Mutant Lung Adenocarcinoma",
+      "authors": "Ferdinandos Skoulidis, et al.",
+      "journal": "Cancer Discovery",
+      "year": 2018,
+      "doi": "10.1158/2159-8290.CD-18-0099",
+      "pmid": "29773717",
+      "url": "https://doi.org/10.1158/2159-8290.CD-18-0099"
+    }
+  },
+  "pinned_states": {
+    "KRAS_mut": 1,
+    "STK11_loss": 1,
+    "KEAP1_mut": 1,
+    "Chemo_DNA_damage": 1,
+    "Proliferation": 0,
+    "Apoptosis": 1
+  },
+  "boolean_network_model": {
+    "name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "citation": "Deritei et al. (2019) npj Syst. Biol. Appl. 5:26; Tsirvouli et al. (2020) Front. Physiol.; TCGA-LUAD/LUSC",
+    "url": "https://doi.org/10.1038/s41540-019-0103-6",
+    "stimuli": [
+      "EGF_stim",
+      "HGF_stim",
+      "TGFB_stim",
+      "Hypoxia_stim",
+      "Chemo_DNA_damage",
+      "EGFR_mut",
+      "KRAS_mut",
+      "ALK_fusion",
+      "MET_amp",
+      "PIK3CA_mut",
+      "P53_mut",
+      "STK11_loss",
+      "KEAP1_mut"
+    ],
+    "drug_targets": [
+      "EGFR",
+      "MET",
+      "ALK",
+      "KRAS",
+      "BRAF",
+      "MEK",
+      "ERK",
+      "PI3K",
+      "AKT",
+      "mTOR",
+      "STAT3",
+      "NFkB",
+      "MCL1",
+      "BCLxL",
+      "BCL2",
+      "XIAP"
+    ],
+    "phenotypes": {
+      "cancer_state": {
+        "Proliferation": 1,
+        "Apoptosis": 0
+      },
+      "curative_state": {
+        "Proliferation": 0,
+        "Apoptosis": 1
+      }
+    },
+    "rules": {
+      "EGF_stim": "EGF_stim",
+      "HGF_stim": "HGF_stim",
+      "TGFB_stim": "TGFB_stim",
+      "Hypoxia_stim": "Hypoxia_stim",
+      "Chemo_DNA_damage": "Chemo_DNA_damage",
+      "EGFR_mut": "EGFR_mut",
+      "KRAS_mut": "KRAS_mut",
+      "ALK_fusion": "ALK_fusion",
+      "MET_amp": "MET_amp",
+      "PIK3CA_mut": "PIK3CA_mut",
+      "P53_mut": "P53_mut",
+      "STK11_loss": "STK11_loss",
+      "KEAP1_mut": "KEAP1_mut",
+      "EGFR": "EGFR_mut  or  EGF_stim",
+      "MET": "MET_amp  or  HGF_stim",
+      "ALK": "ALK_fusion",
+      "GRB2_SOS": "EGFR  or  MET  or  ALK",
+      "KRAS": "KRAS_mut  or  GRB2_SOS",
+      "BRAF": "KRAS",
+      "MEK": "BRAF",
+      "ERK": "MEK",
+      "PI3K": "EGFR  or  MET  or  KRAS  or  PIK3CA_mut",
+      "PDK1": "PI3K",
+      "AKT": "PI3K  and  PDK1",
+      "mTOR": "AKT  and   not STK11_loss",
+      "NRF2": "KEAP1_mut  or  Hypoxia_stim",
+      "STAT3": "EGFR  or  MET",
+      "NFkB": "AKT  or  Chemo_DNA_damage",
+      "MDM2": "AKT  and   not Chemo_DNA_damage",
+      "P53": "Chemo_DNA_damage  and   not MDM2  and   not P53_mut",
+      "MYC": "ERK  or  STAT3  or  AKT",
+      "CyclinD1": "(ERK  or  MYC  or  AKT)  and   not P53",
+      "BCL2": "(STAT3  or  NFkB)  and   not P53  and   not BAX",
+      "BCLxL": "(STAT3  or  NFkB)  and   not BAX  and   not P53",
+      "MCL1": "(AKT  or  ERK  or  STAT3)  and   not BAX",
+      "XIAP": "(NFkB  or  AKT)  and   not SMAC",
+      "SMAC": "BAX",
+      "BAX": "(P53  or   not BCL2  or   not BCLxL)  and   not MCL1",
+      "Caspase9": "BAX  and   not XIAP",
+      "Caspase3": "Caspase9  and   not XIAP",
+      "Proliferation": "(CyclinD1  or  MYC  or  ERK  or  AKT)  and   not Apoptosis",
+      "Apoptosis": "Caspase3"
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "patient_id": "PT_SOLVED_Melan_03",
+  "patient_number": 3,
+  "cancer_type": "Cutaneous & Metastatic Melanoma (SKCM)",
+  "genetic_mutation": "BRAF V600E Hotspot Transversion (TKI Naive)",
+  "clinical_status": "SOLVED (FDA-Approved Dual BRAF + MEK Inhibition Standard)",
+  "clinical_metadata": {
+    "age": 54,
+    "gender": "Male",
+    "clinical_stage": "Stage IIIb / IV",
+    "hospital_treatment": "Dabrafenib (150 mg bid) + Trametinib (2 mg qd)",
+    "real_world_outcome": "Objective Response (ORR 67%), Long-Term Survival at 5 Years",
+    "biological_mechanism_notes": "Vertical blockade of BRAF monomer and MEK1/2 delays resistance."
+  },
+  "data_source": {
+    "repository": "TCGA-SKCM Consortium / COMBI-d Registry",
+    "cohort_patient_id": "PATIENT-21_C-0003",
+    "accession_manifest": "Lancet_2015"
+  },
+  "scientific_citations": {
+    "data_source_citation": {
+      "title": "Combined BRAF and MEK Inhibition in Melanoma (COMBI-d)",
+      "authors": "Georgina V. Long, et al.",
+      "journal": "Lancet",
+      "year": 2015,
+      "doi": "10.1016/S0140-6736(15)60898-4",
+      "pmid": "26037518",
+      "url": "https://doi.org/10.1016/S0140-6736(15)60898-4"
+    },
+    "therapeutic_target_citation": {
+      "title": "Genomic Classification of Cutaneous Melanoma",
+      "authors": "TCGA Network",
+      "journal": "Cell",
+      "year": 2015,
+      "doi": "10.1016/j.cell.2015.05.044",
+      "pmid": "26091043",
+      "url": "https://doi.org/10.1016/j.cell.2015.05.044"
+    }
+  },
+  "pinned_states": {
+    "BRAF_mut": 1,
+    "Chemo_DNA_damage": 1,
+    "Proliferation": 0,
+    "Apoptosis": 1
+  },
+  "boolean_network_model": {
+    "name": "Cutaneous & Metastatic Melanoma (SKCM) MAPK/PI3K Signaling Network",
+    "citation": "Sun et al. (2018) Cell Rep. 24(13):3466-3476; Grieco et al. (2013); TCGA-SKCM Consortium",
+    "url": "https://doi.org/10.1016/j.celrep.2018.08.081",
+    "stimuli": [
+      "HGF_stim",
+      "EGF_stim",
+      "WNT_stim",
+      "Chemo_DNA_damage",
+      "BRAF_mut",
+      "NRAS_mut",
+      "NF1_loss",
+      "PTEN_loss",
+      "P53_mut",
+      "CDKN2A_loss",
+      "cKIT_mut"
+    ],
+    "drug_targets": [
+      "BRAF",
+      "CRAF",
+      "MEK",
+      "ERK",
+      "PI3K",
+      "AKT",
+      "mTOR",
+      "RTK",
+      "MITF",
+      "NFkB",
+      "STAT3",
+      "MCL1",
+      "BCLxL",
+      "BCL2",
+      "XIAP"
+    ],
+    "phenotypes": {
+      "cancer_state": {
+        "Proliferation": 1,
+        "Apoptosis": 0
+      },
+      "curative_state": {
+        "Proliferation": 0,
+        "Apoptosis": 1
+      }
+    },
+    "rules": {
+      "HGF_stim": "HGF_stim",
+      "EGF_stim": "EGF_stim",
+      "WNT_stim": "WNT_stim",
+      "Chemo_DNA_damage": "Chemo_DNA_damage",
+      "BRAF_mut": "BRAF_mut",
+      "NRAS_mut": "NRAS_mut",
+      "NF1_loss": "NF1_loss",
+      "PTEN_loss": "PTEN_loss",
+      "P53_mut": "P53_mut",
+      "CDKN2A_loss": "CDKN2A_loss",
+      "cKIT_mut": "cKIT_mut",
+      "RTK": "HGF_stim  or  EGF_stim  or  cKIT_mut",
+      "RAS": "NRAS_mut  or  RTK  or  NF1_loss",
+      "CRAF": "RAS",
+      "BRAF": "BRAF_mut  or  RAS",
+      "MEK": "BRAF  or  CRAF",
+      "ERK": "MEK",
+      "PI3K": "RTK  or  RAS",
+      "PTEN": " not PTEN_loss",
+      "AKT": "PI3K  and   not PTEN",
+      "mTOR": "AKT",
+      "GSK3": " not AKT",
+      "beta_catenin": "WNT_stim  or   not GSK3",
+      "CREB": "AKT  or  ERK",
+      "MITF": "beta_catenin  or  CREB  or  ERK",
+      "MDM2": "AKT  and   not Chemo_DNA_damage",
+      "P53": "Chemo_DNA_damage  and   not MDM2  and   not P53_mut",
+      "NFkB": "AKT",
+      "STAT3": "RTK",
+      "CyclinD1": "(ERK  or  AKT  or  MITF)  and   not CDKN2A_loss  and   not P53",
+      "BCL2": "(MITF  or  STAT3)  and   not P53  and   not BAX",
+      "BCLxL": "(NFkB  or  STAT3)  and   not BAX  and   not P53",
+      "MCL1": "(AKT  or  ERK  or  STAT3)  and   not BAX",
+      "XIAP": "NFkB  and   not SMAC",
+      "SMAC": "BAX",
+      "BAX": "(P53  or   not BCL2  or   not BCLxL)  and   not MCL1",
+      "Caspase9": "BAX  and   not XIAP",
+      "Caspase3": "Caspase9  and   not XIAP",
+      "Proliferation": "(CyclinD1  or  MITF  or  ERK  or  AKT)  and   not Apoptosis",
+      "Apoptosis": "Caspase3"
+    }
+  }
+}

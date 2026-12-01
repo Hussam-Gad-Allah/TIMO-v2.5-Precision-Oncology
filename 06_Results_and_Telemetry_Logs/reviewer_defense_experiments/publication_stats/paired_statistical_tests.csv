@@ -1,0 +1,8 @@
+comparator,endpoint,other_pass_count,other_pass_pct,mcnemar_4b_single_only,mcnemar_other_only_single,mcnemar_p_single,mcnemar_4b_retry_only,mcnemar_other_only_retry,mcnemar_p_retry,immunity_diff_pct,immunity_wilcoxon_p,immunity_cliffs_delta,noisy_kill_diff_pct,noisy_kill_p,toxicity_diff_pct,toxicity_p,time_diff_s,time_p
+1a,Safe & >=95% Kill,750,50.85,724,1,8.227e-216,725,0,1.133e-218,26.39,3.494e-170,0.552,20.36,9.053e-72,-22.71,1.264e-82,31.96,1.200e-242
+2a,Safe & >=95% Kill,1100,74.58,373,0,1.040e-112,375,0,2.599e-113,18.25,1.427e-146,0.435,-0.29,1.246e-22,-25.42,1.526e-83,31.96,1.200e-242
+3a,Safe & >=95% Kill,775,52.54,699,1,2.665e-208,700,0,3.802e-211,26.22,2.193e-170,0.536,20.38,2.096e-80,-21.1,2.435e-78,31.96,1.200e-242
+1b,Biomedical Verified,1325,89.83,149,1,2.116e-43,150,0,1.401e-45,9.26,1.999e-35,0.124,1.64,3.624e-01,0.0,1.000e+00,24.13,1.890e-119
+2b,Biomedical Verified,748,50.71,726,1,2.062e-216,727,0,2.833e-219,42.09,2.835e-150,0.489,8.14,3.578e-02,-5.08,4.707e-18,28.67,5.950e-232
+3b,Biomedical Verified,1350,91.53,125,2,9.556e-35,125,0,4.702e-38,7.83,9.399e-31,0.108,-0.02,9.158e-04,0.0,1.000e+00,23.86,6.156e-113
+4a,Biomedical Verified,1086,73.63,387,0,6.345e-117,389,0,1.586e-117,22.62,3.661e-79,0.266,26.13,1.816e-57,0.0,1.000e+00,-65.44,4.307e-17

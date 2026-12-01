@@ -1,0 +1,123 @@
+{
+  "patient_id": "PT_SOLVED_CESC__13",
+  "patient_number": 13,
+  "cancer_type": "Cervical Squamous Cell Carcinoma (CESC)",
+  "genetic_mutation": "HPV-16/18 High Integration + PD-L1 High CPS Score",
+  "clinical_status": "SOLVED (FDA-Approved Pembrolizumab + Chemoradiation KEYNOTE-A18)",
+  "clinical_metadata": {
+    "age": 56,
+    "gender": "Male",
+    "clinical_stage": "Stage IIIb / IV",
+    "hospital_treatment": "Pembrolizumab + Cisplatin chemoradiotherapy",
+    "real_world_outcome": "30% Reduction in Progression Risk, High Local Control",
+    "biological_mechanism_notes": "Viral neoantigen presentation synergizes with anti-PD-1 checkpoint inhibition."
+  },
+  "data_source": {
+    "repository": "KEYNOTE-A18 Trial / TCGA-CESC",
+    "cohort_patient_id": "PATIENT-28_C-0013",
+    "accession_manifest": "Nature_2017"
+  },
+  "scientific_citations": {
+    "data_source_citation": {
+      "title": "Integrated genomic and molecular characterization of cervical cancer",
+      "authors": "TCGA Network",
+      "journal": "Nature",
+      "year": 2017,
+      "doi": "10.1038/nature21386",
+      "pmid": "28112728",
+      "url": "https://doi.org/10.1038/nature21386"
+    },
+    "therapeutic_target_citation": {
+      "title": "Pembrolizumab with chemoradiotherapy for advanced cervical cancer (KEYNOTE-A18)",
+      "authors": "Domenica Lorusso, et al.",
+      "journal": "Lancet",
+      "year": 2024,
+      "doi": "10.1016/S0140-6736(24)00317-9",
+      "pmid": "38492576",
+      "url": "https://doi.org/10.1016/S0140-6736(24)00317-9"
+    }
+  },
+  "pinned_states": {
+    "Chemo_DNA_damage": 1,
+    "Proliferation": 0,
+    "Apoptosis": 1
+  },
+  "boolean_network_model": {
+    "name": "Bladder & Urothelial Carcinoma (BLCA)",
+    "citation": "TCGA-BLCA (Cell 2017, 171:540-556); Loriot et al. (2019) NEJM (BLC2001 - Erdafitinib); Powles et al. (2024) NEJM (EV-302)",
+    "url": "https://doi.org/10.1016/j.cell.2017.09.007",
+    "stimuli": [
+      "EGF_stim",
+      "FGF_stim",
+      "Chemo_DNA_damage",
+      "FGFR3_mut",
+      "ERBB2_amp",
+      "PIK3CA_mut",
+      "TP53_mut",
+      "RB1_loss",
+      "KDM6A_loss"
+    ],
+    "drug_targets": [
+      "FGFR3",
+      "HER2",
+      "EGFR",
+      "MEK",
+      "ERK",
+      "PI3K",
+      "AKT",
+      "mTOR",
+      "STAT3",
+      "NFkB",
+      "MCL1",
+      "BCL2",
+      "BCLxL",
+      "XIAP"
+    ],
+    "phenotypes": {
+      "cancer_state": {
+        "Proliferation": 1,
+        "Apoptosis": 0
+      },
+      "curative_state": {
+        "Proliferation": 0,
+        "Apoptosis": 1
+      }
+    },
+    "rules": {
+      "EGF_stim": "EGF_stim",
+      "FGF_stim": "FGF_stim",
+      "Chemo_DNA_damage": "Chemo_DNA_damage",
+      "FGFR3_mut": "FGFR3_mut",
+      "ERBB2_amp": "ERBB2_amp",
+      "PIK3CA_mut": "PIK3CA_mut",
+      "TP53_mut": "TP53_mut",
+      "RB1_loss": "RB1_loss",
+      "KDM6A_loss": "KDM6A_loss",
+      "FGFR3": "FGFR3_mut  or  FGF_stim",
+      "HER2": "ERBB2_amp",
+      "EGFR": "EGF_stim",
+      "RAS": "FGFR3  or  HER2  or  EGFR",
+      "MEK": "RAS",
+      "ERK": "MEK",
+      "PI3K": "PIK3CA_mut  or  FGFR3  or  HER2",
+      "AKT": "PI3K",
+      "mTOR": "AKT",
+      "STAT3": "FGFR3  or  ERK",
+      "NFkB": "AKT  or  Chemo_DNA_damage",
+      "ATM_ATR": "Chemo_DNA_damage",
+      "P53": "ATM_ATR  and  not TP53_mut",
+      "BCL2": "(NFkB  or  STAT3)  and  not BAX",
+      "BCLxL": "(NFkB  or  STAT3  or  ERK)  and  not BAX",
+      "MCL1": "(AKT  or  ERK  or  STAT3)  and  not BAX",
+      "XIAP": "AKT  and  not SMAC",
+      "BAX": "(P53  or  not BCL2  or  not BCLxL)  and  not MCL1",
+      "CytoC": "BAX",
+      "SMAC": "BAX",
+      "Caspase9": "CytoC  and  not XIAP",
+      "Caspase8": "Chemo_DNA_damage",
+      "Caspase3": "(Caspase9  or  Caspase8)  and  not XIAP",
+      "Apoptosis": "Caspase3",
+      "Proliferation": "(ERK  or  AKT  or  FGFR3)  and  not Apoptosis"
+    }
+  }
+}

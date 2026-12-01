@@ -1,0 +1,964 @@
+[
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "BRAF",
+      "EGFR"
+    ],
+    "n_drugs": 2,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 11.04,
+    "apoptosis_rate_noisy": 95.94,
+    "proliferation_suppression_rate": 11.04,
+    "mean_steps_to_apoptosis": 387.8,
+    "wet_lab_ground_truth_matches": [
+      "BRAF",
+      "EGFR"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 0.0,
+    "normal_toxicity_noisy": 0.0,
+    "therapeutic_index": 9999.0,
+    "is_toxic": false,
+    "safety_verdict": "REJECTED_INEFFECTIVE",
+    "step": 30,
+    "cpu_percent": 99.7,
+    "ram_rss_mb": 1245.06,
+    "ram_peak_mb": 1245.06,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "NFkB"
+    ],
+    "n_drugs": 1,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 96.16,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "NFkB"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 95.0,
+    "normal_toxicity_noisy": 95.0,
+    "therapeutic_index": 1.01,
+    "is_toxic": true,
+    "safety_verdict": "REJECTED_TOXIC_AND_INEFFECTIVE",
+    "step": 60,
+    "cpu_percent": 100.0,
+    "ram_rss_mb": 1239.08,
+    "ram_peak_mb": 1245.07,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "EGFR",
+      "MET"
+    ],
+    "n_drugs": 2,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 95.82,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "MET",
+      "EGFR"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 0.0,
+    "normal_toxicity_noisy": 0.0,
+    "therapeutic_index": 9999.0,
+    "is_toxic": false,
+    "safety_verdict": "REJECTED_INEFFECTIVE",
+    "step": 90,
+    "cpu_percent": 99.4,
+    "ram_rss_mb": 1239.09,
+    "ram_peak_mb": 1245.07,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "BCLxL",
+      "EGFR"
+    ],
+    "n_drugs": 2,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 95.66,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "EGFR"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 100.0,
+    "normal_toxicity_noisy": 100.0,
+    "therapeutic_index": 0.96,
+    "is_toxic": true,
+    "safety_verdict": "REJECTED_TOXIC_AND_INEFFECTIVE",
+    "step": 180,
+    "cpu_percent": 100.3,
+    "ram_rss_mb": 1242.11,
+    "ram_peak_mb": 1245.07,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "MET",
+      "XIAP"
+    ],
+    "n_drugs": 2,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 98.9,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "XIAP",
+      "MET"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 0.0,
+    "normal_toxicity_noisy": 0.0,
+    "therapeutic_index": 9999.0,
+    "is_toxic": false,
+    "safety_verdict": "REJECTED_INEFFECTIVE",
+    "step": 210,
+    "cpu_percent": 99.4,
+    "ram_rss_mb": 1242.11,
+    "ram_peak_mb": 1245.07,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "EGFR",
+      "NFkB"
+    ],
+    "n_drugs": 2,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 96.74,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "NFkB",
+      "EGFR"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 95.0,
+    "normal_toxicity_noisy": 95.0,
+    "therapeutic_index": 1.02,
+    "is_toxic": true,
+    "safety_verdict": "REJECTED_TOXIC_AND_INEFFECTIVE",
+    "step": 660,
+    "cpu_percent": 100.0,
+    "ram_rss_mb": 1239.73,
+    "ram_peak_mb": 1245.07,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "MET",
+      "mTOR"
+    ],
+    "n_drugs": 2,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 95.02,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "mTOR",
+      "MET"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 0.0,
+    "normal_toxicity_noisy": 0.0,
+    "therapeutic_index": 9999.0,
+    "is_toxic": false,
+    "safety_verdict": "REJECTED_INEFFECTIVE",
+    "step": 1050,
+    "cpu_percent": 100.0,
+    "ram_rss_mb": 1248.35,
+    "ram_peak_mb": 1248.35,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "MET"
+    ],
+    "n_drugs": 1,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 94.84,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "MET"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 0.0,
+    "normal_toxicity_noisy": 0.0,
+    "therapeutic_index": 9999.0,
+    "is_toxic": false,
+    "safety_verdict": "REJECTED_INEFFECTIVE",
+    "step": 1080,
+    "cpu_percent": 99.7,
+    "ram_rss_mb": 1248.36,
+    "ram_peak_mb": 1248.36,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "BCLxL",
+      "MET"
+    ],
+    "n_drugs": 2,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 95.98,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "MET"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 100.0,
+    "normal_toxicity_noisy": 100.0,
+    "therapeutic_index": 0.96,
+    "is_toxic": true,
+    "safety_verdict": "REJECTED_TOXIC_AND_INEFFECTIVE",
+    "step": 1320,
+    "cpu_percent": 100.0,
+    "ram_rss_mb": 1248.36,
+    "ram_peak_mb": 1248.36,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "MET",
+      "NFkB"
+    ],
+    "n_drugs": 2,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 96.66,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "MET",
+      "NFkB"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 95.0,
+    "normal_toxicity_noisy": 95.0,
+    "therapeutic_index": 1.02,
+    "is_toxic": true,
+    "safety_verdict": "REJECTED_TOXIC_AND_INEFFECTIVE",
+    "step": 1350,
+    "cpu_percent": 100.0,
+    "ram_rss_mb": 1248.37,
+    "ram_peak_mb": 1248.37,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "EGFR"
+    ],
+    "n_drugs": 1,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 94.98,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "EGFR"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 0.0,
+    "normal_toxicity_noisy": 0.0,
+    "therapeutic_index": 9999.0,
+    "is_toxic": false,
+    "safety_verdict": "REJECTED_INEFFECTIVE",
+    "step": 1380,
+    "cpu_percent": 100.0,
+    "ram_rss_mb": 1248.3,
+    "ram_peak_mb": 1248.37,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "BCL2",
+      "EGFR"
+    ],
+    "n_drugs": 2,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 96.02,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "BCL2",
+      "EGFR"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 0.0,
+    "normal_toxicity_noisy": 0.0,
+    "therapeutic_index": 9999.0,
+    "is_toxic": false,
+    "safety_verdict": "REJECTED_INEFFECTIVE",
+    "step": 1440,
+    "cpu_percent": 99.7,
+    "ram_rss_mb": 1248.3,
+    "ram_peak_mb": 1248.37,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "MET",
+      "STAT3"
+    ],
+    "n_drugs": 2,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 95.6,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "STAT3",
+      "MET"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 35.0,
+    "normal_toxicity_noisy": 35.0,
+    "therapeutic_index": 2.73,
+    "is_toxic": true,
+    "safety_verdict": "REJECTED_TOXIC_AND_INEFFECTIVE",
+    "step": 2040,
+    "cpu_percent": 99.4,
+    "ram_rss_mb": 1248.3,
+    "ram_peak_mb": 1248.37,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "ALK",
+      "MET"
+    ],
+    "n_drugs": 2,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 94.9,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "MET"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 0.0,
+    "normal_toxicity_noisy": 0.0,
+    "therapeutic_index": 9999.0,
+    "is_toxic": false,
+    "safety_verdict": "REJECTED_INEFFECTIVE",
+    "step": 2460,
+    "cpu_percent": 99.7,
+    "ram_rss_mb": 1248.31,
+    "ram_peak_mb": 1248.37,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "BCL2",
+      "MET"
+    ],
+    "n_drugs": 2,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 95.82,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "BCL2",
+      "MET"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 0.0,
+    "normal_toxicity_noisy": 0.0,
+    "therapeutic_index": 9999.0,
+    "is_toxic": false,
+    "safety_verdict": "REJECTED_INEFFECTIVE",
+    "step": 3000,
+    "cpu_percent": 99.7,
+    "ram_rss_mb": 1248.55,
+    "ram_peak_mb": 1248.55,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "MCL1",
+      "MET"
+    ],
+    "n_drugs": 2,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 100.0,
+    "apoptosis_rate_noisy": 99.8,
+    "proliferation_suppression_rate": 100.0,
+    "mean_steps_to_apoptosis": 338.2,
+    "wet_lab_ground_truth_matches": [
+      "MET"
+    ],
+    "passed_verification": true,
+    "verdict": "VERIFIED_THERAPEUTIC_ATTRACTOR",
+    "normal_toxicity": 100.0,
+    "normal_toxicity_noisy": 100.0,
+    "therapeutic_index": 1.0,
+    "is_toxic": true,
+    "safety_verdict": "REJECTED_PAN_HUMAN_TOXICITY (1_Cardiovascular, 2_Hematopoietic_Lymphoid)",
+    "step": 5580,
+    "cpu_percent": 99.2,
+    "ram_rss_mb": 1244.43,
+    "ram_peak_mb": 1248.57,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "BCLxL"
+    ],
+    "n_drugs": 1,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 96.2,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 100.0,
+    "normal_toxicity_noisy": 100.0,
+    "therapeutic_index": 0.96,
+    "is_toxic": true,
+    "safety_verdict": "REJECTED_TOXIC_AND_INEFFECTIVE",
+    "step": 6390,
+    "cpu_percent": 96.9,
+    "ram_rss_mb": 1244.64,
+    "ram_peak_mb": 1248.57,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "BCL2",
+      "NFkB"
+    ],
+    "n_drugs": 2,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 96.8,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "BCL2",
+      "NFkB"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 95.0,
+    "normal_toxicity_noisy": 95.0,
+    "therapeutic_index": 1.02,
+    "is_toxic": true,
+    "safety_verdict": "REJECTED_TOXIC_AND_INEFFECTIVE",
+    "step": 6720,
+    "cpu_percent": 99.7,
+    "ram_rss_mb": 1244.65,
+    "ram_peak_mb": 1248.57,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "MCL1"
+    ],
+    "n_drugs": 1,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 100.0,
+    "apoptosis_rate_noisy": 99.76,
+    "proliferation_suppression_rate": 100.0,
+    "mean_steps_to_apoptosis": 338.2,
+    "wet_lab_ground_truth_matches": [],
+    "passed_verification": true,
+    "verdict": "VERIFIED_THERAPEUTIC_ATTRACTOR",
+    "normal_toxicity": 100.0,
+    "normal_toxicity_noisy": 100.0,
+    "therapeutic_index": 1.0,
+    "is_toxic": true,
+    "safety_verdict": "REJECTED_PAN_HUMAN_TOXICITY (1_Cardiovascular, 2_Hematopoietic_Lymphoid)",
+    "step": 7680,
+    "cpu_percent": 99.4,
+    "ram_rss_mb": 1244.89,
+    "ram_peak_mb": 1248.57,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "EGFR",
+      "XIAP"
+    ],
+    "n_drugs": 2,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 99.04,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "XIAP",
+      "EGFR"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 0.0,
+    "normal_toxicity_noisy": 0.0,
+    "therapeutic_index": 9999.0,
+    "is_toxic": false,
+    "safety_verdict": "REJECTED_INEFFECTIVE",
+    "step": 7950,
+    "cpu_percent": 99.4,
+    "ram_rss_mb": 1244.89,
+    "ram_peak_mb": 1248.57,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "BCL2"
+    ],
+    "n_drugs": 1,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 96.16,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "BCL2"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 0.0,
+    "normal_toxicity_noisy": 0.0,
+    "therapeutic_index": 9999.0,
+    "is_toxic": false,
+    "safety_verdict": "REJECTED_INEFFECTIVE",
+    "step": 8100,
+    "cpu_percent": 100.0,
+    "ram_rss_mb": 1244.87,
+    "ram_peak_mb": 1248.57,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "BCL2",
+      "mTOR"
+    ],
+    "n_drugs": 2,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 95.14,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "BCL2",
+      "mTOR"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 0.0,
+    "normal_toxicity_noisy": 0.0,
+    "therapeutic_index": 9999.0,
+    "is_toxic": false,
+    "safety_verdict": "REJECTED_INEFFECTIVE",
+    "step": 9120,
+    "cpu_percent": 99.7,
+    "ram_rss_mb": 1244.87,
+    "ram_peak_mb": 1248.57,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "ALK",
+      "NFkB"
+    ],
+    "n_drugs": 2,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 96.54,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "NFkB"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 95.0,
+    "normal_toxicity_noisy": 95.0,
+    "therapeutic_index": 1.02,
+    "is_toxic": true,
+    "safety_verdict": "REJECTED_TOXIC_AND_INEFFECTIVE",
+    "step": 9150,
+    "cpu_percent": 99.7,
+    "ram_rss_mb": 1244.96,
+    "ram_peak_mb": 1248.57,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "mTOR"
+    ],
+    "n_drugs": 1,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 94.46,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "mTOR"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 0.0,
+    "normal_toxicity_noisy": 0.0,
+    "therapeutic_index": 9999.0,
+    "is_toxic": false,
+    "safety_verdict": "REJECTED_INEFFECTIVE",
+    "step": 9930,
+    "cpu_percent": 99.7,
+    "ram_rss_mb": 1244.34,
+    "ram_peak_mb": 1248.57,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "NFkB",
+      "mTOR"
+    ],
+    "n_drugs": 2,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 96.44,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "mTOR",
+      "NFkB"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 95.0,
+    "normal_toxicity_noisy": 95.0,
+    "therapeutic_index": 1.02,
+    "is_toxic": true,
+    "safety_verdict": "REJECTED_TOXIC_AND_INEFFECTIVE",
+    "step": 10170,
+    "cpu_percent": 99.1,
+    "ram_rss_mb": 1244.93,
+    "ram_peak_mb": 1248.57,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "XIAP"
+    ],
+    "n_drugs": 1,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 98.8,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "XIAP"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 0.0,
+    "normal_toxicity_noisy": 0.0,
+    "therapeutic_index": 9999.0,
+    "is_toxic": false,
+    "safety_verdict": "REJECTED_INEFFECTIVE",
+    "step": 10890,
+    "cpu_percent": 100.0,
+    "ram_rss_mb": 1245.02,
+    "ram_peak_mb": 1248.57,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "BCL2",
+      "XIAP"
+    ],
+    "n_drugs": 2,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 99.28,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "BCL2",
+      "XIAP"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 0.0,
+    "normal_toxicity_noisy": 0.0,
+    "therapeutic_index": 9999.0,
+    "is_toxic": false,
+    "safety_verdict": "REJECTED_INEFFECTIVE",
+    "step": 11010,
+    "cpu_percent": 99.4,
+    "ram_rss_mb": 1245.02,
+    "ram_peak_mb": 1248.57,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "EGFR",
+      "STAT3"
+    ],
+    "n_drugs": 2,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 95.9,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "STAT3",
+      "EGFR"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 35.0,
+    "normal_toxicity_noisy": 35.0,
+    "therapeutic_index": 2.74,
+    "is_toxic": true,
+    "safety_verdict": "REJECTED_TOXIC_AND_INEFFECTIVE",
+    "step": 11340,
+    "cpu_percent": 99.4,
+    "ram_rss_mb": 1245.02,
+    "ram_peak_mb": 1248.57,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "EGFR",
+      "mTOR"
+    ],
+    "n_drugs": 2,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 94.88,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "mTOR",
+      "EGFR"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 0.0,
+    "normal_toxicity_noisy": 0.0,
+    "therapeutic_index": 9999.0,
+    "is_toxic": false,
+    "safety_verdict": "REJECTED_INEFFECTIVE",
+    "step": 12510,
+    "cpu_percent": 99.7,
+    "ram_rss_mb": 1245.05,
+    "ram_peak_mb": 1248.57,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "BCLxL",
+      "XIAP"
+    ],
+    "n_drugs": 2,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 98.86,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "XIAP"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 100.0,
+    "normal_toxicity_noisy": 100.0,
+    "therapeutic_index": 0.99,
+    "is_toxic": true,
+    "safety_verdict": "REJECTED_TOXIC_AND_INEFFECTIVE",
+    "step": 13890,
+    "cpu_percent": 99.4,
+    "ram_rss_mb": 1245.32,
+    "ram_peak_mb": 1248.57,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "STAT3",
+      "XIAP"
+    ],
+    "n_drugs": 2,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 99.02,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "STAT3",
+      "XIAP"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 35.0,
+    "normal_toxicity_noisy": 35.0,
+    "therapeutic_index": 2.83,
+    "is_toxic": true,
+    "safety_verdict": "REJECTED_TOXIC_AND_INEFFECTIVE",
+    "step": 17280,
+    "cpu_percent": 100.3,
+    "ram_rss_mb": 1245.59,
+    "ram_peak_mb": 1248.57,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "STAT3"
+    ],
+    "n_drugs": 1,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 0.0,
+    "apoptosis_rate_noisy": 95.5,
+    "proliferation_suppression_rate": 0.0,
+    "mean_steps_to_apoptosis": 1500.0,
+    "wet_lab_ground_truth_matches": [
+      "STAT3"
+    ],
+    "passed_verification": false,
+    "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+    "normal_toxicity": 35.0,
+    "normal_toxicity_noisy": 35.0,
+    "therapeutic_index": 2.73,
+    "is_toxic": true,
+    "safety_verdict": "REJECTED_TOXIC_AND_INEFFECTIVE",
+    "step": 17310,
+    "cpu_percent": 99.4,
+    "ram_rss_mb": 1245.47,
+    "ram_peak_mb": 1248.57,
+    "system_ram_total_gb": 31.11
+  },
+  {
+    "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+    "candidate_drugs": [
+      "BCL2",
+      "KRAS"
+    ],
+    "n_drugs": 2,
+    "noise_prob": 0.1,
+    "noise_percent": 10.0,
+    "apoptosis_rate_clean": 100.0,
+    "apoptosis_rate_noisy": 96.42,
+    "proliferation_suppression_rate": 100.0,
+    "mean_steps_to_apoptosis": 473.7,
+    "wet_lab_ground_truth_matches": [
+      "BCL2",
+      "KRAS"
+    ],
+    "passed_verification": true,
+    "verdict": "VERIFIED_THERAPEUTIC_ATTRACTOR",
+    "normal_toxicity": 0.0,
+    "normal_toxicity_noisy": 0.0,
+    "therapeutic_index": 9999.0,
+    "is_toxic": false,
+    "safety_verdict": "VERIFIED_SAFE_CLINICAL_REMISSION",
+    "step": 19890,
+    "cpu_percent": 98.3,
+    "ram_rss_mb": 1245.26,
+    "ram_peak_mb": 1248.57,
+    "system_ram_total_gb": 31.11
+  }
+]

@@ -1,0 +1,111 @@
+{
+  "patient_id": "PT_SOLVED_CML_B_05",
+  "patient_number": 5,
+  "cancer_type": "Chronic Myeloid Leukemia (CML - Chronic Phase)",
+  "genetic_mutation": "Philadelphia Chromosome t(9;22)(q34;q11) BCR-ABL1 Fusion",
+  "clinical_status": "SOLVED (Historic Targeted Monotherapy Cure with Imatinib >95%)",
+  "clinical_metadata": {
+    "age": 62,
+    "gender": "Male",
+    "clinical_stage": "Stage IIIb / IV",
+    "hospital_treatment": "Imatinib (400 mg once daily)",
+    "real_world_outcome": "Major Molecular Response (MMR 93%), Normal Life Expectancy",
+    "biological_mechanism_notes": "ATP-competitive inhibition of BCR-ABL1 tyrosine kinase silences leukemic clones."
+  },
+  "data_source": {
+    "repository": "IRIS Trial Cohort / Druker et al. (NEJM 2001)",
+    "cohort_patient_id": "PATIENT-16_C-0005",
+    "accession_manifest": "NEJM_2001"
+  },
+  "scientific_citations": {
+    "data_source_citation": {
+      "title": "Efficacy and Safety of a Specific Inhibitor of the BCR-ABL Tyrosine Kinase in CML",
+      "authors": "Brian J. Druker, et al.",
+      "journal": "NEJM",
+      "year": 2001,
+      "doi": "10.1056/NEJM200104053441401",
+      "pmid": "11287957",
+      "url": "https://doi.org/10.1056/NEJM200104053441401"
+    },
+    "therapeutic_target_citation": {
+      "title": "Long-Term Outcomes of Imatinib Treatment for Chronic Myeloid Leukemia",
+      "authors": "Hochhaus A et al.",
+      "journal": "The New England journal of medicine",
+      "year": 2017,
+      "doi": "10.1056/NEJMoa1609324",
+      "pmid": "28273028",
+      "url": "https://doi.org/10.1056/NEJMoa1609324"
+    }
+  },
+  "pinned_states": {
+    "Philadelphia_Chromosome": 1,
+    "Proliferation": 0,
+    "Apoptosis": 1
+  },
+  "boolean_network_model": {
+    "name": "CML Chronic Myeloid Leukemia (BCR-ABL1 Landmark Network)",
+    "citation": "Druker et al., NEJM 2001 (10.1056/NEJMoa002998); Baccarani et al., Blood 2013 (10.1182/blood-2013-05-501569)",
+    "url": "https://doi.org/10.1056/NEJM200104053441401",
+    "stimuli": [
+      "Philadelphia_Chromosome"
+    ],
+    "drug_targets": [
+      "BCR_ABL1",
+      "JAK2",
+      "STAT5",
+      "PI3K",
+      "AKT",
+      "mTOR",
+      "RAS",
+      "RAF",
+      "MEK",
+      "ERK",
+      "MYC",
+      "BCL2",
+      "BclxL",
+      "MCL1",
+      "CRKL"
+    ],
+    "phenotypes": {
+      "cancer_state": {
+        "Proliferation": 1,
+        "Apoptosis": 0
+      },
+      "curative_state": {
+        "Proliferation": 0,
+        "Apoptosis": 1
+      }
+    },
+    "rules": {
+      "Philadelphia_Chromosome": "Philadelphia_Chromosome",
+      "Microenv_Cytokines": "Microenv_Cytokines",
+      "BCR_ABL1": "Philadelphia_Chromosome",
+      "CRKL": "BCR_ABL1",
+      "GRB2_GAB2": "BCR_ABL1 or CRKL",
+      "SOS": "GRB2_GAB2",
+      "RAS": "SOS",
+      "RAF": "RAS",
+      "MEK": "RAF",
+      "ERK": "MEK",
+      "PI3K": "GRB2_GAB2 or BCR_ABL1 or Microenv_Cytokines",
+      "AKT": "PI3K",
+      "mTOR": "AKT",
+      "JAK2": "BCR_ABL1 or Microenv_Cytokines",
+      "STAT5": "JAK2 or BCR_ABL1",
+      "BAD": "not AKT",
+      "BclxL": "STAT5 and not BAD",
+      "MCL1": "(STAT5 or mTOR) and not Caspase3",
+      "BCL2": "AKT and not BAD",
+      "FOXO3A": "not AKT",
+      "BIM": "FOXO3A and not ERK",
+      "BAX_BAK": "BIM and not (BCL2 or BclxL or MCL1)",
+      "CYCS_MOMP": "BAX_BAK",
+      "Caspase9": "CYCS_MOMP",
+      "Caspase3": "Caspase9 and not (BCL2 or BclxL or MCL1)",
+      "MYC": "(STAT5 or ERK) and not Caspase3",
+      "CyclinD1": "(ERK or mTOR) and not Caspase3",
+      "Proliferation": "CyclinD1 and MYC and not Caspase3",
+      "Apoptosis": "Caspase3"
+    }
+  }
+}

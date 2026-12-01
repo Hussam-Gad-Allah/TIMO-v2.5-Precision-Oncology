@@ -1,0 +1,38 @@
+{
+  "patient": "PT_UNRESOLVED_N_01",
+  "cohort": "UNRESOLVED_NSCLC_KRAS_G12C_STK11_KEAP1_Refractory",
+  "model_loaded": "nsclc_model.json",
+  "exp1_50k_2drugs": {
+    "max_steps": 50000,
+    "max_drugs": 2,
+    "elapsed_sec": 232.56,
+    "steps_taken": 19890,
+    "status": "biomedical_verified",
+    "best_unsat": 2,
+    "blocking_clauses": 32,
+    "active_drugs": [
+      "BCL2",
+      "KRAS"
+    ],
+    "clean_kill": 100.0,
+    "noisy_kill": 96.42,
+    "normal_toxicity": null
+  },
+  "exp2_50k_3drugs": {
+    "max_steps": 50000,
+    "max_drugs": 3,
+    "elapsed_sec": 271.09,
+    "steps_taken": 10500,
+    "status": "biomedical_verified",
+    "best_unsat": 1,
+    "blocking_clauses": 37,
+    "active_drugs": [
+      "AKT",
+      "ERK",
+      "mTOR"
+    ],
+    "clean_kill": 100.0,
+    "noisy_kill": 97.56,
+    "normal_toxicity": null
+  }
+}

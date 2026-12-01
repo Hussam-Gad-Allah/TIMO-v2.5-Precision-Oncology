@@ -1,0 +1,22 @@
+{
+  "title": "TIMO-v2.5: Whole-Body Safety-Gated Neuromorphic Search Over the Drosophila Connectome",
+  "upload_type": "software",
+  "description": "Closed-loop Drosophila connectome spiking SAT engine, Coupled Dual-Cell & 10-Organ Safety Gate, 11,800-run Pan-Cancer 8-model benchmark, and portable TIMO-v2.5 Clinical Decision Support System.",
+  "creators": [
+    {
+      "name": "Gad-Allah, Hussam H.",
+      "affiliation": "Independent Researcher; Faculty of Graduate Studies for Statistical Research (FGSSR), Cairo University, Egypt",
+      "orcid": "0009-0002-6823-2951"
+    }
+  ],
+  "keywords": [
+    "Boolean gene regulatory networks",
+    "Drosophila connectome",
+    "neuromorphic computing",
+    "Boolean satisfiability",
+    "drug combination synergy",
+    "precision oncology"
+  ],
+  "license": "MIT",
+  "version": "2.5.0"
+}

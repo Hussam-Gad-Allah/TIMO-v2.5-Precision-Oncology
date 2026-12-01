@@ -1,0 +1,117 @@
+{
+  "patient_id": "PT_SOLVED_DLBCL_01",
+  "patient_number": 1,
+  "cancer_type": "Diffuse Large B-Cell Lymphoma (DLBCL - GCB Subtype)",
+  "genetic_mutation": "Germinal Center B-Cell Like (GCB) / BCL2-Rearranged",
+  "clinical_status": "SOLVED (Curative Chemotherapy-Immunotherapy R-CHOP >80%)",
+  "clinical_metadata": {
+    "age": 46,
+    "gender": "Male",
+    "clinical_stage": "Stage IIIb / IV",
+    "hospital_treatment": "Rituximab + Cyclophosphamide + Doxorubicin + Vincristine + Prednisone",
+    "real_world_outcome": "100% Complete Metabolic Response, Cured at 5 Years",
+    "biological_mechanism_notes": "Anti-CD20 antibody triggers rapid complement lysis and apoptotic clearing."
+  },
+  "data_source": {
+    "repository": "LNH-98.5 Trial / TCGA-DLBC",
+    "cohort_patient_id": "PATIENT-20_D-0001",
+    "accession_manifest": "NEJM_2002"
+  },
+  "scientific_citations": {
+    "data_source_citation": {
+      "title": "CHOP Chemotherapy plus Rituximab in Elderly Patients with DLBCL",
+      "authors": "Bertrand Coiffier, et al.",
+      "journal": "NEJM",
+      "year": 2002,
+      "doi": "10.1056/NEJMoa011795",
+      "pmid": "11807147",
+      "url": "https://doi.org/10.1056/NEJMoa011795"
+    },
+    "therapeutic_target_citation": {
+      "title": "Molecular subtypes of diffuse large B-cell lymphoma",
+      "authors": "Ash A. Alizadeh, et al.",
+      "journal": "Nature",
+      "year": 2000,
+      "doi": "10.1038/35000501",
+      "pmid": "10676951",
+      "url": "https://doi.org/10.1038/35000501"
+    }
+  },
+  "pinned_states": {
+    "Chemo_DNA_damage": 1,
+    "Proliferation": 0,
+    "Apoptosis": 1
+  },
+  "boolean_network_model": {
+    "name": "Multiple Myeloma (MM)",
+    "citation": "Dimopoulos et al. (2016) NEJM (POLLUX - Daratumumab); San Miguel et al. (2008) NEJM (VISTA - Bortezomib); Kumar et al. (2017) Lancet Oncol",
+    "url": "https://doi.org/10.1056/NEJMoa1607751",
+    "stimuli": [
+      "IL6_stim",
+      "Chemo_DNA_damage",
+      "T_11_14",
+      "DEL17P",
+      "T_4_14_MMSET",
+      "MYC_transloc",
+      "KRAS_mut",
+      "NRAS_mut"
+    ],
+    "drug_targets": [
+      "Proteasome",
+      "CD38",
+      "MEK",
+      "ERK",
+      "PI3K",
+      "AKT",
+      "mTOR",
+      "STAT3",
+      "NFkB",
+      "MCL1",
+      "BCL2",
+      "BCLxL",
+      "XIAP"
+    ],
+    "phenotypes": {
+      "cancer_state": {
+        "Proliferation": 1,
+        "Apoptosis": 0
+      },
+      "curative_state": {
+        "Proliferation": 0,
+        "Apoptosis": 1
+      }
+    },
+    "rules": {
+      "IL6_stim": "IL6_stim",
+      "Chemo_DNA_damage": "Chemo_DNA_damage",
+      "T_11_14": "T_11_14",
+      "DEL17P": "DEL17P",
+      "T_4_14_MMSET": "T_4_14_MMSET",
+      "MYC_transloc": "MYC_transloc",
+      "KRAS_mut": "KRAS_mut",
+      "NRAS_mut": "NRAS_mut",
+      "RAS": "KRAS_mut  or  NRAS_mut",
+      "MEK": "RAS",
+      "ERK": "MEK",
+      "PI3K": "IL6_stim  or  RAS",
+      "AKT": "PI3K",
+      "mTOR": "AKT",
+      "STAT3": "IL6_stim",
+      "NFkB": "AKT  or  Chemo_DNA_damage",
+      "ATM_ATR": "Chemo_DNA_damage",
+      "P53": "ATM_ATR  and  not DEL17P",
+      "BCL2": "(T_11_14  or  NFkB)  and  not BAX",
+      "BCLxL": "(NFkB  or  STAT3)  and  not BAX",
+      "MCL1": "(AKT  or  STAT3  or  IL6_stim)  and  not BAX",
+      "XIAP": "AKT  and  not SMAC",
+      "BAX": "(P53  or  not BCL2  or  not BCLxL)  and  not MCL1",
+      "CytoC": "BAX",
+      "SMAC": "BAX",
+      "Caspase9": "CytoC  and  not XIAP",
+      "Caspase8": "Chemo_DNA_damage",
+      "Caspase3": "(Caspase9  or  Caspase8)  and  not XIAP",
+      "Apoptosis": "Caspase3",
+      "Proliferation": "(MYC_transloc  or  AKT  or  STAT3)  and  not Apoptosis"
+    }
+  }
+}

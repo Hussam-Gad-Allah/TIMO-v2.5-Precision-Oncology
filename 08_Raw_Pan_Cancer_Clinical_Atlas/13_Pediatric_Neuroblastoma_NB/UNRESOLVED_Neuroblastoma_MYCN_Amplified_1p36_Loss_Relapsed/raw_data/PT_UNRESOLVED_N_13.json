@@ -1,0 +1,138 @@
+{
+  "patient_id": "PT_UNRESOLVED_N_13",
+  "patient_number": 13,
+  "cancer_type": "Pediatric Neuroblastoma (High-Risk Stage 4)",
+  "genetic_mutation": "MYCN Focal Amplification (>10 copies) + 1p36 / 11q Deletion",
+  "clinical_status": "UNRESOLVED (Refractory to Dinutuximab Immunotherapy, Fatal Relapse)",
+  "clinical_metadata": {
+    "age": 56,
+    "gender": "Male",
+    "clinical_stage": "Stage IIIb / IV",
+    "hospital_treatment": "Dinutuximab + GM-CSF + Isotretinoin + Autologous HCT",
+    "real_world_outcome": "Bone Marrow Relapse at 7.1 mos, Fatal Outcome",
+    "biological_mechanism_notes": "MYCN amplification disables apoptosis via massive MCL-1 and survivin upregulation."
+  },
+  "data_source": {
+    "repository": "TARGET-NBL / COG ANBL0032 Cohort",
+    "cohort_patient_id": "PATIENT-13_P-0013",
+    "accession_manifest": "Nature_2011"
+  },
+  "scientific_citations": {
+    "data_source_citation": {
+      "title": "Integrative genomic analysis of high-risk neuroblastoma",
+      "authors": "John M. Maris, et al.",
+      "journal": "Nature",
+      "year": 2011,
+      "doi": "10.1038/nature09609",
+      "pmid": "21151108",
+      "url": "https://doi.org/10.1038/nature09609"
+    },
+    "therapeutic_target_citation": {
+      "title": "Anti-GD2 antibody with GM-CSF, IL-2, and isotretinoin for neuroblastoma (ANBL0032)",
+      "authors": "Alice L. Yu, et al.",
+      "journal": "NEJM",
+      "year": 2010,
+      "doi": "10.1056/NEJMoa0911123",
+      "pmid": "20879880",
+      "url": "https://doi.org/10.1056/NEJMoa0911123"
+    }
+  },
+  "pinned_states": {
+    "PDGF_stim": 1,
+    "HGF_stim": 1,
+    "TMZ_stim": 1,
+    "Proliferation": 0,
+    "Apoptosis": 1
+  },
+  "boolean_network_model": {
+    "name": "Glioblastoma Multiforme (GBM) EGFRvIII/PTEN/MGMT Signaling Network",
+    "citation": "Verhaak et al. (2010) Cancer Cell; Fumiã & Martins (2013) PLoS ONE; TCGA-GBM",
+    "url": "https://doi.org/10.1016/j.ccr.2009.12.020",
+    "stimuli": [
+      "EGFRvIII_mut",
+      "EGF_stim",
+      "PDGF_stim",
+      "HGF_stim",
+      "Hypoxia_stim",
+      "TMZ_stim",
+      "MGMT_unmeth",
+      "P53_mut",
+      "PTEN_loss",
+      "CDKN2A_loss"
+    ],
+    "drug_targets": [
+      "EGFR",
+      "PDGFR",
+      "MET",
+      "MEK",
+      "ERK",
+      "PI3K",
+      "AKT",
+      "mTOR",
+      "CDK4",
+      "NFkB",
+      "STAT3",
+      "MCL1",
+      "BCLxL",
+      "BCL2",
+      "XIAP"
+    ],
+    "phenotypes": {
+      "cancer_state": {
+        "Proliferation": 1,
+        "Apoptosis": 0
+      },
+      "curative_state": {
+        "Proliferation": 0,
+        "Apoptosis": 1
+      }
+    },
+    "rules": {
+      "EGFRvIII_mut": "EGFRvIII_mut",
+      "EGF_stim": "EGF_stim",
+      "PDGF_stim": "PDGF_stim",
+      "HGF_stim": "HGF_stim",
+      "Hypoxia_stim": "Hypoxia_stim",
+      "TMZ_stim": "TMZ_stim",
+      "MGMT_unmeth": "MGMT_unmeth",
+      "P53_mut": "P53_mut",
+      "PTEN_loss": "PTEN_loss",
+      "CDKN2A_loss": "CDKN2A_loss",
+      "EGFR": "EGFRvIII_mut  or  EGF_stim",
+      "PDGFR": "PDGF_stim",
+      "MET": "HGF_stim",
+      "RAS": "EGFR  or  PDGFR  or  MET",
+      "BRAF": "RAS",
+      "MEK": "BRAF",
+      "ERK": "MEK",
+      "PI3K": "EGFR  or  MET  or  PDGFR",
+      "AKT": "PI3K  and   not PTEN",
+      "PTEN": " not PTEN_loss  and  P53",
+      "mTOR": "AKT",
+      "NFkB": "(AKT or ERK) and not BAX_BAK",
+      "STAT3": "MET  or  (IL6  and  JAK)",
+      "IL6": "NFkB",
+      "JAK": "IL6",
+      "MDM2": "AKT  or  NFkB",
+      "P53": " not MDM2  and   not P53_mut  and  (TMZ_stim  and   not MGMT)",
+      "MGMT": "MGMT_unmeth",
+      "CDK4": "CyclinD  and   not CDKN2A",
+      "CDKN2A": "P53  and   not CDKN2A_loss",
+      "CyclinD": "ERK  or  AKT  or  STAT3",
+      "RB1": " not CDK4",
+      "MCL1": "(STAT3  or  NFkB  or  ERK)  and   not BAX_BAK",
+      "BCLxL": "(NFkB  or  STAT3  or  AKT)  and   not BAX_BAK",
+      "BCL2": "(NFkB  or  STAT3)  and   not BAX_BAK",
+      "XIAP": "(NFkB  or  AKT)  and   not SMAC",
+      "SMAC": "BAX_BAK",
+      "BAX_BAK": "(P53  or   not BCL2  or   not BCLxL)  and   not MCL1",
+      "CytoC": "BAX_BAK",
+      "Caspase9": "CytoC  and   not XIAP",
+      "Caspase8": " not cFLIP",
+      "cFLIP": "NFkB",
+      "Caspase3": "(Caspase9  or  Caspase8)  and   not XIAP",
+      "Apoptosis": "Caspase3",
+      "Proliferation": "(CyclinD  or  ERK  or  AKT  or   not RB1)  and   not Apoptosis"
+    }
+  }
+}

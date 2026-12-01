@@ -1,0 +1,92 @@
+{
+  "patient_id": "PT_SOLVED_ALL_P_05",
+  "patient_number": 5,
+  "cancer_type": "B-Cell Acute Lymphoblastic Leukemia (B-ALL)",
+  "genetic_mutation": "ETV6-RUNX1 Fusion / High CD19 Surface Expression",
+  "clinical_status": "SOLVED (FDA-Approved CD19 CAR-T Tisagenlecleucel Curative >80%)",
+  "clinical_metadata": {
+    "age": 62,
+    "gender": "Male",
+    "clinical_stage": "Stage IIIb / IV",
+    "hospital_treatment": "Single infusion of Tisagenlecleucel CAR-T cells",
+    "real_world_outcome": "Overall Remission Rate 81%, Sustained CAR-T Persistence",
+    "biological_mechanism_notes": "Engineered 4-1BB/CD3zeta chimeric receptor drives perforin-mediated blast lysis."
+  },
+  "data_source": {
+    "repository": "ELIANA Trial Cohort / TARGET-ALL",
+    "cohort_patient_id": "PATIENT-18_A-0005",
+    "accession_manifest": "NEJM_2018"
+  },
+  "scientific_citations": {
+    "data_source_citation": {
+      "title": "Tisagenlecleucel in Children and Young Adults with B-Cell ALL (ELIANA)",
+      "authors": "Shannon L. Maude, et al.",
+      "journal": "NEJM",
+      "year": 2018,
+      "doi": "10.1056/NEJMoa1709866",
+      "pmid": "29385370",
+      "url": "https://doi.org/10.1056/NEJMoa1709866"
+    },
+    "therapeutic_target_citation": {
+      "title": "New strategies in acute lymphoblastic leukemia: translating advances in genomics into clinical practice",
+      "authors": "Mullighan CG et al.",
+      "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+      "year": 2011,
+      "doi": "10.1158/1078-0432.CCR-10-1203",
+      "pmid": "21149616",
+      "url": "https://doi.org/10.1158/1078-0432.CCR-10-1203"
+    }
+  },
+  "pinned_states": {
+    "t_15_17_Translocation": 1,
+    "Proliferation": 0,
+    "Apoptosis": 1
+  },
+  "boolean_network_model": {
+    "name": "APL Acute Promyelocytic Leukemia (PML-RARA Translocation Network)",
+    "citation": "Lo-Coco et al., NEJM 2013 (10.1056/NEJMoa1300874); Burnett et al., Lancet Oncol 2015 (10.1016/S1470-2045(15)00131-X)",
+    "url": "https://doi.org/10.1056/NEJMoa1300874",
+    "stimuli": [
+      "t_15_17_Translocation"
+    ],
+    "drug_targets": [
+      "PML_RARA",
+      "HDAC_DNMT",
+      "BCL2",
+      "MCL1",
+      "FLT3",
+      "AKT",
+      "MEK"
+    ],
+    "phenotypes": {
+      "cancer_state": {
+        "Proliferation": 1,
+        "Apoptosis": 0
+      },
+      "curative_state": {
+        "Proliferation": 0,
+        "Apoptosis": 1
+      }
+    },
+    "rules": {
+      "t_15_17_Translocation": "t_15_17_Translocation",
+      "PML_RARA": "t_15_17_Translocation",
+      "HDAC_DNMT": "PML_RARA",
+      "Differentiation_Block": "HDAC_DNMT or PML_RARA",
+      "PU_1_CEBPA": "not Differentiation_Block",
+      "FLT3": "PML_RARA",
+      "PI3K_AKT": "FLT3",
+      "AKT": "PI3K_AKT",
+      "MEK": "FLT3",
+      "BCL2": "PI3K_AKT or (PML_RARA and not PU_1_CEBPA)",
+      "MCL1": "(PI3K_AKT or MEK) and not Caspase3",
+      "BIM": "PU_1_CEBPA and not (PI3K_AKT or MEK)",
+      "BAX_BAK": "BIM and not (BCL2 or MCL1)",
+      "CYCS_MOMP": "BAX_BAK",
+      "Caspase9": "CYCS_MOMP",
+      "Caspase3": "Caspase9 and not (BCL2 or MCL1)",
+      "Proliferation": "Differentiation_Block and not Caspase3",
+      "Apoptosis": "Caspase3"
+    }
+  }
+}

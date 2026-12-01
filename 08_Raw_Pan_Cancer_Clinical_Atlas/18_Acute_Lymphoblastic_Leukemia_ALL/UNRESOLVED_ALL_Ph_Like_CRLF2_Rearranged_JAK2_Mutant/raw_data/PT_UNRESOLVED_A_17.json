@@ -1,0 +1,92 @@
+{
+  "patient_id": "PT_UNRESOLVED_A_17",
+  "patient_number": 17,
+  "cancer_type": "Philadelphia Chromosome-Like B-ALL (Ph-Like ALL)",
+  "genetic_mutation": "CRLF2 Rearrangement + JAK2 R683G Mutation + IKZF1 Deletion",
+  "clinical_status": "UNRESOLVED (High Relapse Rate, Poor Response to Standard Chemotherapy)",
+  "clinical_metadata": {
+    "age": 72,
+    "gender": "Male",
+    "clinical_stage": "Stage IIIb / IV",
+    "hospital_treatment": "Ruxolitinib + Multi-agent chemotherapy",
+    "real_world_outcome": "Marrow relapse at 6.1 mos, high minimal residual disease",
+    "biological_mechanism_notes": "JAK/STAT constitutive activation coupled with Ikaros transcription loss causes chemoresistance."
+  },
+  "data_source": {
+    "repository": "Roberts et al. (NEJM 2014) / COG AALL1131",
+    "cohort_patient_id": "PATIENT-18_A-0017",
+    "accession_manifest": "NEJM_2014"
+  },
+  "scientific_citations": {
+    "data_source_citation": {
+      "title": "Targetable kinase-activating lesions in Ph-like acute lymphoblastic leukemia",
+      "authors": "Kathryn G. Roberts, et al.",
+      "journal": "NEJM",
+      "year": 2014,
+      "doi": "10.1056/NEJMoa1403088",
+      "pmid": "25207766",
+      "url": "https://doi.org/10.1056/NEJMoa1403088"
+    },
+    "therapeutic_target_citation": {
+      "title": "IKZF1 Deletions in Acute Lymphoblastic Leukemia",
+      "authors": "Charles G. Mullighan, et al.",
+      "journal": "NEJM",
+      "year": 2009,
+      "doi": "10.1056/NEJMoa0808253",
+      "pmid": "19129520",
+      "url": "https://doi.org/10.1056/NEJMoa0808253"
+    }
+  },
+  "pinned_states": {
+    "t_15_17_Translocation": 1,
+    "Proliferation": 0,
+    "Apoptosis": 1
+  },
+  "boolean_network_model": {
+    "name": "APL Acute Promyelocytic Leukemia (PML-RARA Translocation Network)",
+    "citation": "Lo-Coco et al., NEJM 2013 (10.1056/NEJMoa1300874); Burnett et al., Lancet Oncol 2015 (10.1016/S1470-2045(15)00131-X)",
+    "url": "https://doi.org/10.1056/NEJMoa1300874",
+    "stimuli": [
+      "t_15_17_Translocation"
+    ],
+    "drug_targets": [
+      "PML_RARA",
+      "HDAC_DNMT",
+      "BCL2",
+      "MCL1",
+      "FLT3",
+      "AKT",
+      "MEK"
+    ],
+    "phenotypes": {
+      "cancer_state": {
+        "Proliferation": 1,
+        "Apoptosis": 0
+      },
+      "curative_state": {
+        "Proliferation": 0,
+        "Apoptosis": 1
+      }
+    },
+    "rules": {
+      "t_15_17_Translocation": "t_15_17_Translocation",
+      "PML_RARA": "t_15_17_Translocation",
+      "HDAC_DNMT": "PML_RARA",
+      "Differentiation_Block": "HDAC_DNMT or PML_RARA",
+      "PU_1_CEBPA": "not Differentiation_Block",
+      "FLT3": "PML_RARA",
+      "PI3K_AKT": "FLT3",
+      "AKT": "PI3K_AKT",
+      "MEK": "FLT3",
+      "BCL2": "PI3K_AKT or (PML_RARA and not PU_1_CEBPA)",
+      "MCL1": "(PI3K_AKT or MEK) and not Caspase3",
+      "BIM": "PU_1_CEBPA and not (PI3K_AKT or MEK)",
+      "BAX_BAK": "BIM and not (BCL2 or MCL1)",
+      "CYCS_MOMP": "BAX_BAK",
+      "Caspase9": "CYCS_MOMP",
+      "Caspase3": "Caspase9 and not (BCL2 or MCL1)",
+      "Proliferation": "Differentiation_Block and not Caspase3",
+      "Apoptosis": "Caspase3"
+    }
+  }
+}

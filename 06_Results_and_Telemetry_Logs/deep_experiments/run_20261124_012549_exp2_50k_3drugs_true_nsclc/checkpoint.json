@@ -1,0 +1,977 @@
+{
+  "step": 10500,
+  "status": "biomedical_verified",
+  "best_unsat": 1,
+  "cur_unsat": 2,
+  "last_best_step": 2440,
+  "failures": 0,
+  "blocking_clauses_count": 37,
+  "synergies_count": 1,
+  "assignment": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+  ],
+  "best_assignment": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+  ],
+  "active_drugs": [
+    "AKT",
+    "ERK",
+    "mTOR"
+  ],
+  "blocking_clauses": [
+    [
+      -47,
+      -43,
+      -54
+    ],
+    [
+      -57,
+      -43,
+      -44
+    ],
+    [
+      -45,
+      -55,
+      -58
+    ],
+    [
+      -51,
+      -43,
+      -52
+    ],
+    [
+      -56
+    ],
+    [
+      -55,
+      -44,
+      -50
+    ],
+    [
+      -43,
+      -53,
+      -58
+    ],
+    [
+      -51,
+      -57,
+      -50
+    ],
+    [
+      -43,
+      -44,
+      -50
+    ],
+    [
+      -55,
+      -50,
+      -52
+    ],
+    [
+      -57,
+      -43,
+      -50
+    ],
+    [
+      -55,
+      -50
+    ],
+    [
+      -51,
+      -50,
+      -52
+    ],
+    [
+      -57,
+      -50,
+      -52
+    ],
+    [
+      -51,
+      -44,
+      -50
+    ],
+    [
+      -43,
+      -50,
+      -52
+    ],
+    [
+      -51,
+      -43,
+      -50
+    ],
+    [
+      -57,
+      -50,
+      -58
+    ],
+    [
+      -45,
+      -44,
+      -50
+    ],
+    [
+      -55
+    ],
+    [
+      -43,
+      -50,
+      -53
+    ],
+    [
+      -51,
+      -57,
+      -44
+    ]
+  ],
+  "evaluated_drug_sets": [
+    [
+      "BCL2",
+      "PI3K",
+      "XIAP"
+    ],
+    [
+      "AKT",
+      "ERK",
+      "mTOR"
+    ],
+    [
+      "BCL2",
+      "PI3K"
+    ],
+    [
+      "MCL1",
+      "MET",
+      "PI3K"
+    ],
+    [
+      "PI3K",
+      "XIAP"
+    ],
+    [
+      "AKT",
+      "PI3K"
+    ],
+    [
+      "AKT",
+      "mTOR"
+    ],
+    [
+      "MCL1",
+      "PI3K",
+      "mTOR"
+    ],
+    [
+      "EGFR",
+      "PI3K",
+      "STAT3"
+    ],
+    [
+      "BCL2",
+      "EGFR",
+      "PI3K"
+    ],
+    [
+      "EGFR",
+      "PI3K"
+    ],
+    [
+      "ALK",
+      "PI3K"
+    ],
+    [
+      "BCL2",
+      "EGFR",
+      "MET"
+    ],
+    [
+      "PI3K"
+    ],
+    [
+      "AKT",
+      "BCL2",
+      "PI3K"
+    ],
+    [
+      "MCL1",
+      "PI3K"
+    ],
+    [
+      "mTOR"
+    ],
+    [
+      "EGFR",
+      "MET"
+    ],
+    [
+      "EGFR",
+      "XIAP"
+    ],
+    [
+      "EGFR",
+      "STAT3",
+      "XIAP"
+    ],
+    [
+      "BCLxL"
+    ],
+    [
+      "AKT",
+      "MET",
+      "PI3K"
+    ],
+    [
+      "EGFR"
+    ],
+    [
+      "MCL1"
+    ],
+    [
+      "AKT",
+      "BCL2"
+    ],
+    [
+      "MET"
+    ],
+    [
+      "ALK",
+      "MCL1",
+      "XIAP"
+    ],
+    [
+      "AKT",
+      "PI3K",
+      "mTOR"
+    ],
+    [
+      "AKT",
+      "BCL2",
+      "MET"
+    ],
+    [
+      "EGFR",
+      "MET",
+      "PI3K"
+    ],
+    [
+      "BRAF",
+      "EGFR",
+      "NFkB"
+    ],
+    [
+      "EGFR",
+      "PI3K",
+      "mTOR"
+    ],
+    [
+      "AKT",
+      "EGFR",
+      "PI3K"
+    ],
+    [
+      "AKT"
+    ],
+    [
+      "AKT",
+      "EGFR",
+      "mTOR"
+    ],
+    [
+      "MET",
+      "PI3K"
+    ],
+    [
+      "BCL2",
+      "PI3K",
+      "mTOR"
+    ],
+    [
+      "ALK",
+      "MET",
+      "PI3K"
+    ]
+  ],
+  "blocking_history": [
+    {
+      "step": 90,
+      "candidate_drugs": [
+        "MET"
+      ],
+      "clause_literals": [
+        -44
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 95.46,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 120,
+      "candidate_drugs": [
+        "EGFR",
+        "MET"
+      ],
+      "clause_literals": [
+        -43,
+        -44
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 95.92,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 180,
+      "candidate_drugs": [
+        "BCL2",
+        "EGFR",
+        "MET"
+      ],
+      "clause_literals": [
+        -57,
+        -43,
+        -44
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 96.82,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 240,
+      "candidate_drugs": [
+        "mTOR"
+      ],
+      "clause_literals": [
+        -52
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 94.28,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 360,
+      "candidate_drugs": [
+        "AKT",
+        "mTOR"
+      ],
+      "clause_literals": [
+        -51,
+        -52
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 95.96,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 450,
+      "candidate_drugs": [
+        "AKT",
+        "EGFR",
+        "mTOR"
+      ],
+      "clause_literals": [
+        -51,
+        -43,
+        -52
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 96.48,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 690,
+      "candidate_drugs": [
+        "PI3K"
+      ],
+      "clause_literals": [
+        -50
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 95.54,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 780,
+      "candidate_drugs": [
+        "MET",
+        "PI3K"
+      ],
+      "clause_literals": [
+        -44,
+        -50
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 95.96,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 1230,
+      "candidate_drugs": [
+        "EGFR"
+      ],
+      "clause_literals": [
+        -43
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 95.3,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 1260,
+      "candidate_drugs": [
+        "EGFR",
+        "XIAP"
+      ],
+      "clause_literals": [
+        -43,
+        -58
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 98.92,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 1680,
+      "candidate_drugs": [
+        "AKT"
+      ],
+      "clause_literals": [
+        -51
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 95.78,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 2460,
+      "candidate_drugs": [
+        "AKT",
+        "PI3K"
+      ],
+      "clause_literals": [
+        -51,
+        -50
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 95.6,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 2520,
+      "candidate_drugs": [
+        "AKT",
+        "BCL2",
+        "PI3K"
+      ],
+      "clause_literals": [
+        -51,
+        -57,
+        -50
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 96.78,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 2550,
+      "candidate_drugs": [
+        "EGFR",
+        "PI3K"
+      ],
+      "clause_literals": [
+        -43,
+        -50
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 96.04,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 2610,
+      "candidate_drugs": [
+        "EGFR",
+        "MET",
+        "PI3K"
+      ],
+      "clause_literals": [
+        -43,
+        -44,
+        -50
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 97.7,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 4050,
+      "candidate_drugs": [
+        "BCL2",
+        "EGFR",
+        "PI3K"
+      ],
+      "clause_literals": [
+        -57,
+        -43,
+        -50
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 97.08,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 4530,
+      "candidate_drugs": [
+        "AKT",
+        "PI3K",
+        "mTOR"
+      ],
+      "clause_literals": [
+        -51,
+        -50,
+        -52
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 96.02,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 5550,
+      "candidate_drugs": [
+        "BCL2",
+        "PI3K"
+      ],
+      "clause_literals": [
+        -57,
+        -50
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 96.74,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 5820,
+      "candidate_drugs": [
+        "BCL2",
+        "PI3K",
+        "mTOR"
+      ],
+      "clause_literals": [
+        -57,
+        -50,
+        -52
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 96.84,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 6240,
+      "candidate_drugs": [
+        "AKT",
+        "MET",
+        "PI3K"
+      ],
+      "clause_literals": [
+        -51,
+        -44,
+        -50
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 96.16,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 7230,
+      "candidate_drugs": [
+        "EGFR",
+        "PI3K",
+        "mTOR"
+      ],
+      "clause_literals": [
+        -43,
+        -50,
+        -52
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 95.92,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 8340,
+      "candidate_drugs": [
+        "AKT",
+        "EGFR",
+        "PI3K"
+      ],
+      "clause_literals": [
+        -51,
+        -43,
+        -50
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 96.3,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 8460,
+      "candidate_drugs": [
+        "PI3K",
+        "XIAP"
+      ],
+      "clause_literals": [
+        -50,
+        -58
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 99.16,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 8520,
+      "candidate_drugs": [
+        "BCL2",
+        "PI3K",
+        "XIAP"
+      ],
+      "clause_literals": [
+        -57,
+        -50,
+        -58
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 99.38,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 8550,
+      "candidate_drugs": [
+        "ALK",
+        "PI3K"
+      ],
+      "clause_literals": [
+        -45,
+        -50
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 95.08,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 9090,
+      "candidate_drugs": [
+        "ALK",
+        "MET",
+        "PI3K"
+      ],
+      "clause_literals": [
+        -45,
+        -44,
+        -50
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 96.44,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 10110,
+      "candidate_drugs": [
+        "AKT",
+        "BCL2"
+      ],
+      "clause_literals": [
+        -51,
+        -57
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 97.2,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    },
+    {
+      "step": 10470,
+      "candidate_drugs": [
+        "AKT",
+        "BCL2",
+        "MET"
+      ],
+      "clause_literals": [
+        -51,
+        -57,
+        -44
+      ],
+      "verdict": "REJECTED_INEFFECTIVE_OR_UNSTABLE",
+      "apoptosis_rate_clean": 0.0,
+      "apoptosis_rate_noisy": 97.0,
+      "biological_rationale": "Insufficient apoptotic commitment under asynchronous Monte Carlo dynamics"
+    }
+  ],
+  "synergy_history": [
+    {
+      "step": 5441,
+      "cluster_indices": [
+        39,
+        67
+      ],
+      "cluster_symbols": [
+        "Caspase3",
+        "AUX_AND_24_67"
+      ],
+      "rates": [
+        0.9998958110809326,
+        0.7999991774559021
+      ],
+      "unsat_before": 13,
+      "unsat_after": 12
+    }
+  ],
+  "cnf_path": "E:\\Research II - PhD\\TIMO_v2_Precision_Oncology\\08_Raw_Pan_Cancer_Clinical_Atlas\\01_Lung_Cancer_NSCLC\\UNRESOLVED_NSCLC_KRAS_G12C_STK11_KEAP1_Refractory\\cnf\\PT_UNRESOLVED_N_01.cnf",
+  "mapping_path": "E:\\Research II - PhD\\TIMO_v2_Precision_Oncology\\08_Raw_Pan_Cancer_Clinical_Atlas\\01_Lung_Cancer_NSCLC\\UNRESOLVED_NSCLC_KRAS_G12C_STK11_KEAP1_Refractory\\cnf\\PT_UNRESOLVED_N_01.mapping.json",
+  "model_name": "Non-Small Cell Lung Cancer (NSCLC) Oncogenic Signaling Network",
+  "seed": 42,
+  "noise_percent": 10.0,
+  "timestamp": "2026-11-24 01:30:21",
+  "cpu_percent": 0.0,
+  "ram_rss_mb": 1256.47,
+  "ram_peak_mb": 1277.03,
+  "system_ram_total_gb": 31.11,
+  "elapsed_seconds": 271.12
+}

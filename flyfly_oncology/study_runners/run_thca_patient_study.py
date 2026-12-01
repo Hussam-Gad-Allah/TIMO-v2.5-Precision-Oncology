@@ -1,0 +1,42 @@
+#!/usr/bin/env python3
+import csv, json, os, sys, time
+from datetime import datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from flyfly_oncology.fly_oncology_solver import FlyOncologySolver, OncologySolverConfig
+from flyfly_oncology.telemetry_logger import OncologyTelemetryLogger
+from flyfly_oncology.dataset_downloader import load_model
+
+def run_thca_study():
+    graph_path = ROOT / "flyfly_sat" / "data" / "processed" / "graph_core.pt"
+    if not graph_path.exists():
+        graph_path = ROOT / "data" / "processed" / "graph_core.pt"
+    patient_dir = ROOT / "flyfly_oncology" / "data" / "benchmarks" / "thca_patients"
+    patient_cnfs = sorted(list(patient_dir.glob("thca_pt*.cnf")))
+    ledger_path = patient_dir / "THCA_PATIENTS_CLINICAL_TRUTH_LEDGER.json"
+    clinical_ledger = {}
+    if ledger_path.exists():
+        with open(ledger_path, "r", encoding="utf-8") as f:
+            clinical_ledger = json.load(f)
+    model_dict = load_model("thca")
+    log_base = ROOT / "flyfly_oncology" / "logs" / f"thca_8_patient_study_{datetime.now().strftime('%Y%m%d_%H%M%S')}"
+    log_base.mkdir(parents=True, exist_ok=True)
+    print("=" * 84)
+    print("      VIRTUAL DROSOPHILA SNN DISCOVERY: 8 REAL THYROID CARCINOMA (THCA - PAPILLARY, ANAPLASTIC, MEDULLARY) PATIENTS")
+    print("=" * 84)
+    for idx, cnf_path in enumerate(patient_cnfs, 1):
+        b_id = cnf_path.stem
+        map_path = cnf_path.with_suffix(".mapping.json")
+        with open(map_path, "r", encoding="utf-8") as f:
+            mapping = json.load(f)
+        cfg = OncologySolverConfig(max_steps=5000, seed=42, max_allowed_drugs=3, target_apoptosis=90.0, validation_noise=0.02)
+        logger = OncologyTelemetryLogger(base_log_dir=log_base, run_name=f"{b_id}_s42", noise_percent=2.0)
+        solver = FlyOncologySolver(cnf_path=cnf_path, mapping_path=map_path, model_dict=model_dict, graph_path=graph_path, cfg=cfg, logger=logger, pinned_vars=mapping.get("pinned_variables", {}))
+        res = solver.solve()
+        print(f"  [✓] {b_id}: Active Regimen: {' + '.join(res.get('active_drugs', []))} | Apoptosis: {res.get('apoptosis_rate_noisy', 0.0):.1f}%")
+
+if __name__ == "__main__":
+    run_thca_study()

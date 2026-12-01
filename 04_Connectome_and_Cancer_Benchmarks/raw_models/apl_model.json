@@ -1,0 +1,47 @@
+{
+  "name": "APL Acute Promyelocytic Leukemia (PML-RARA Translocation Network)",
+  "citation": "Lo-Coco et al., NEJM 2013 (10.1056/NEJMoa1300874); Burnett et al., Lancet Oncol 2015 (10.1016/S1470-2045(15)00131-X)",
+  "url": "https://doi.org/10.1056/NEJMoa1300874",
+  "stimuli": [
+    "t_15_17_Translocation"
+  ],
+  "drug_targets": [
+    "PML_RARA",
+    "HDAC_DNMT",
+    "BCL2",
+    "MCL1",
+    "FLT3",
+    "AKT",
+    "MEK"
+  ],
+  "phenotypes": {
+    "cancer_state": {
+      "Proliferation": 1,
+      "Apoptosis": 0
+    },
+    "curative_state": {
+      "Proliferation": 0,
+      "Apoptosis": 1
+    }
+  },
+  "rules": {
+    "t_15_17_Translocation": "t_15_17_Translocation",
+    "PML_RARA": "t_15_17_Translocation",
+    "HDAC_DNMT": "PML_RARA",
+    "Differentiation_Block": "HDAC_DNMT or PML_RARA",
+    "PU_1_CEBPA": "not Differentiation_Block",
+    "FLT3": "PML_RARA",
+    "PI3K_AKT": "FLT3",
+    "AKT": "PI3K_AKT",
+    "MEK": "FLT3",
+    "BCL2": "PI3K_AKT or (PML_RARA and not PU_1_CEBPA)",
+    "MCL1": "(PI3K_AKT or MEK) and not Caspase3",
+    "BIM": "PU_1_CEBPA and not (PI3K_AKT or MEK)",
+    "BAX_BAK": "BIM and not (BCL2 or MCL1)",
+    "CYCS_MOMP": "BAX_BAK",
+    "Caspase9": "CYCS_MOMP",
+    "Caspase3": "Caspase9 and not (BCL2 or MCL1)",
+    "Proliferation": "Differentiation_Block and not Caspase3",
+    "Apoptosis": "Caspase3"
+  }
+}

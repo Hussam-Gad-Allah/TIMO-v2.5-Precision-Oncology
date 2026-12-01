@@ -1,0 +1,112 @@
+{
+  "patient_id": "PT_UNRESOLVED_C_09",
+  "patient_number": 9,
+  "cancer_type": "Chronic Myeloid Leukemia (CML - Myeloid Blast Crisis)",
+  "genetic_mutation": "BCR-ABL1 Compound T315I Gatekeeper + Additional Chromosomal Hits",
+  "clinical_status": "UNRESOLVED (Fulminant Acute Transformation, High Mortality)",
+  "clinical_metadata": {
+    "age": 78,
+    "gender": "Male",
+    "clinical_stage": "Stage IV Metastatic",
+    "hospital_treatment": "Ponatinib + Chemotherapy salvage",
+    "real_world_outcome": "Blast Crisis Progression, Death at 4.9 mos",
+    "biological_mechanism_notes": "Compound gatekeeper mutations abolish all kinase inhibitor bindings."
+  },
+  "data_source": {
+    "repository": "PACE Trial / MD Anderson CML Cohort",
+    "cohort_patient_id": "PATIENT-16_C-0009",
+    "accession_manifest": "NEJM_2013"
+  },
+  "scientific_citations": {
+    "data_source_citation": {
+      "title": "Ponatinib in refractory Philadelphia chromosome-positive leukemias (PACE)",
+      "authors": "Jorge E. Cortes, et al.",
+      "journal": "NEJM",
+      "year": 2013,
+      "doi": "10.1056/NEJMoa1306494",
+      "pmid": "24195548",
+      "url": "https://doi.org/10.1056/NEJMoa1306494"
+    },
+    "therapeutic_target_citation": {
+      "title": "Mechanisms of resistance to ponatinib in CML",
+      "authors": "Zabriskie et al.",
+      "journal": "Cancer Cell",
+      "year": 2014,
+      "doi": "10.1016/j.ccr.2014.07.006",
+      "pmid": "25117711",
+      "url": "https://doi.org/10.1016/j.ccr.2014.07.006"
+    }
+  },
+  "pinned_states": {
+    "Philadelphia_Chromosome": 1,
+    "Microenv_Cytokines": 1,
+    "Proliferation": 0,
+    "Apoptosis": 1
+  },
+  "boolean_network_model": {
+    "name": "CML Chronic Myeloid Leukemia (BCR-ABL1 Landmark Network)",
+    "citation": "Druker et al., NEJM 2001 (10.1056/NEJMoa002998); Baccarani et al., Blood 2013 (10.1182/blood-2013-05-501569)",
+    "url": "https://doi.org/10.1056/NEJM200104053441401",
+    "stimuli": [
+      "Philadelphia_Chromosome"
+    ],
+    "drug_targets": [
+      "BCR_ABL1",
+      "JAK2",
+      "STAT5",
+      "PI3K",
+      "AKT",
+      "mTOR",
+      "RAS",
+      "RAF",
+      "MEK",
+      "ERK",
+      "MYC",
+      "BCL2",
+      "BclxL",
+      "MCL1",
+      "CRKL"
+    ],
+    "phenotypes": {
+      "cancer_state": {
+        "Proliferation": 1,
+        "Apoptosis": 0
+      },
+      "curative_state": {
+        "Proliferation": 0,
+        "Apoptosis": 1
+      }
+    },
+    "rules": {
+      "Philadelphia_Chromosome": "Philadelphia_Chromosome",
+      "Microenv_Cytokines": "Microenv_Cytokines",
+      "BCR_ABL1": "Philadelphia_Chromosome",
+      "CRKL": "BCR_ABL1",
+      "GRB2_GAB2": "BCR_ABL1 or CRKL",
+      "SOS": "GRB2_GAB2",
+      "RAS": "SOS",
+      "RAF": "RAS",
+      "MEK": "RAF",
+      "ERK": "MEK",
+      "PI3K": "GRB2_GAB2 or BCR_ABL1 or Microenv_Cytokines",
+      "AKT": "PI3K",
+      "mTOR": "AKT",
+      "JAK2": "BCR_ABL1 or Microenv_Cytokines",
+      "STAT5": "JAK2 or BCR_ABL1",
+      "BAD": "not AKT",
+      "BclxL": "STAT5 and not BAD",
+      "MCL1": "(STAT5 or mTOR) and not Caspase3",
+      "BCL2": "AKT and not BAD",
+      "FOXO3A": "not AKT",
+      "BIM": "FOXO3A and not ERK",
+      "BAX_BAK": "BIM and not (BCL2 or BclxL or MCL1)",
+      "CYCS_MOMP": "BAX_BAK",
+      "Caspase9": "CYCS_MOMP",
+      "Caspase3": "Caspase9 and not (BCL2 or BclxL or MCL1)",
+      "MYC": "(STAT5 or ERK) and not Caspase3",
+      "CyclinD1": "(ERK or mTOR) and not Caspase3",
+      "Proliferation": "CyclinD1 and MYC and not Caspase3",
+      "Apoptosis": "Caspase3"
+    }
+  }
+}

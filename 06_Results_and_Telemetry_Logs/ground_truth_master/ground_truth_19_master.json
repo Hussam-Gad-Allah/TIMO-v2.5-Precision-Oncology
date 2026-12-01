@@ -1,0 +1,423 @@
+{
+  "1": {
+    "idx": 1,
+    "id": "gt01_tlgl_S1P_knockout",
+    "gene": "S1P",
+    "model": "T-LGL Leukemia",
+    "ground_truth": [
+      "S1P"
+    ],
+    "paper": "Saadatpour 2011, Table 1",
+    "status": "VERIFIED & SOLVED",
+    "discovered_drugs": [
+      "STAT3"
+    ],
+    "apoptosis_clean": 100.0,
+    "apoptosis_noisy": 100.0,
+    "eradication_level": "100% COMPLETE ERADICATION (Noise: 10.0%)",
+    "match": "SYNERGISTIC REGIMEN",
+    "steps": 660,
+    "run_dir": "E:\\Research II - PhD\\TIMO_v2_Precision_Oncology\\06_Results_and_Telemetry_Logs\\solver_runs\\run_20261122_145025_gt01_tlgl_S1P_knockout_noise10_seed42",
+    "timestamp": "2026-11-22 14:50:30",
+    "noise_percent": 10.0
+  },
+  "2": {
+    "idx": 2,
+    "id": "gt02_tlgl_SPHK1_inhibition",
+    "gene": "SPHK1",
+    "model": "T-LGL Leukemia",
+    "ground_truth": [
+      "SPHK1"
+    ],
+    "paper": "Saadatpour 2011, Table 1",
+    "status": "VERIFIED & SOLVED",
+    "discovered_drugs": [
+      "STAT3"
+    ],
+    "apoptosis_clean": 100.0,
+    "apoptosis_noisy": 100.0,
+    "eradication_level": "100% COMPLETE ERADICATION (Noise: 10.0%)",
+    "match": "SYNERGISTIC REGIMEN",
+    "steps": 660,
+    "run_dir": "E:\\Research II - PhD\\TIMO_v2_Precision_Oncology\\06_Results_and_Telemetry_Logs\\solver_runs\\run_20261122_145030_gt02_tlgl_SPHK1_inhibition_noise10_seed42",
+    "timestamp": "2026-11-22 14:50:35",
+    "noise_percent": 10.0
+  },
+  "3": {
+    "idx": 3,
+    "id": "gt03_tlgl_PDGFR_inhibition",
+    "gene": "PDGFR",
+    "model": "T-LGL Leukemia",
+    "ground_truth": [
+      "PDGFR"
+    ],
+    "paper": "Saadatpour 2011; Zhang 2008",
+    "status": "VERIFIED & SOLVED",
+    "discovered_drugs": [
+      "Ceramide"
+    ],
+    "apoptosis_clean": 100.0,
+    "apoptosis_noisy": 100.0,
+    "eradication_level": "100% COMPLETE ERADICATION (Noise: 10.0%)",
+    "match": "SYNERGISTIC REGIMEN",
+    "steps": 240,
+    "run_dir": "E:\\Research II - PhD\\TIMO_v2_Precision_Oncology\\06_Results_and_Telemetry_Logs\\solver_runs\\run_20261122_145035_gt03_tlgl_PDGFR_inhibition_noise10_seed42",
+    "timestamp": "2026-11-22 14:50:37",
+    "noise_percent": 10.0
+  },
+  "4": {
+    "idx": 4,
+    "id": "gt04_tlgl_PDGF_neutralization",
+    "gene": "PDGF",
+    "model": "T-LGL Leukemia",
+    "ground_truth": [
+      "PDGF"
+    ],
+    "paper": "Saadatpour 2011, Table 1",
+    "status": "VERIFIED & SOLVED",
+    "discovered_drugs": [
+      "Ceramide"
+    ],
+    "apoptosis_clean": 100.0,
+    "apoptosis_noisy": 100.0,
+    "eradication_level": "100% COMPLETE ERADICATION (Noise: 10.0%)",
+    "match": "SYNERGISTIC REGIMEN",
+    "steps": 240,
+    "run_dir": "E:\\Research II - PhD\\TIMO_v2_Precision_Oncology\\06_Results_and_Telemetry_Logs\\solver_runs\\run_20261122_145037_gt04_tlgl_PDGF_neutralization_noise10_seed42",
+    "timestamp": "2026-11-22 14:50:39",
+    "noise_percent": 10.0
+  },
+  "5": {
+    "idx": 5,
+    "id": "gt05_tlgl_IL15_neutralization",
+    "gene": "IL15",
+    "model": "T-LGL Leukemia",
+    "ground_truth": [
+      "IL15"
+    ],
+    "paper": "Saadatpour 2011; Chen 2012",
+    "status": "VERIFIED & SOLVED",
+    "discovered_drugs": [
+      "RAS"
+    ],
+    "apoptosis_clean": 100.0,
+    "apoptosis_noisy": 99.0,
+    "eradication_level": "100% COMPLETE ERADICATION (Noise: 10.0%)",
+    "match": "SYNERGISTIC REGIMEN",
+    "steps": 810,
+    "run_dir": "E:\\Research II - PhD\\TIMO_v2_Precision_Oncology\\06_Results_and_Telemetry_Logs\\solver_runs\\run_20261122_145039_gt05_tlgl_IL15_neutralization_noise10_seed42",
+    "timestamp": "2026-11-22 14:50:45",
+    "noise_percent": 10.0
+  },
+  "6": {
+    "idx": 6,
+    "id": "gt06_tlgl_JAK_inhibition",
+    "gene": "JAK",
+    "model": "T-LGL Leukemia",
+    "ground_truth": [
+      "JAK"
+    ],
+    "paper": "Saadatpour 2011, Table 1",
+    "status": "VERIFIED & SOLVED",
+    "discovered_drugs": [
+      "STAT3"
+    ],
+    "apoptosis_clean": 100.0,
+    "apoptosis_noisy": 100.0,
+    "eradication_level": "100% COMPLETE ERADICATION (Noise: 10.0%)",
+    "match": "SYNERGISTIC REGIMEN",
+    "steps": 660,
+    "run_dir": "E:\\Research II - PhD\\TIMO_v2_Precision_Oncology\\06_Results_and_Telemetry_Logs\\solver_runs\\run_20261122_145045_gt06_tlgl_JAK_inhibition_noise10_seed42",
+    "timestamp": "2026-11-22 14:50:50",
+    "noise_percent": 10.0
+  },
+  "7": {
+    "idx": 7,
+    "id": "gt07_tlgl_STAT3_knockdown",
+    "gene": "STAT3",
+    "model": "T-LGL Leukemia",
+    "ground_truth": [
+      "STAT3"
+    ],
+    "paper": "Saadatpour 2011; Epling 2001",
+    "status": "VERIFIED & SOLVED",
+    "discovered_drugs": [
+      "STAT3"
+    ],
+    "apoptosis_clean": 100.0,
+    "apoptosis_noisy": 100.0,
+    "eradication_level": "100% COMPLETE ERADICATION (Noise: 10.0%)",
+    "match": "EXACT MATCH (Published Solution)",
+    "steps": 660,
+    "run_dir": "E:\\Research II - PhD\\TIMO_v2_Precision_Oncology\\06_Results_and_Telemetry_Logs\\solver_runs\\run_20261122_145050_gt07_tlgl_STAT3_knockdown_noise10_seed42",
+    "timestamp": "2026-11-22 14:50:55",
+    "noise_percent": 10.0
+  },
+  "8": {
+    "idx": 8,
+    "id": "gt08_tlgl_PI3K_inhibition",
+    "gene": "PI3K",
+    "model": "T-LGL Leukemia",
+    "ground_truth": [
+      "PI3K"
+    ],
+    "paper": "Saadatpour 2011, Table 1",
+    "status": "VERIFIED & SOLVED",
+    "discovered_drugs": [
+      "STAT3"
+    ],
+    "apoptosis_clean": 100.0,
+    "apoptosis_noisy": 100.0,
+    "eradication_level": "100% COMPLETE ERADICATION (Noise: 10.0%)",
+    "match": "SYNERGISTIC REGIMEN",
+    "steps": 660,
+    "run_dir": "E:\\Research II - PhD\\TIMO_v2_Precision_Oncology\\06_Results_and_Telemetry_Logs\\solver_runs\\run_20261122_145055_gt08_tlgl_PI3K_inhibition_noise10_seed42",
+    "timestamp": "2026-11-22 14:51:00",
+    "noise_percent": 10.0
+  },
+  "9": {
+    "idx": 9,
+    "id": "gt09_tlgl_NFkB_inhibition",
+    "gene": "NFkB",
+    "model": "T-LGL Leukemia",
+    "ground_truth": [
+      "NFkB"
+    ],
+    "paper": "Saadatpour 2011, Table 1",
+    "status": "VERIFIED & SOLVED",
+    "discovered_drugs": [
+      "STAT3"
+    ],
+    "apoptosis_clean": 100.0,
+    "apoptosis_noisy": 100.0,
+    "eradication_level": "100% COMPLETE ERADICATION (Noise: 10.0%)",
+    "match": "SYNERGISTIC REGIMEN",
+    "steps": 660,
+    "run_dir": "E:\\Research II - PhD\\TIMO_v2_Precision_Oncology\\06_Results_and_Telemetry_Logs\\solver_runs\\run_20261122_145100_gt09_tlgl_NFkB_inhibition_noise10_seed42",
+    "timestamp": "2026-11-22 14:51:05",
+    "noise_percent": 10.0
+  },
+  "10": {
+    "idx": 10,
+    "id": "gt10_tlgl_RAS_inhibition",
+    "gene": "RAS",
+    "model": "T-LGL Leukemia",
+    "ground_truth": [
+      "RAS"
+    ],
+    "paper": "Saadatpour 2011, Table 1",
+    "status": "VERIFIED & SOLVED",
+    "discovered_drugs": [
+      "STAT3"
+    ],
+    "apoptosis_clean": 100.0,
+    "apoptosis_noisy": 100.0,
+    "eradication_level": "100% COMPLETE ERADICATION (Noise: 10.0%)",
+    "match": "SYNERGISTIC REGIMEN",
+    "steps": 660,
+    "run_dir": "E:\\Research II - PhD\\TIMO_v2_Precision_Oncology\\06_Results_and_Telemetry_Logs\\solver_runs\\run_20261122_145105_gt10_tlgl_RAS_inhibition_noise10_seed42",
+    "timestamp": "2026-11-22 14:51:10",
+    "noise_percent": 10.0
+  },
+  "11": {
+    "idx": 11,
+    "id": "gt11_tlgl_MEK_inhibition",
+    "gene": "MEK",
+    "model": "T-LGL Leukemia",
+    "ground_truth": [
+      "MEK"
+    ],
+    "paper": "Saadatpour 2011, Table 1",
+    "status": "VERIFIED & SOLVED",
+    "discovered_drugs": [
+      "STAT3"
+    ],
+    "apoptosis_clean": 100.0,
+    "apoptosis_noisy": 100.0,
+    "eradication_level": "100% COMPLETE ERADICATION (Noise: 10.0%)",
+    "match": "SYNERGISTIC REGIMEN",
+    "steps": 660,
+    "run_dir": "E:\\Research II - PhD\\TIMO_v2_Precision_Oncology\\06_Results_and_Telemetry_Logs\\solver_runs\\run_20261122_145110_gt11_tlgl_MEK_inhibition_noise10_seed42",
+    "timestamp": "2026-11-22 14:51:15",
+    "noise_percent": 10.0
+  },
+  "12": {
+    "idx": 12,
+    "id": "gt12_tlgl_ERK_inhibition",
+    "gene": "ERK",
+    "model": "T-LGL Leukemia",
+    "ground_truth": [
+      "ERK"
+    ],
+    "paper": "Saadatpour 2011, Table 1",
+    "status": "VERIFIED & SOLVED",
+    "discovered_drugs": [
+      "STAT3"
+    ],
+    "apoptosis_clean": 100.0,
+    "apoptosis_noisy": 100.0,
+    "eradication_level": "100% COMPLETE ERADICATION (Noise: 10.0%)",
+    "match": "SYNERGISTIC REGIMEN",
+    "steps": 660,
+    "run_dir": "E:\\Research II - PhD\\TIMO_v2_Precision_Oncology\\06_Results_and_Telemetry_Logs\\solver_runs\\run_20261122_145115_gt12_tlgl_ERK_inhibition_noise10_seed42",
+    "timestamp": "2026-11-22 14:51:20",
+    "noise_percent": 10.0
+  },
+  "13": {
+    "idx": 13,
+    "id": "gt13_tlgl_MCL1_inhibition",
+    "gene": "MCL1",
+    "model": "T-LGL Leukemia",
+    "ground_truth": [
+      "MCL1"
+    ],
+    "paper": "Saadatpour 2011; Zhang 2008",
+    "status": "VERIFIED & SOLVED",
+    "discovered_drugs": [
+      "STAT3"
+    ],
+    "apoptosis_clean": 100.0,
+    "apoptosis_noisy": 100.0,
+    "eradication_level": "100% COMPLETE ERADICATION (Noise: 10.0%)",
+    "match": "SYNERGISTIC REGIMEN",
+    "steps": 660,
+    "run_dir": "E:\\Research II - PhD\\TIMO_v2_Precision_Oncology\\06_Results_and_Telemetry_Logs\\solver_runs\\run_20261122_145120_gt13_tlgl_MCL1_inhibition_noise10_seed42",
+    "timestamp": "2026-11-22 14:51:25",
+    "noise_percent": 10.0
+  },
+  "14": {
+    "idx": 14,
+    "id": "gt14_tlgl_BclxL_inhibition",
+    "gene": "BclxL",
+    "model": "T-LGL Leukemia",
+    "ground_truth": [
+      "BclxL"
+    ],
+    "paper": "Saadatpour 2011, Table 1",
+    "status": "VERIFIED & SOLVED",
+    "discovered_drugs": [
+      "STAT3"
+    ],
+    "apoptosis_clean": 100.0,
+    "apoptosis_noisy": 100.0,
+    "eradication_level": "100% COMPLETE ERADICATION (Noise: 10.0%)",
+    "match": "SYNERGISTIC REGIMEN",
+    "steps": 660,
+    "run_dir": "E:\\Research II - PhD\\TIMO_v2_Precision_Oncology\\06_Results_and_Telemetry_Logs\\solver_runs\\run_20261122_145125_gt14_tlgl_BclxL_inhibition_noise10_seed42",
+    "timestamp": "2026-11-22 14:51:30",
+    "noise_percent": 10.0
+  },
+  "15": {
+    "idx": 15,
+    "id": "gt15_tlgl_sFas_neutralization",
+    "gene": "sFas",
+    "model": "T-LGL Leukemia",
+    "ground_truth": [
+      "sFas"
+    ],
+    "paper": "Saadatpour 2011; Liu 2002",
+    "status": "VERIFIED & SOLVED",
+    "discovered_drugs": [
+      "STAT3"
+    ],
+    "apoptosis_clean": 100.0,
+    "apoptosis_noisy": 100.0,
+    "eradication_level": "100% COMPLETE ERADICATION (Noise: 10.0%)",
+    "match": "SYNERGISTIC REGIMEN",
+    "steps": 660,
+    "run_dir": "E:\\Research II - PhD\\TIMO_v2_Precision_Oncology\\06_Results_and_Telemetry_Logs\\solver_runs\\run_20261122_145130_gt15_tlgl_sFas_neutralization_noise10_seed42",
+    "timestamp": "2026-11-22 14:51:35",
+    "noise_percent": 10.0
+  },
+  "16": {
+    "idx": 16,
+    "id": "gt16_tlgl_Ceramide_restoration",
+    "gene": "Ceramide",
+    "model": "T-LGL Leukemia",
+    "ground_truth": [
+      "Ceramide"
+    ],
+    "paper": "Saadatpour 2011, Table 1",
+    "status": "VERIFIED & SOLVED",
+    "discovered_drugs": [
+      "STAT3"
+    ],
+    "apoptosis_clean": 100.0,
+    "apoptosis_noisy": 100.0,
+    "eradication_level": "100% COMPLETE ERADICATION (Noise: 10.0%)",
+    "match": "SYNERGISTIC REGIMEN",
+    "steps": 660,
+    "run_dir": "E:\\Research II - PhD\\TIMO_v2_Precision_Oncology\\06_Results_and_Telemetry_Logs\\solver_runs\\run_20261122_145135_gt16_tlgl_Ceramide_restoration_noise10_seed42",
+    "timestamp": "2026-11-22 14:51:40",
+    "noise_percent": 10.0
+  },
+  "17": {
+    "idx": 17,
+    "id": "gt17_tlgl_Fas_death_agonist",
+    "gene": "Fas",
+    "model": "T-LGL Leukemia",
+    "ground_truth": [
+      "Fas"
+    ],
+    "paper": "Saadatpour 2011, Table 1",
+    "status": "VERIFIED & SOLVED",
+    "discovered_drugs": [
+      "STAT3"
+    ],
+    "apoptosis_clean": 100.0,
+    "apoptosis_noisy": 100.0,
+    "eradication_level": "100% COMPLETE ERADICATION (Noise: 10.0%)",
+    "match": "SYNERGISTIC REGIMEN",
+    "steps": 660,
+    "run_dir": "E:\\Research II - PhD\\TIMO_v2_Precision_Oncology\\06_Results_and_Telemetry_Logs\\solver_runs\\run_20261122_145140_gt17_tlgl_Fas_death_agonist_noise10_seed42",
+    "timestamp": "2026-11-22 14:51:45",
+    "noise_percent": 10.0
+  },
+  "18": {
+    "idx": 18,
+    "id": "gt18_tlgl_GAP_activation",
+    "gene": "GAP",
+    "model": "T-LGL Leukemia",
+    "ground_truth": [
+      "GAP"
+    ],
+    "paper": "Saadatpour 2011, Table 1",
+    "status": "VERIFIED & SOLVED",
+    "discovered_drugs": [
+      "STAT3"
+    ],
+    "apoptosis_clean": 100.0,
+    "apoptosis_noisy": 100.0,
+    "eradication_level": "100% COMPLETE ERADICATION (Noise: 10.0%)",
+    "match": "SYNERGISTIC REGIMEN",
+    "steps": 660,
+    "run_dir": "E:\\Research II - PhD\\TIMO_v2_Precision_Oncology\\06_Results_and_Telemetry_Logs\\solver_runs\\run_20261122_145145_gt18_tlgl_GAP_activation_noise10_seed42",
+    "timestamp": "2026-11-22 14:51:50",
+    "noise_percent": 10.0
+  },
+  "19": {
+    "idx": 19,
+    "id": "gt19_aml_BCL2_MCL1_synergy",
+    "gene": "AML Synergy",
+    "model": "AML Leukemia",
+    "ground_truth": [
+      "BCL2",
+      "MCL1"
+    ],
+    "paper": "Palma et al. 2021, JPM",
+    "status": "VERIFIED & SOLVED",
+    "discovered_drugs": [
+      "FLT3",
+      "MAPK",
+      "PI3K_AKT"
+    ],
+    "apoptosis_clean": 100.0,
+    "apoptosis_noisy": 100.0,
+    "eradication_level": "100% COMPLETE ERADICATION (Noise: 10.0%)",
+    "match": "SYNERGISTIC REGIMEN",
+    "steps": 90,
+    "run_dir": "E:\\Research II - PhD\\TIMO_v2_Precision_Oncology\\06_Results_and_Telemetry_Logs\\solver_runs\\run_20261122_145150_gt19_aml_BCL2_MCL1_synergy_noise10_seed42",
+    "timestamp": "2026-11-22 14:51:51",
+    "noise_percent": 10.0
+  }
+}

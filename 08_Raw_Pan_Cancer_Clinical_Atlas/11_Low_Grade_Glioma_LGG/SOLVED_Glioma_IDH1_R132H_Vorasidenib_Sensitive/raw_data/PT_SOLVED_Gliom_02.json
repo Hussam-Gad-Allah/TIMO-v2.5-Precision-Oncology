@@ -1,0 +1,138 @@
+{
+  "patient_id": "PT_SOLVED_Gliom_02",
+  "patient_number": 2,
+  "cancer_type": "Diffuse Low-Grade Glioma / Astrocytoma (LGG Grade 2)",
+  "genetic_mutation": "IDH1 R132H Canonical Mutation + 1p/19q Co-Deletion",
+  "clinical_status": "SOLVED (FDA-Approved Dual IDH1/IDH2 Inhibitor Vorasidenib)",
+  "clinical_metadata": {
+    "age": 50,
+    "gender": "Female",
+    "clinical_stage": "Stage IIIb / IV",
+    "hospital_treatment": "Vorasidenib (40 mg once daily)",
+    "real_world_outcome": "PFS 27.7 mos vs 11.1 mos Placebo, Tumor Stabilization",
+    "biological_mechanism_notes": "CNS-penetrant inhibitor halts 2-HG oncometabolite accumulation."
+  },
+  "data_source": {
+    "repository": "INDIGO Phase 3 Trial / TCGA-LGG",
+    "cohort_patient_id": "PATIENT-11_L-0002",
+    "accession_manifest": "NEJM_2023"
+  },
+  "scientific_citations": {
+    "data_source_citation": {
+      "title": "Vorasidenib in IDH1- or IDH2-Mutant Low-Grade Glioma (INDIGO)",
+      "authors": "Ingo K. Mellinghoff, et al.",
+      "journal": "NEJM",
+      "year": 2023,
+      "doi": "10.1056/NEJMoa2304194",
+      "pmid": "37272535",
+      "url": "https://doi.org/10.1056/NEJMoa2304194"
+    },
+    "therapeutic_target_citation": {
+      "title": "Integrative Genomic Analysis of Diffuse Lower-Grade Gliomas",
+      "authors": "TCGA Research Network",
+      "journal": "NEJM",
+      "year": 2015,
+      "doi": "10.1056/NEJMoa1402121",
+      "pmid": "26061751",
+      "url": "https://doi.org/10.1056/NEJMoa1402121"
+    }
+  },
+  "pinned_states": {
+    "EGF_stim": 1,
+    "TMZ_stim": 1,
+    "MGMT_unmeth": 0,
+    "Proliferation": 0,
+    "Apoptosis": 1
+  },
+  "boolean_network_model": {
+    "name": "Glioblastoma Multiforme (GBM) EGFRvIII/PTEN/MGMT Signaling Network",
+    "citation": "Verhaak et al. (2010) Cancer Cell; Fumiã & Martins (2013) PLoS ONE; TCGA-GBM",
+    "url": "https://doi.org/10.1016/j.ccr.2009.12.020",
+    "stimuli": [
+      "EGFRvIII_mut",
+      "EGF_stim",
+      "PDGF_stim",
+      "HGF_stim",
+      "Hypoxia_stim",
+      "TMZ_stim",
+      "MGMT_unmeth",
+      "P53_mut",
+      "PTEN_loss",
+      "CDKN2A_loss"
+    ],
+    "drug_targets": [
+      "EGFR",
+      "PDGFR",
+      "MET",
+      "MEK",
+      "ERK",
+      "PI3K",
+      "AKT",
+      "mTOR",
+      "CDK4",
+      "NFkB",
+      "STAT3",
+      "MCL1",
+      "BCLxL",
+      "BCL2",
+      "XIAP"
+    ],
+    "phenotypes": {
+      "cancer_state": {
+        "Proliferation": 1,
+        "Apoptosis": 0
+      },
+      "curative_state": {
+        "Proliferation": 0,
+        "Apoptosis": 1
+      }
+    },
+    "rules": {
+      "EGFRvIII_mut": "EGFRvIII_mut",
+      "EGF_stim": "EGF_stim",
+      "PDGF_stim": "PDGF_stim",
+      "HGF_stim": "HGF_stim",
+      "Hypoxia_stim": "Hypoxia_stim",
+      "TMZ_stim": "TMZ_stim",
+      "MGMT_unmeth": "MGMT_unmeth",
+      "P53_mut": "P53_mut",
+      "PTEN_loss": "PTEN_loss",
+      "CDKN2A_loss": "CDKN2A_loss",
+      "EGFR": "EGFRvIII_mut  or  EGF_stim",
+      "PDGFR": "PDGF_stim",
+      "MET": "HGF_stim",
+      "RAS": "EGFR  or  PDGFR  or  MET",
+      "BRAF": "RAS",
+      "MEK": "BRAF",
+      "ERK": "MEK",
+      "PI3K": "EGFR  or  MET  or  PDGFR",
+      "AKT": "PI3K  and   not PTEN",
+      "PTEN": " not PTEN_loss  and  P53",
+      "mTOR": "AKT",
+      "NFkB": "(AKT or ERK) and not BAX_BAK",
+      "STAT3": "MET  or  (IL6  and  JAK)",
+      "IL6": "NFkB",
+      "JAK": "IL6",
+      "MDM2": "AKT  or  NFkB",
+      "P53": " not MDM2  and   not P53_mut  and  (TMZ_stim  and   not MGMT)",
+      "MGMT": "MGMT_unmeth",
+      "CDK4": "CyclinD  and   not CDKN2A",
+      "CDKN2A": "P53  and   not CDKN2A_loss",
+      "CyclinD": "ERK  or  AKT  or  STAT3",
+      "RB1": " not CDK4",
+      "MCL1": "(STAT3  or  NFkB  or  ERK)  and   not BAX_BAK",
+      "BCLxL": "(NFkB  or  STAT3  or  AKT)  and   not BAX_BAK",
+      "BCL2": "(NFkB  or  STAT3)  and   not BAX_BAK",
+      "XIAP": "(NFkB  or  AKT)  and   not SMAC",
+      "SMAC": "BAX_BAK",
+      "BAX_BAK": "(P53  or   not BCL2  or   not BCLxL)  and   not MCL1",
+      "CytoC": "BAX_BAK",
+      "Caspase9": "CytoC  and   not XIAP",
+      "Caspase8": " not cFLIP",
+      "cFLIP": "NFkB",
+      "Caspase3": "(Caspase9  or  Caspase8)  and   not XIAP",
+      "Apoptosis": "Caspase3",
+      "Proliferation": "(CyclinD  or  ERK  or  AKT  or   not RB1)  and   not Apoptosis"
+    }
+  }
+}
