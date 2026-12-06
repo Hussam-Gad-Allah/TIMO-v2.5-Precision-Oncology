@@ -1,0 +1,197 @@
+{
+  "Alectinib": {
+    "smiles": "CCc1cc2c(cc1N1CCC(N3CCOCC3)CC1)C(C)(C)c1[nH]c3cc(C#N)ccc3c1C2=O",
+    "num_atoms": 36,
+    "mol_weight": 482.6
+  },
+  "Alpelisib": {
+    "smiles": "Cc1nc(NC(=O)N2CCCC2C(N)=O)sc1-c1ccnc(C(C)(C)C(F)(F)F)c1",
+    "num_atoms": 30,
+    "mol_weight": 441.5
+  },
+  "Bemcentinib": {
+    "smiles": "Nc1nc(Nc2ccc3c(c2)CCC(N2CCCC2)CC3)nn1-c1cc2c(nn1)-c1ccccc1CCC2",
+    "num_atoms": 38,
+    "mol_weight": 506.7
+  },
+  "Capivasertib": {
+    "smiles": "NC1(C(=O)NC(CCO)c2ccc(Cl)cc2)CCN(c2ncnc3[nH]ccc23)CC1",
+    "num_atoms": 30,
+    "mol_weight": 428.9
+  },
+  "Capmatinib": {
+    "smiles": "CNC(=O)c1ccc(-c2cnc3ncc(Cc4ccc5ncccc5c4)n3n2)cc1F",
+    "num_atoms": 31,
+    "mol_weight": 412.4
+  },
+  "Dabrafenib": {
+    "smiles": "CC(C)(C)c1nc(-c2cccc(NS(=O)(=O)c3c(F)cccc3F)c2F)c(-c2ccnc(N)n2)s1",
+    "num_atoms": 35,
+    "mol_weight": 519.6
+  },
+  "Dasatinib": {
+    "smiles": "Cc1nc(Nc2ncc(C(=O)Nc3c(C)cccc3Cl)s2)cc(N2CCN(CCO)CC2)n1",
+    "num_atoms": 33,
+    "mol_weight": 488.0
+  },
+  "Embelin": {
+    "smiles": "CCCCCCCCCCCC1=C(O)C(=O)C=C(O)C1=O",
+    "num_atoms": 21,
+    "mol_weight": 294.4
+  },
+  "Birinapant": {
+    "smiles": "CCC(NC(=O)C(C)NC)C(=O)N1CC(O)CC1Cc1c(-c2[nH]c3cc(F)ccc3c2CC2CC(O)CN2C(=O)C(CC)NC(=O)C(C)NC)[nH]c2cc(F)ccc12",
+    "num_atoms": 58,
+    "mol_weight": 807.0
+  },
+  "Everolimus": {
+    "smiles": "COC1CC2CCC(C)C(O)(O2)C(=O)C(=O)N2CCCCC2C(=O)OC(C(C)CC2CCC(OCCO)C(OC)C2)CC(=O)C(C)C=C(C)C(O)C(OC)C(=O)C(C)CC(C)C=CC=CC=C1C",
+    "num_atoms": 68,
+    "mol_weight": 958.2
+  },
+  "Palbociclib": {
+    "smiles": "CC(=O)c1c(C)c2cnc(Nc3ccc(N4CCNCC4)cn3)nc2n(C2CCCC2)c1=O",
+    "num_atoms": 33,
+    "mol_weight": 447.5
+  },
+  "Ruxolitinib": {
+    "smiles": "N#CCC(C1CCCC1)n1cc(-c2ncnc3[nH]ccc23)cn1",
+    "num_atoms": 23,
+    "mol_weight": 306.4
+  },
+  "Selpercatinib": {
+    "smiles": "COc1ccc(CN2C3CC2CN(c2ccc(-c4cc(OCC(C)(C)O)cn5ncc(C#N)c45)cn2)C3)cn1",
+    "num_atoms": 39,
+    "mol_weight": 525.6
+  },
+  "Adagrasib": {
+    "smiles": "C=C(F)C(=O)N1CCN(c2nc(OCC3CCCN3C)nc3c2CCN(c2cccc4cccc(Cl)c24)C3)CC1CC#N",
+    "num_atoms": 43,
+    "mol_weight": 604.1
+  },
+  "Trametinib": {
+    "smiles": "CC(=O)Nc1cccc(-n2c(=O)n(C3CC3)c(=O)c3c(Nc4ccc(I)cc4F)n(C)c(=O)c(C)c32)c1",
+    "num_atoms": 37,
+    "mol_weight": 615.4
+  },
+  "Tucatinib": {
+    "smiles": "Cc1cc(Nc2ncnc3ccc(NC4=NC(C)(C)CO4)cc23)ccc1Oc1ccn2ncnc2c1",
+    "num_atoms": 36,
+    "mol_weight": 480.5
+  },
+  "Ulixertinib": {
+    "smiles": "CC(C)Nc1cc(-c2c[nH]c(C(=O)NC(CO)c3cccc(Cl)c3)c2)c(Cl)cn1",
+    "num_atoms": 29,
+    "mol_weight": 433.3
+  },
+  "Venetoclax": {
+    "smiles": "CC1(C)CCC(CN2CCN(c3ccc(C(=O)NS(=O)(=O)c4ccc(NCC5CCOCC5)c([N+](=O)[O-])c4)c(Oc4cnc5[nH]ccc5c4)c3)CC2)=C(c2ccc(Cl)cc2)C1",
+    "num_atoms": 61,
+    "mol_weight": 868.5
+  },
+  "Enzalutamide": {
+    "smiles": "CNC(=O)c1ccc(N2C(=S)N(c3ccc(C#N)c(C(F)(F)F)c3)C(=O)C2(C)C)cc1F",
+    "num_atoms": 32,
+    "mol_weight": 464.4
+  },
+  "Alisertib": {
+    "smiles": "COc1cc(Nc2ncc3c(n2)-c2ccc(Cl)cc2C(c2c(F)cccc2OC)=NC3)ccc1C(=O)O",
+    "num_atoms": 37,
+    "mol_weight": 518.9
+  },
+  "Imatinib": {
+    "smiles": "Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+    "num_atoms": 37,
+    "mol_weight": 493.6
+  },
+  "Ibrutinib": {
+    "smiles": "C=CC(=O)N1CCCC(n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1",
+    "num_atoms": 33,
+    "mol_weight": 440.5
+  },
+  "Dinaciclib": {
+    "smiles": "CCc1cnn2c(NCc3ccc[n+]([O-])c3)cc(N3CCCCC3CCO)nc12",
+    "num_atoms": 29,
+    "mol_weight": 396.5
+  },
+  "Sorafenib": {
+    "smiles": "CNC(=O)c1cc(Oc2ccc(NC(=O)Nc3ccc(Cl)c(C(F)(F)F)c3)cc2)ccn1",
+    "num_atoms": 32,
+    "mol_weight": 464.8
+  },
+  "Erdafitinib": {
+    "smiles": "COc1cc(OC)cc(N(CCNC(C)C)c2ccc3ncc(-c4cnn(C)c4)nc3c2)c1",
+    "num_atoms": 33,
+    "mol_weight": 446.6
+  },
+  "Gilteritinib": {
+    "smiles": "CCc1nc(C(N)=O)c(Nc2ccc(N3CCC(N4CCN(C)CC4)CC3)c(OC)c2)nc1NC1CCOCC1",
+    "num_atoms": 40,
+    "mol_weight": 552.7
+  },
+  "Decitabine": {
+    "smiles": "Nc1ncn(C2CC(O)C(CO)O2)c(=O)n1",
+    "num_atoms": 16,
+    "mol_weight": 228.2
+  },
+  "Idasanutlin": {
+    "smiles": "COc1cc(C(=O)O)ccc1NC(=O)C1NC(CC(C)(C)C)C(C#N)(c2ccc(Cl)cc2F)C1c1cccc(Cl)c1F",
+    "num_atoms": 42,
+    "mol_weight": 616.5
+  },
+  "AZD1208": {
+    "smiles": "NC1CCCN(c2c(C=C3SC(=O)NC3=O)cccc2-c2ccccc2)C1",
+    "num_atoms": 27,
+    "mol_weight": 379.5
+  },
+  "Tretinoin": {
+    "smiles": "CC(C=CC1=C(C)CCCC1(C)C)=CC=CC(C)=CC(=O)O",
+    "num_atoms": 22,
+    "mol_weight": 300.4
+  },
+  "Bortezomib": {
+    "smiles": "CC(C)CC(NC(=O)C(Cc1ccccc1)NC(=O)c1cnccn1)B(O)O",
+    "num_atoms": 28,
+    "mol_weight": 384.2
+  },
+  "Fostamatinib": {
+    "smiles": "COc1cc(Nc2ncc(F)c(Nc3ccc4c(n3)N(COP(=O)(O)O)C(=O)C(C)(C)O4)n2)cc(OC)c1OC",
+    "num_atoms": 40,
+    "mol_weight": 580.5
+  },
+  "Bosutinib": {
+    "smiles": "COc1cc(Nc2c(C#N)cnc3cc(OCCCN4CCN(C)CC4)c(OC)cc23)c(Cl)cc1Cl",
+    "num_atoms": 36,
+    "mol_weight": 530.5
+  },
+  "Ceralasertib": {
+    "smiles": "CC1COCCN1c1cc(C2(S(C)(=N)=O)CC2)nc(-c2ccnc3[nH]ccc23)n1",
+    "num_atoms": 29,
+    "mol_weight": 412.5
+  },
+  "Olaparib": {
+    "smiles": "O=C(c1cc(Cc2n[nH]c(=O)c3ccccc23)ccc1F)N1CCN(C(=O)C2CC2)CC1",
+    "num_atoms": 32,
+    "mol_weight": 434.5
+  },
+  "Osimertinib": {
+    "smiles": "C=CC(=O)Nc1cc(Nc2nccc(-c3cn(C)c4ccccc34)n2)c(OC)cc1N(C)CCN(C)C",
+    "num_atoms": 37,
+    "mol_weight": 499.6
+  },
+  "Sotorasib": {
+    "smiles": "C=CC(=O)N1CCN(c2nc(=O)n(-c3c(C)ccnc3C(C)C)c3nc(-c4c(O)cccc4F)c(F)cc23)C(C)C1",
+    "num_atoms": 41,
+    "mol_weight": 560.6
+  },
+  "Vorinostat": {
+    "smiles": "O=C(CCCCCCC(=O)Nc1ccccc1)NO",
+    "num_atoms": 19,
+    "mol_weight": 264.3
+  },
+  "Belzutifan": {
+    "smiles": "CS(=O)(=O)c1ccc(Oc2cc(F)cc(C#N)c2)c2c1C(O)C(F)C2F",
+    "num_atoms": 26,
+    "mol_weight": 383.3
+  }
+}

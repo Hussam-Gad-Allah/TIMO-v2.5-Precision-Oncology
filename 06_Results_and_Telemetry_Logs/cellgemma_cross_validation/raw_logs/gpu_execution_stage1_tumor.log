@@ -1,0 +1,109 @@
+Resolved SMILES Ceralasertib (len=55)
+Resolved SMILES Olaparib (len=58)
+Resolved SMILES Osimertinib (len=62)
+Resolved SMILES Sotorasib (len=76)
+Resolved SMILES Vorinostat (len=27)
+Resolved SMILES Belzutifan (len=49)
+Plan: 49 K562 CRISPRi targets + 39 A549 SMILES drugs = 88 local GPU runs
+Loading weights:   0%|          | 0/665 [00:00<?, ?it/s]Loading weights:   0%|          | 3/665 [00:00<00:25, 25.56it/s]Loading weights:   2%|▏         | 15/665 [00:00<00:08, 77.05it/s]Loading weights:   4%|▎         | 24/665 [00:00<00:09, 70.12it/s]Loading weights:   5%|▍         | 33/665 [00:00<00:09, 63.96it/s]Loading weights:   6%|▌         | 40/665 [00:00<00:14, 44.25it/s]Loading weights:   7%|▋         | 46/665 [00:01<00:23, 26.45it/s]Loading weights:   8%|▊         | 50/665 [00:01<00:28, 21.86it/s]Loading weights:   8%|▊         | 54/665 [00:01<00:32, 18.56it/s]Loading weights:   9%|▉         | 60/665 [00:02<00:29, 20.36it/s]Loading weights:  12%|█▏        | 77/665 [00:02<00:15, 39.04it/s]Loading weights:  12%|█▏        | 83/665 [00:02<00:18, 32.31it/s]Loading weights:  13%|█▎        | 88/665 [00:02<00:23, 24.34it/s]Loading weights:  14%|█▍        | 92/665 [00:03<00:23, 24.24it/s]Loading weights:  15%|█▍        | 98/665 [00:03<00:19, 29.15it/s]Loading weights:  15%|█▌        | 102/665 [00:03<00:18, 30.74it/s]Loading weights:  16%|█▌        | 106/665 [00:03<00:22, 24.82it/s]Loading weights:  17%|█▋        | 110/665 [00:03<00:20, 26.69it/s]Loading weights:  17%|█▋        | 114/665 [00:03<00:19, 28.94it/s]Loading weights:  19%|█▉        | 127/665 [00:03<00:10, 49.65it/s]Loading weights:  20%|██        | 133/665 [00:04<00:10, 50.35it/s]Loading weights: 100%|██████████| 665/665 [00:04<00:00, 162.19it/s]
+Model loaded from NVMe in 22.60s | VRAM=14.40 GB
+[CRISPR  1/49] ABL1     | 20.4s | += 64 -= 64 | pressure= +1.18 | axes=4/5
+[CRISPR  2/49] AKT1     | 16.9s | += 64 -= 64 | pressure= +1.86 | axes=3/5
+[CRISPR  3/49] ALK      | 16.6s | += 63 -= 64 | pressure= +1.98 | axes=5/5
+[CRISPR  4/49] AR       | 16.6s | += 63 -= 64 | pressure= +1.53 | axes=4/5
+[CRISPR  5/49] ATR      | 16.6s | += 64 -= 64 | pressure= +1.70 | axes=5/5
+[CRISPR  6/49] AURKA    | 16.6s | += 64 -= 64 | pressure= +2.63 | axes=4/5
+[CRISPR  7/49] AXL      | 16.7s | += 64 -= 64 | pressure= +0.61 | axes=3/5
+[CRISPR  8/49] BCL2     | 16.6s | += 63 -= 64 | pressure= +1.76 | axes=4/5
+[CRISPR  9/49] BCR      | 16.6s | += 64 -= 64 | pressure= +0.00 | axes=0/5
+[CRISPR 10/49] BRAF     | 16.7s | += 95 -= 33 | pressure= +0.80 | axes=2/5
+[CRISPR 11/49] BTK      | 16.5s | += 64 -= 64 | pressure= +1.17 | axes=4/5
+[CRISPR 12/49] CD274    | 16.6s | += 62 -= 64 | pressure= +1.85 | axes=5/5
+[CRISPR 13/49] CD38     | 16.6s | += 63 -= 64 | pressure= +1.43 | axes=3/5
+[CRISPR 14/49] CDK2     | 16.1s | += 64 -= 64 | pressure= +1.54 | axes=4/5
+[CRISPR 15/49] CDK4     | 16.2s | += 64 -= 64 | pressure= +2.25 | axes=5/5
+[CRISPR 16/49] CDK6     | 16.6s | += 62 -= 64 | pressure= +1.17 | axes=4/5
+[CRISPR 17/49] CRKL     | 16.6s | += 64 -= 64 | pressure= +2.01 | axes=4/5
+[CRISPR 18/49] CTNNB1   | 16.6s | += 64 -= 64 | pressure= +1.14 | axes=3/5
+[CRISPR 19/49] DNMT1    | 16.8s | += 64 -= 64 | pressure= +1.70 | axes=5/5
+[CRISPR 20/49] EGFR     | 16.7s | += 63 -= 64 | pressure= +0.64 | axes=2/5
+[CRISPR 21/49] EPAS1    | 16.6s | += 64 -= 64 | pressure= +1.76 | axes=4/5
+[CRISPR 22/49] ERBB2    | 16.7s | += 64 -= 64 | pressure= +2.21 | axes=4/5
+[CRISPR 23/49] FGFR1    | 16.6s | += 63 -= 64 | pressure= +1.77 | axes=4/5
+[CRISPR 24/49] FGFR3    | 16.6s | += 64 -= 64 | pressure= +1.54 | axes=3/5
+[CRISPR 25/49] FLT3     | 16.6s | += 62 -= 64 | pressure= +1.98 | axes=4/5
+[CRISPR 26/49] HDAC1    | 16.7s | += 64 -= 64 | pressure= +1.97 | axes=5/5
+[CRISPR 27/49] JAK2     | 16.8s | += 64 -= 64 | pressure= +1.78 | axes=5/5
+[CRISPR 28/49] KIT      | 16.7s | += 64 -= 64 | pressure= +1.70 | axes=3/5
+[CRISPR 29/49] KRAS     | 16.7s | += 64 -= 64 | pressure= +0.93 | axes=3/5
+[CRISPR 30/49] MAP2K1   | 16.7s | += 64 -= 64 | pressure= +0.77 | axes=4/5
+[CRISPR 31/49] MAPK1    | 16.5s | += 64 -= 64 | pressure= +0.98 | axes=2/5
+[CRISPR 32/49] MDM2     | 16.5s | += 63 -= 64 | pressure= +2.07 | axes=3/5
+[CRISPR 33/49] MET      | 16.8s | += 64 -= 64 | pressure= +0.65 | axes=3/5
+[CRISPR 34/49] MITF     | 16.8s | += 64 -= 63 | pressure= +0.40 | axes=3/5
+[CRISPR 35/49] MTOR     | 16.7s | += 64 -= 61 | pressure= +0.18 | axes=1/5
+[CRISPR 36/49] PARP1    | 16.6s | += 64 -= 64 | pressure= +0.25 | axes=3/5
+[CRISPR 37/49] PDCD1    | 16.8s | += 64 -= 63 | pressure= +1.61 | axes=4/5
+[CRISPR 38/49] PDGFRA   | 16.6s | += 64 -= 64 | pressure= +1.98 | axes=5/5
+[CRISPR 39/49] PIK3CA   | 16.8s | += 64 -= 64 | pressure= +1.18 | axes=4/5
+[CRISPR 40/49] PIM1     | 16.7s | += 64 -= 64 | pressure= +0.83 | axes=2/5
+[CRISPR 41/49] PML      | 16.7s | += 64 -= 64 | pressure= +0.66 | axes=3/5
+[CRISPR 42/49] PSMB5    | 16.9s | += 64 -= 64 | pressure= +1.08 | axes=3/5
+[CRISPR 43/49] RAF1     | 16.6s | += 61 -= 61 | pressure= +0.40 | axes=1/5
+[CRISPR 44/49] RARA     | 16.6s | += 63 -= 64 | pressure= +1.91 | axes=4/5
+[CRISPR 45/49] RET      | 16.4s | += 64 -= 64 | pressure= +0.73 | axes=2/5
+[CRISPR 46/49] SRC      | 16.6s | += 61 -= 59 | pressure= +0.07 | axes=1/5
+[CRISPR 47/49] STAT5B   | 16.6s | += 64 -= 64 | pressure= +1.29 | axes=4/5
+[CRISPR 48/49] SYK      | 16.6s | += 62 -= 64 | pressure= +1.72 | axes=4/5
+[CRISPR 49/49] XIAP     | 16.7s | += 63 -= 64 | pressure= +0.35 | axes=3/5
+[DRUG    1/39] AZD1208        | 16.5s | += 64 -= 63 | pressure= +1.01 | axes=3/5
+[DRUG    2/39] Adagrasib      | 16.5s | += 64 -= 64 | pressure= +0.88 | axes=3/5
+[DRUG    3/39] Alectinib      | 16.5s | += 64 -= 62 | pressure= +1.49 | axes=2/5
+[DRUG    4/39] Alisertib      | 16.4s | += 64 -= 64 | pressure= +1.25 | axes=3/5
+[DRUG    5/39] Alpelisib      | 16.4s | += 64 -= 64 | pressure= +1.07 | axes=2/5
+[DRUG    6/39] Belzutifan     | 16.5s | += 64 -= 64 | pressure= +0.23 | axes=2/5
+[DRUG    7/39] Bemcentinib    | 16.5s | += 64 -= 63 | pressure= +1.46 | axes=4/5
+[DRUG    8/39] Birinapant     | 16.7s | += 64 -= 64 | pressure= +1.87 | axes=3/5
+[DRUG    9/39] Bortezomib     | 16.5s | += 64 -= 64 | pressure= +1.20 | axes=2/5
+[DRUG   10/39] Bosutinib      | 16.5s | += 64 -= 63 | pressure= +2.52 | axes=4/5
+[DRUG   11/39] Capivasertib   | 16.4s | += 64 -= 64 | pressure= +0.65 | axes=2/5
+[DRUG   12/39] Capmatinib     | 16.4s | += 64 -= 64 | pressure= +0.42 | axes=2/5
+[DRUG   13/39] Ceralasertib   | 16.5s | += 64 -= 63 | pressure= +1.14 | axes=3/5
+[DRUG   14/39] Dabrafenib     | 16.6s | += 64 -= 64 | pressure= +0.38 | axes=2/5
+[DRUG   15/39] Dasatinib      | 16.8s | += 64 -= 64 | pressure= +0.77 | axes=3/5
+[DRUG   16/39] Decitabine     | 17.1s | += 64 -= 64 | pressure= +0.23 | axes=2/5
+[DRUG   17/39] Dinaciclib     | 17.1s | += 64 -= 64 | pressure= +0.55 | axes=2/5
+[DRUG   18/39] Embelin        | 17.0s | += 64 -= 64 | pressure= +1.44 | axes=4/5
+[DRUG   19/39] Enzalutamide   | 16.9s | += 64 -= 63 | pressure= +1.35 | axes=3/5
+[DRUG   20/39] Erdafitinib    | 17.0s | += 64 -= 63 | pressure= +0.08 | axes=3/5
+[DRUG   21/39] Everolimus     | 17.2s | += 64 -= 64 | pressure= +1.80 | axes=4/5
+[DRUG   22/39] Fostamatinib   | 17.2s | += 64 -= 64 | pressure= +1.49 | axes=3/5
+[DRUG   23/39] Gilteritinib   | 17.0s | += 64 -= 64 | pressure= +1.30 | axes=2/5
+[DRUG   24/39] Ibrutinib      | 17.0s | += 64 -= 64 | pressure= +1.85 | axes=4/5
+[DRUG   25/39] Idasanutlin    | 17.0s | += 64 -= 64 | pressure= +0.28 | axes=1/5
+[DRUG   26/39] Imatinib       | 17.1s | += 64 -= 64 | pressure= +1.29 | axes=3/5
+[DRUG   27/39] Olaparib       | 17.4s | += 64 -= 64 | pressure= +0.18 | axes=3/5
+[DRUG   28/39] Osimertinib    | 17.1s | += 64 -= 64 | pressure= +1.60 | axes=4/5
+[DRUG   29/39] Palbociclib    | 17.0s | += 64 -= 64 | pressure= +0.19 | axes=3/5
+[DRUG   30/39] Ruxolitinib    | 17.0s | += 64 -= 64 | pressure= +0.42 | axes=2/5
+[DRUG   31/39] Selpercatinib  | 17.1s | += 64 -= 64 | pressure= +0.06 | axes=1/5
+[DRUG   32/39] Sorafenib      | 16.9s | += 64 -= 64 | pressure= +0.65 | axes=1/5
+[DRUG   33/39] Sotorasib      | 16.8s | += 63 -= 64 | pressure= +0.50 | axes=1/5
+[DRUG   34/39] Trametinib     | 16.9s | += 64 -= 64 | pressure= +0.82 | axes=3/5
+[DRUG   35/39] Tretinoin      | 17.0s | += 64 -= 64 | pressure= +1.77 | axes=4/5
+[DRUG   36/39] Tucatinib      | 17.0s | += 64 -= 64 | pressure= +0.07 | axes=1/5
+[DRUG   37/39] Ulixertinib    | 16.9s | += 64 -= 64 | pressure= +0.02 | axes=1/5
+[DRUG   38/39] Venetoclax     | 17.0s | += 64 -= 64 | pressure= +2.21 | axes=3/5
+[DRUG   39/39] Vorinostat     | 17.0s | += 64 -= 64 | pressure= +2.66 | axes=3/5
+
+Evaluating all 1475 [4b] virtual patient records across 59 subtypes...
+
+=== SUMMARY ACROSS ALL 1,475 [4b] VIRTUAL PATIENTS ===
+Total patients evaluated: 1475 across 59 subtypes
+CRISPR target arm coverage: 100.0% (1475/1475) | Concordant: 1269/1475 (86.0%)
+Small-molecule Drug arm coverage: 1474/1475 (99.9%) | Concordant: 1448/1474 (98.2%)
+Any-Arm Biological Concordance: 1475/1475 (100.0%)
+Dual-Arm (Both CRISPR + Drug) Concordance: 1243/1475 (84.3%)
+Patients with verified inter-agent resistance-shield reversal: 343/1475 (23.3%)
+Saved patient CSV: F:\CellGemma_Local\timo_1475_cellgemma_patient_validation.csv
+Saved subtype CSV: F:\CellGemma_Local\timo_59_subtype_cellgemma_summary.csv

@@ -5,9 +5,9 @@
 ## Repository Structure
 - `flyfly_oncology/` — Core `TIMO-v2.5` neuromorphic solver (`N = 23,214` neurons, `E = 2,552,344` synapses, 8 adaptive skills), `CoupledDualCellSimulator`, `PanHumanCellAtlas` (10 human organ systems, 54 GTEx tissues, 82 HPA cell lineages), and `study_runners/`.
 - `08_Raw_Pan_Cancer_Clinical_Atlas/` — `1,475` patient-conditioned DIMACS 3-CNF formulations (`40–143` variables, `96–342` clauses) spanning `59` cancer subtypes across `32` primary cancer categories (`25` seeds `42..66` per subtype).
-- `06_Results_and_Telemetry_Logs/` — Complete `11,800`-run 8-model benchmark matrix (`pan_cancer_8track_master_matrix.csv`, every row containing deterministic `seed`), `Shuffled Connectome` control (`n = 25`), and `Hyperparameter Sensitivity Sweep` (`n = 21`).
+- `06_Results_and_Telemetry_Logs/` — Complete `11,800`-run 8-model benchmark matrix (`pan_cancer_8track_master_matrix.csv`, every row containing deterministic `seed`), `Shuffled Connectome` control (`n = 25`), `Hyperparameter Sensitivity Sweep` (`n = 21`), and `cellgemma_cross_validation/` (full raw GPU logs, JSON caches, SHA-256 checksums, and deterministic reproduction scripts for `google/cellgemma-e4b` validation across all `1,475` `[4b]` cases and `332` `HPA` healthy-tissue evaluations).
 - `07_Scientific_Bibliography_and_Clinical_Index/` — Full CrossRef/PubMed index (`MASTER_SCIENTIFIC_BIBLIOGRAPHY_INDEX.md`) documenting primary cancer biology and clinical trial references.
-- `Launch_Medical_Suite.bat` & `reproduce_manuscript_metrics.py` — Portable one-click execution & verification entrypoints (all paths relative; zero hardcoded drive assumptions).
+- `Launch_Medical_Suite.bat`, `reproduce_manuscript_metrics.py`, & `reproduce_cellgemma_validation.py` — Portable one-click execution & verification entrypoints (all paths relative; zero hardcoded drive assumptions).
 - `../TIMO_v2_5_Medical_App/` — Standalone portable Clinical Decision Support System (`TIMO-v2.5 CDSS`) supporting `.maf`, `.vcf` (Illumina DRAGEN / GATK / SnpEff / VEP), RNA-seq `.csv/.tsv`, Sysmex/Roche blood-panel `.csv`, and `HL7 FHIR .json` ingestion with local `DGIdb 5.0` + `PubMed` SQLite KB (no fixed dosages).
 
 ## Reproducing Manuscript Results
@@ -34,6 +34,16 @@ python flyfly_oncology/study_runners/run_master_pan_cancer_8track_batch.py --tra
 
 # Full 8-track pan-cancer benchmark (note: omit --fresh to resume from cached CSV, pass --fresh to recompute from scratch)
 python flyfly_oncology/study_runners/run_master_pan_cancer_8track_batch.py --tracks all --trajectories 5000 --noise 0.10 --max-drugs 2 --max-steps 100000 --max-restarts 100 --fresh
+```
+
+### 3. Independent `CellGemma` Cross-Validation Verification (`1,475` Cases + `332` Healthy Organs)
+Verify all `SHA-256` checksums on raw RTX 3090 GPU logs/caches and recompute all `CellGemma` cross-validation metrics (`google/cellgemma-e4b`) in ~2 seconds:
+```bash
+python reproduce_cellgemma_validation.py
+```
+Or re-run deterministic (`do_sample=False`) GPU inference from scratch on a `>=24 GB` GPU (`06_Results_and_Telemetry_Logs/cellgemma_cross_validation/README.md`):
+```bash
+python reproduce_cellgemma_validation.py --run-gpu
 ```
 
 ## Disclaimer
