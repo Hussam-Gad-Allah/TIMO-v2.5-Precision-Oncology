@@ -21,7 +21,10 @@ if str(Path(__file__).resolve().parent) not in sys.path:
     sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from clinical_lab_parser import ClinicalLabParser
-from engine.tseitin_cnf_encoder import TseitinCNFEncoder
+try:
+    from engine.tseitin_cnf_encoder import TseitinCNFEncoder
+except ModuleNotFoundError:
+    from flyfly_oncology.tseitin_cnf_encoder import TseitinCNFEncoder
 
 
 # Canonical mapping from clinical HGNC/variant markers to Boolean GRN stimulus/mutation pins ONLY

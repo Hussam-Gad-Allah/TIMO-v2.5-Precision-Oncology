@@ -96,6 +96,12 @@ def main() -> None:
     args = ap.parse_args()
 
     if args.run_gpu:
+        local_model = REPO_ROOT.parent / "CellGemma_Local" / "model"
+        local_hpa = REPO_ROOT.parent / "CellGemma_Local" / "hpa_normal_tissues" / "rna_tissue_consensus.tsv"
+        if not os.environ.get("CELLGEMMA_MODEL_DIR") and local_model.exists():
+            os.environ["CELLGEMMA_MODEL_DIR"] = str(local_model)
+        if not os.environ.get("HPA_TISSUE_TSV") and local_hpa.exists():
+            os.environ["HPA_TISSUE_TSV"] = str(local_hpa)
         if not os.environ.get("CELLGEMMA_MODEL_DIR") or not os.environ.get("HPA_TISSUE_TSV"):
             raise SystemExit(
                 "Set CELLGEMMA_MODEL_DIR (path to downloaded google/cellgemma-e4b) and "

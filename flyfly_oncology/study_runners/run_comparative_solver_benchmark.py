@@ -28,7 +28,7 @@ if hasattr(sys.stdout, "reconfigure"):
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
-from flyfly_oncology.baseline_solvers import BaselineSolversSuite
+from flyfly_oncology.baseline_solvers import PrecisionOncologySolversSuite as BaselineSolversSuite
 from flyfly_oncology.fly_oncology_solver import FlyOncologySolver, OncologySolverConfig
 from flyfly_oncology.telemetry_logger import OncologyTelemetryLogger
 

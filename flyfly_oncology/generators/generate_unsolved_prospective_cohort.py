@@ -445,7 +445,7 @@ def consolidate_project_reports():
             # Replace old brain path links with local project links
             text = text.replace(
                 "file:///C:/Users/XXXX/.gemini/antigravity/brain/6e5b3226-9f0e-4dc6-a451-7cbbc34b15b0/",
-                "file:///F:/Research%20II%20-%20PhD/flyfly_oncology/results/clinical_reports/"
+                f"{CLINICAL_REPORTS_DIR.as_uri()}/"
             )
             target.write_text(text, encoding="utf-8")
             copied += 1

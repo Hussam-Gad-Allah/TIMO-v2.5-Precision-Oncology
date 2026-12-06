@@ -602,12 +602,16 @@ def load_model(model_name: str = "t_lgl"):
     elif name in ("hcc", "liver", "lihc", "hepatic"):
         return get_hcc_model()
     else:
-        raw_dir = Path(__file__).resolve().parent / "data" / "raw_published"
-        for cand in [raw_dir / f"{name}_model.json", raw_dir / f"{name}.json"]:
-            if cand.exists():
-                with open(cand, "r", encoding="utf-8") as f:
-                    return json.load(f)
-        raise ValueError(f"Unknown cancer model: {model_name}. No corresponding model file found in raw_published.")
+        search_dirs = [
+            Path(__file__).resolve().parents[2] / "04_Connectome_and_Cancer_Benchmarks" / "raw_models",
+            Path(__file__).resolve().parent / "data" / "raw_published",
+        ]
+        for raw_dir in search_dirs:
+            for cand in [raw_dir / f"{name}_model.json", raw_dir / f"{name}.json"]:
+                if cand.exists():
+                    with open(cand, "r", encoding="utf-8") as f:
+                        return json.load(f)
+        raise ValueError(f"Unknown cancer model: {model_name}. No corresponding model file found in raw_models/raw_published.")
 
 
 if __name__ == "__main__":

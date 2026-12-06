@@ -4,9 +4,9 @@ Prospective Unsolved & Orphan Cancers Multi-Noise Discovery Runner.
 Executes TIMO v2 (23,214-neuron FlyWire SNN + in-loop asynchronous GAUS verification)
 across all 12 Prospective Unsolved Cancer benchmarks at 2%, 5%, 10%, and 18% noise.
 Saves full telemetry, CSV matrices, and clinical discovery reports directly inside:
-  - F:\\Research II - PhD\\flyfly_oncology\\logs\\sweep_unsolved_prospective_<ts>\\
-  - F:\\Research II - PhD\\flyfly_oncology\\results\\clinical_reports\\unsolved_12_cancers_prospective_discovery_report.md
-  - F:\\Research II - PhD\\flyfly_oncology\\results\\clinical_reports\\unsolved_12_cancers_prospective_discovery_report.csv
+  - <repo_root>\\flyfly_oncology\\logs\\sweep_unsolved_prospective_<ts>\\
+  - <repo_root>\\flyfly_oncology\\results\\clinical_reports\\unsolved_12_cancers_prospective_discovery_report.md
+  - <repo_root>\\flyfly_oncology\\results\\clinical_reports\\unsolved_12_cancers_prospective_discovery_report.csv
 """
 
 import csv

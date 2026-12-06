@@ -110,13 +110,27 @@ def audit_master_matrix() -> None:
               f"Imm +{np.mean(imm_4b - imm_o):5.2f}% (Wilcoxon p={p_imm:.2e}, Cliff d={delta_imm:+.3f}) | "
               f"Kill {np.mean(kill_4b - kill_o):+6.2f}% | Tox {np.mean(tox_4b - tox_o):+6.2f}%")
 
-    # Shuffled connectome summary
+    # Shuffled connectome summary (exact subtype-matched pairing against Track 4b)
     shuf_p = REV_DIR / "shuffled_connectome" / "shuffled_connectome_results.csv"
     if shuf_p.exists():
+        shuf_sub_map = {
+            "SOLVED_HCC_Atezo": "SOLVED_HCC_Atezolizumab_Bevacizumab_Sensitive",
+            "UNRES_HCC_CTNNB1": "UNRESOLVED_HCC_CTNNB1_Beta_Catenin_Mutant_Immune_Exclusion",
+            "SOLVED_CHOL_FGFR2": "SOLVED_CHOL_FGFR2_Fusion_Pemigatinib_Sensitive",
+            "UNRES_CHOL_KRAS": "UNRESOLVED_CHOL_KRAS_TP53_CoMutated_Refractory",
+            "UNRES_Medullo_MYC": "UNRESOLVED_Medulloblastoma_Group3_MYC_Amplified",
+        }
         s_rows = list(csv.DictReader(shuf_p.open("r", encoding="utf-8")))
         shuf_steps = [int(r["steps_taken"]) for r in s_rows]
-        real_keys = {(r["patient_id"], int(r["seed"])) for r in s_rows}
-        real_steps = [int(r["steps_taken"]) for r in by_track["4b"].values() if (r["patient_id"], int(r["seed"])) in real_keys]
+        by_exact_4b = {
+            (r["subtype_folder"], r["patient_id"], int(r["seed"])): r
+            for r in by_track["4b"].values()
+        }
+        real_steps = [
+            int(by_exact_4b[(shuf_sub_map.get(r["subtype"], r["subtype"]), r["patient_id"], int(r["seed"]))]["steps_taken"])
+            for r in s_rows
+            if (shuf_sub_map.get(r["subtype"], r["subtype"]), r["patient_id"], int(r["seed"])) in by_exact_4b
+        ]
         if real_steps:
             overhead = 100.0 * (statistics.mean(shuf_steps) - statistics.mean(real_steps)) / statistics.mean(real_steps)
             print(f"\n[Shuffled Connectome Control] n={len(s_rows)} | Real mean steps={statistics.mean(real_steps):.1f} "
@@ -137,7 +151,16 @@ def verify_live_solver() -> None:
     pt_dir = ATLAS_DIR / "15_Acute_Myeloid_Leukemia_AML" / "UNRESOLVED_AML_FLT3_ITD_Gilteritinib_Resistant" / "cnf"
     cnf_p = sorted(pt_dir.glob("*.cnf"))[0]
     map_p = cnf_p.with_suffix(".mapping.json")
-    model_dict = json.loads((ROOT / "04_Connectome_and_Cancer_Benchmarks" / "raw_models" / "unsolved_model.json").read_text(encoding="utf-8"))
+    model_name = json.loads(map_p.read_text(encoding="utf-8")).get("model_name", "")
+    raw_dir = ROOT / "04_Connectome_and_Cancer_Benchmarks" / "raw_models"
+    model_dict = None
+    for cand in sorted(raw_dir.glob("*.json")):
+        d = json.loads(cand.read_text(encoding="utf-8"))
+        if isinstance(d, dict) and d.get("name") == model_name:
+            model_dict = d
+            break
+    if model_dict is None:
+        model_dict = json.loads((raw_dir / "aml_palma2021.json").read_text(encoding="utf-8"))
     print(f"\n[Live Verification Solve] Running TIMO-v2.5 (Track 4b) on {cnf_p.name} (seed=42)...")
     res = execute_patient_on_track(
         track_id="4b",
@@ -147,10 +170,10 @@ def verify_live_solver() -> None:
         primary_cancer="15_Acute_Myeloid_Leukemia_AML",
         subtype_folder="UNRESOLVED_AML_FLT3_ITD_Gilteritinib_Resistant",
         patient_id=cnf_p.stem,
-        n_trajectories=2000,
+        n_trajectories=5000,
         noise_prob=0.10,
         max_drugs=2,
-        max_steps=30000,
+        max_steps=100000,
         seed=42,
     )
     print(f"  Result: status={res['status']} | drugs={res['active_drugs']} | "
