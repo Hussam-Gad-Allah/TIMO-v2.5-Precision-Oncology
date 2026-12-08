@@ -45,7 +45,7 @@ This directory houses the Pan-Human Whole-Body Cellular Safety Atlas (`pan_human
 3. **Broad Institute Cancer Dependency Map (DepMap Project Achilles 23Q4)**
    - *Scope:* Systematic genome-scale CRISPR-Cas9 drop-out screens cataloging Pan-Essential vs Lineage-Selective genes.
    - *Citation:* Tsherniak et al., "Defining a Cancer Dependency Map", *Cell*, 2017, 170(3): 564-576.
-   - *DOI:* [10.1016/j.cell.2017.07.005](https://doi.org/10.1016/j.cell.2017.07.005) | *PMID:* 28753430
+   - *DOI:* [10.1016/j.cell.2017.06.010](https://doi.org/10.1016/j.cell.2017.06.010) | *PMID:* 28753430
    - *Portal:* [https://depmap.org](https://depmap.org)
 
 4. **FDA SIDER Adverse Drug Events & Clinical Safety Repository**

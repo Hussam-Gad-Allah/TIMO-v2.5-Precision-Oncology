@@ -395,7 +395,7 @@ atlas = {
         "data_sources": [
             {"name": "The Human Protein Atlas (HPA v23)", "url": "https://www.proteinatlas.org", "doi": "10.1126/science.1260419"},
             {"name": "GTEx Consortium v8", "url": "https://gtexportal.org", "doi": "10.1126/science.aaz1776"},
-            {"name": "Broad Institute DepMap Achilles 23Q4", "url": "https://depmap.org", "doi": "10.1016/j.cell.2017.07.005"},
+            {"name": "Broad Institute DepMap Achilles 23Q4", "url": "https://depmap.org", "doi": "10.1016/j.cell.2017.06.010"},
             {"name": "FDA SIDER Adverse Drug Events", "url": "http://sideeffects.embl.de", "doi": "10.1093/nar/gkv1075"},
             {"name": "Tabula Sapiens Consortium", "url": "https://tabula-sapiens-portal.ds.czbiohub.org", "doi": "10.1126/science.abl4896"}
         ],

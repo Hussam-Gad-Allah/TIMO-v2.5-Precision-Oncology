@@ -32,7 +32,7 @@ This directory contains the uncompiled, raw biological gene regulatory networks 
 | 18 | `sarc_model.json` | Soft Tissue Sarcoma & GIST (KIT / MDM2) | 40 | Cancer Genome Atlas Research Network, *Cell* 2017. DOI: [10.1016/j.cell.2017.10.014](https://doi.org/10.1016/j.cell.2017.10.014) | [cBioPortal Adult Soft Tissue Sarcomas](https://www.cbioportal.org/) |
 | 19 | `cll_model.json` | Chronic Lymphocytic Leukemia (BTK / BCL2) | 43 | Landau et al., *Nature* 2015. DOI: [10.1038/nature15395](https://doi.org/10.1038/nature15395) | [Cell Collective - B-Cell Receptor](https://cellcollective.org/) |
 | 20 | `mm_model.json` | Multiple Myeloma (CCND1 / FGFR3 / MMSET) | 42 | Walker et al., *Blood* 2015; Bolli et al., *Nat Commun* 2014 | [Multiple Myeloma Genomics Portal](https://portals.broadinstitute.org/mmgp/) |
-| 21 | `unsolved_model.json` | 12 Prospective Unsolved & Orphan Malignancies | 65 | Curated master model encompassing DIPG (H3K27M), MRT (SMARCB1), Ewing (EWSR1), ARMS (PAX3-FOXO1), FLHCC (DNAJB1-PRKACA), etc. | [TARGET Project & NCI GDC Portal](https://ocg.cancer.gov/programs/target) |
+| 21 | `unsolved_model.json` | 12 Prospective Unsolved & Orphan Malignancies | 65 | Curated master model encompassing DIPG (H3K27M), MRT (SMARCB1), Ewing (EWSR1), ARMS (PAX3-FOXO1), FLHCC (DNAJB1-PRKACA), etc. | [TARGET Project & NCI GDC Portal](https://portal.gdc.cancer.gov) |
 
 ---
 

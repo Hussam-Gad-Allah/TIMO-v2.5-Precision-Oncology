@@ -139,7 +139,7 @@ def get_aml_model():
     return {
         "name": "AML FLT3-ITD Patient-Specific Drug Resistance Network",
         "citation": "Palma et al. (2021) J. Pers. Med. 11(2):117",
-        "url": "https://raw.githubusercontent.com/colomoto/colomoto-models/master/models/AML_Palma2021.bnet",
+        "url": "https://doi.org/10.3390/jpm11020117",
         "stimuli": ["FLT3_ITD", "Microenv", "NPM1_mut", "DNMT3A_mut"],
         "drug_targets": [
             "FLT3", "PI3K_AKT", "PIM", "MAPK", "BCL2", "MCL1", "STAT5"

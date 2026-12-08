@@ -16,7 +16,7 @@
       "sha256": "942c2e7d772b7f3132d45d66f056830eaa84ea72f0a3596df30891b9034333c6",
       "size_bytes": 1364,
       "source_citation": "Palma et al. (2021) J. Pers. Med. 11(2):117",
-      "remote_url": "https://raw.githubusercontent.com/colomoto/colomoto-models/master/models/AML_Palma2021.bnet",
+      "remote_url": "https://doi.org/10.3390/jpm11020117",
       "node_count": 17,
       "drug_target_count": 7
     },
