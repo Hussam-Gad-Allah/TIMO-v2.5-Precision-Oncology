@@ -13,7 +13,7 @@
     "biological_mechanism_notes": "Covalent binding to BTK Cys481 uncouples B-cell receptor survival signaling."
   },
   "data_source": {
-    "repository": "RESONATE Trial Cohort / TCGA-CLL",
+    "repository": "RESONATE Trial Cohort / ICGC CLLE-ES",
     "cohort_patient_id": "PATIENT-17_C-0020",
     "accession_manifest": "NEJM_2014"
   },

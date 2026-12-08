@@ -7,7 +7,7 @@
 
 ### 1. Clinical Data Provenance & Literature Grounding
 
-- **Primary Data Repository:** MSK-IMPACT Clinical Cohort / GEO GSE126544
+- **Primary Data Repository:** MSK-IMPACT / Dana-Farber EGFR C797S Cohort (Thress et al., Nat Med 2015)
 - **Dataset Source Reference:** Kenneth S. Thress, et al. (2015). *Acquired EGFR C797S mutation mediates resistance to osimertinib*. **Nature Medicine**.
   - **DOI:** [10.1038/nm.3854](https://doi.org/10.1038/nm.3854)
   - **PMID:** `25939061`

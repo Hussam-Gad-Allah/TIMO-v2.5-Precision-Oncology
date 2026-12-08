@@ -7,7 +7,7 @@
 
 ### 1. Clinical Data Provenance & Literature Grounding
 
-- **Primary Data Repository:** TCGA-SCLC Consortium / George et al. (Nature 2015)
+- **Primary Data Repository:** U Cologne / George et al. SCLC Consortium (Nature 2015)
 - **Dataset Source Reference:** Julie George, et al. (2015). *Comprehensive genomic profiles of small cell lung cancer*. **Nature**.
   - **DOI:** [10.1038/nature14664](https://doi.org/10.1038/nature14664)
   - **PMID:** `26168399`

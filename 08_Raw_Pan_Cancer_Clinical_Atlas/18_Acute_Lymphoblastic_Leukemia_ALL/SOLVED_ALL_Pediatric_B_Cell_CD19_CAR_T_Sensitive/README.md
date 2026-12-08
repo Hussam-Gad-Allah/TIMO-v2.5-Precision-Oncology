@@ -7,7 +7,7 @@
 
 ### 1. Clinical Data Provenance & Literature Grounding
 
-- **Primary Data Repository:** ELIANA Trial Cohort / TARGET-ALL
+- **Primary Data Repository:** ELIANA Trial Cohort / TARGET-ALL-P2
 - **Dataset Source Reference:** Shannon L. Maude, et al. (2018). *Tisagenlecleucel in Children and Young Adults with B-Cell ALL (ELIANA)*. **NEJM**.
   - **DOI:** [10.1056/NEJMoa1709866](https://doi.org/10.1056/NEJMoa1709866)
   - **PMID:** `29385370`

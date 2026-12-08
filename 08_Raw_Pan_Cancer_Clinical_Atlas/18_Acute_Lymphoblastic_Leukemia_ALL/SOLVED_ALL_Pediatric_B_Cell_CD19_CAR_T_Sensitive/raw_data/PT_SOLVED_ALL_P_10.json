@@ -13,7 +13,7 @@
     "biological_mechanism_notes": "Engineered 4-1BB/CD3zeta chimeric receptor drives perforin-mediated blast lysis."
   },
   "data_source": {
-    "repository": "ELIANA Trial Cohort / TARGET-ALL",
+    "repository": "ELIANA Trial Cohort / TARGET-ALL-P2",
     "cohort_patient_id": "PATIENT-18_A-0010",
     "accession_manifest": "NEJM_2018"
   },

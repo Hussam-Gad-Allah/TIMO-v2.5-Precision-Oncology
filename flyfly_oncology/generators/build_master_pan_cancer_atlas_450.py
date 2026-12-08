@@ -80,7 +80,7 @@ SUBTYPE_DEFINITIONS = [
         "mutation_name": "EGFR L858R + T790M Gatekeeper + Acquired C797S Solvent-Front Resistance",
         "status": "UNRESOLVED (3rd-Line Covalent TKI Failure, No Approved 4th-Gen TKI)",
         "model_file": "nsclc_model.json",
-        "data_source": "MSK-IMPACT Clinical Cohort / GEO Accession GSE126544",
+        "data_source": "MSK-IMPACT / Dana-Farber EGFR C797S Cohort (Thress et al., Nat Med 2015)",
         "source_citation": {
             "title": "Acquired EGFR C797S mutation mediates resistance to osimertinib in non-small cell lung cancer",
             "authors": "Kenneth S. Thress, et al.",
@@ -219,7 +219,7 @@ SUBTYPE_DEFINITIONS = [
         "mutation_name": "Histone H3F3A K27M Mutation + TP53 Deletion + PPM1D Amplification",
         "status": "UNRESOLVED (Lethal Pediatric Brainstem Tumor, 0% Survival at 2 Years)",
         "model_file": "gbm_model.json",
-        "data_source": "Pediatric Brain Tumor Consortium (PBTC) / TARGET-GBM Clinical Registry",
+        "data_source": "Pediatric Brain Tumor Consortium (PBTC) / ICR DIPG Cohort Clinical Registry",
         "source_citation": {
             "title": "Functionally defined therapeutic targets in diffuse intrinsic pontine glioma",
             "authors": "Catherine S. Grasso, et al.",

@@ -13,7 +13,7 @@
     "biological_mechanism_notes": "C797S prevents covalent bond with Osimertinib; persistent bypass MAPK signaling."
   },
   "data_source": {
-    "repository": "MSK-IMPACT Clinical Cohort / GEO GSE126544",
+    "repository": "MSK-IMPACT / Dana-Farber EGFR C797S Cohort (Thress et al., Nat Med 2015)",
     "cohort_patient_id": "PATIENT-01_L-0010",
     "accession_manifest": "Nature Medicine_2015"
   },

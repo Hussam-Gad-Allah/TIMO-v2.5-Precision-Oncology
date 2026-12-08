@@ -13,7 +13,7 @@
     "biological_mechanism_notes": "Extreme clonal evolution bypasses BTK dependency and triggers fulminant lymphadenopathy."
   },
   "data_source": {
-    "repository": "Rossi et al. (Blood 2011) / TCGA-CLL Richter Registry",
+    "repository": "Rossi et al. Richter Cohort / ICGC CLLE-ES",
     "cohort_patient_id": "PATIENT-17_C-0012",
     "accession_manifest": "Blood_2011"
   },

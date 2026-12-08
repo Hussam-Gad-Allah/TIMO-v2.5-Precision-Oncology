@@ -7,7 +7,7 @@
 
 ### 1. Clinical Data Provenance & Literature Grounding
 
-- **Primary Data Repository:** Pediatric Brain Tumor Consortium (PBTC) / TARGET-GBM
+- **Primary Data Repository:** Pediatric Brain Tumor Consortium (PBTC) / ICR DIPG Cohort
 - **Dataset Source Reference:** Catherine S. Grasso, et al. (2015). *Functionally defined therapeutic targets in DIPG*. **Nature Medicine**.
   - **DOI:** [10.1038/nm.3855](https://doi.org/10.1038/nm.3855)
   - **PMID:** `25939062`

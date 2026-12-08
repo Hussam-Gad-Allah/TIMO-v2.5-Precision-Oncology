@@ -7,7 +7,7 @@
 
 ### 1. Clinical Data Provenance & Literature Grounding
 
-- **Primary Data Repository:** Rossi et al. (Blood 2011) / TCGA-CLL Richter Registry
+- **Primary Data Repository:** Rossi et al. Richter Cohort / ICGC CLLE-ES
 - **Dataset Source Reference:** Davide Rossi, et al. (2011). *The genetics of Richter syndrome reveals disease-defining alterations*. **Blood**.
   - **DOI:** [10.1182/blood-2010-12-326934](https://doi.org/10.1182/blood-2010-12-326934)
   - **PMID:** `21406723`

@@ -13,7 +13,7 @@
     "biological_mechanism_notes": "Global H3K27me3 epigenetic loss locks cells in an indestructible stem-like state."
   },
   "data_source": {
-    "repository": "Pediatric Brain Tumor Consortium (PBTC) / TARGET-GBM",
+    "repository": "Pediatric Brain Tumor Consortium (PBTC) / ICR DIPG Cohort",
     "cohort_patient_id": "PATIENT-10_D-0019",
     "accession_manifest": "Nature Medicine_2015"
   },

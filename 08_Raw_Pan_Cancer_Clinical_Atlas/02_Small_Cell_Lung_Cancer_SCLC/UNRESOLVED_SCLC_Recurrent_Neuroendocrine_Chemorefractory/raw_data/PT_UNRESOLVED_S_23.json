@@ -13,7 +13,7 @@
     "biological_mechanism_notes": "Obligate dual loss of TP53 and RB1 confers extreme genomic plasticity."
   },
   "data_source": {
-    "repository": "TCGA-SCLC Consortium / George et al. (Nature 2015)",
+    "repository": "U Cologne / George et al. SCLC Consortium (Nature 2015)",
     "cohort_patient_id": "PATIENT-02_S-0023",
     "accession_manifest": "Nature_2015"
   },
