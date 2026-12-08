@@ -11,7 +11,7 @@
 - **Dataset Source Reference:** TCGA Network (2013). *Comprehensive molecular characterization of clear cell renal cell carcinoma*. **Nature**.
   - **DOI:** [10.1038/nature12222](https://doi.org/10.1038/nature12222)
   - **PMID:** `23792563`
-- **Therapeutic / Mechanistic Reference:** Thomas Powles, et al. (2024). *Belzutifan for Advanced Clear-Cell Renal Cell Carcinoma (LITESPARK-005)*. **NEJM**.
+- **Therapeutic / Mechanistic Reference:** Choueiri TK et al. (2024). *Belzutifan versus Everolimus for Advanced Renal-Cell Carcinoma*. **The New England journal of medicine**.
   - **DOI:** [10.1056/NEJMoa2313906](https://doi.org/10.1056/NEJMoa2313906)
   - **PMID:** `39167807`
 

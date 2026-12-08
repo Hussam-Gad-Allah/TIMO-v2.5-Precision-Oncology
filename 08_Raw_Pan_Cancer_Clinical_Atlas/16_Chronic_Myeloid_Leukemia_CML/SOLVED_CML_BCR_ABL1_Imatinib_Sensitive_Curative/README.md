@@ -10,10 +10,10 @@
 - **Primary Data Repository:** IRIS Trial Cohort / Druker et al. (NEJM 2001)
 - **Dataset Source Reference:** Brian J. Druker, et al. (2001). *Efficacy and Safety of a Specific Inhibitor of the BCR-ABL Tyrosine Kinase in CML*. **NEJM**.
   - **DOI:** [10.1056/NEJM200104053441401](https://doi.org/10.1056/NEJM200104053441401)
-  - **PMID:** `11287972`
-- **Therapeutic / Mechanistic Reference:** Andreas Hochhaus, et al. (2017). *Ten-Year Follow-up of Patients with CML Receiving Imatinib (IRIS)*. **NEJM**.
-  - **DOI:** [10.1056/NEJMoa1609979](https://doi.org/10.1056/NEJMoa1609979)
-  - **PMID:** `28273004`
+  - **PMID:** `11287957`
+- **Therapeutic / Mechanistic Reference:** Hochhaus A et al. (2017). *Long-Term Outcomes of Imatinib Treatment for Chronic Myeloid Leukemia*. **The New England journal of medicine**.
+  - **DOI:** [10.1056/NEJMoa1609324](https://doi.org/10.1056/NEJMoa1609324)
+  - **PMID:** `28273028`
 
 ---
 

@@ -11,9 +11,9 @@
 - **Dataset Source Reference:** Brian D. Lehmann, et al. (2011). *Identification of Human Triple-Negative Breast Cancer Subtypes*. **JCI**.
   - **DOI:** [10.1172/JCI45014](https://doi.org/10.1172/JCI45014)
   - **PMID:** `21633166`
-- **Therapeutic / Mechanistic Reference:** Arnau Montagud, et al. (2019). *A Logic-Based Model of Breast Cancer Signaling*. **PLOS Comput Biol**.
-  - **DOI:** [10.1371/journal.pcbi.1007354](https://doi.org/10.1371/journal.pcbi.1007354)
-  - **PMID:** `31545799`
+- **Therapeutic / Mechanistic Reference:** Fontinele DO et al. (2026). *miR-206 orchestrates breast cancer radiosensitivity through a SIRT1/p53 feedback loop: a network medicine modelling study*. **BMC bioinformatics**.
+  - **DOI:** [10.1186/s12859-026-06592-z](https://doi.org/10.1186/s12859-026-06592-z)
+  - **PMID:** `42968013`
 
 ---
 

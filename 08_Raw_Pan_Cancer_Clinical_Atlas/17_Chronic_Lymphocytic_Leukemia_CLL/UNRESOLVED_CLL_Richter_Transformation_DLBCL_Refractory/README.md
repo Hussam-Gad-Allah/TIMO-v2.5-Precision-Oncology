@@ -8,9 +8,9 @@
 ### 1. Clinical Data Provenance & Literature Grounding
 
 - **Primary Data Repository:** Rossi et al. Richter Cohort / ICGC CLLE-ES
-- **Dataset Source Reference:** Davide Rossi, et al. (2011). *The genetics of Richter syndrome reveals disease-defining alterations*. **Blood**.
-  - **DOI:** [10.1182/blood-2010-12-326934](https://doi.org/10.1182/blood-2010-12-326934)
-  - **PMID:** `21406723`
+- **Dataset Source Reference:** Rossi D et al. (2018). *Biology and treatment of Richter syndrome*. **Blood**.
+  - **DOI:** [10.1182/blood-2018-01-791376](https://doi.org/10.1182/blood-2018-01-791376)
+  - **PMID:** `29692342`
 - **Therapeutic / Mechanistic Reference:** Jennifer A. Woyach, et al. (2014). *Targeting BTK C481S Mutation in Ibrutinib-Resistant CLL*. **NEJM**.
   - **DOI:** [10.1056/NEJMoa1400029](https://doi.org/10.1056/NEJMoa1400029)
   - **PMID:** `24869597`

@@ -8,9 +8,9 @@
 ### 1. Clinical Data Provenance & Literature Grounding
 
 - **Primary Data Repository:** CheckMate 743 Trial / TCGA-MESO
-- **Dataset Source Reference:** TCGA Network (2018). *Comprehensive molecular characterization of malignant pleural mesothelioma*. **Cancer Cell**.
-  - **DOI:** [10.1016/j.ccell.2018.09.007](https://doi.org/10.1016/j.ccell.2018.09.007)
-  - **PMID:** `30318010`
+- **Dataset Source Reference:** Hmeljak J et al. (2018). *Integrative Molecular Characterization of Malignant Pleural Mesothelioma*. **Cancer discovery**.
+  - **DOI:** [10.1158/2159-8290.CD-18-0804](https://doi.org/10.1158/2159-8290.CD-18-0804)
+  - **PMID:** `30322867`
 - **Therapeutic / Mechanistic Reference:** Paul Baas, et al. (2021). *First-line nivolumab plus ipilimumab in malignant pleural mesothelioma (CheckMate 743)*. **Lancet**.
   - **DOI:** [10.1016/S0140-6736(20)32714-8](https://doi.org/10.1016/S0140-6736(20)32714-8)
   - **PMID:** `33485444`

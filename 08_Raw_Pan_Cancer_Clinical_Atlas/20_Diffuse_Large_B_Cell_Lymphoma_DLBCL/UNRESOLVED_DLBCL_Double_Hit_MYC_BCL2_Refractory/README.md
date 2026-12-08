@@ -8,9 +8,9 @@
 ### 1. Clinical Data Provenance & Literature Grounding
 
 - **Primary Data Repository:** Swerdlow et al. (Blood 2014) / TCGA-DLBC
-- **Dataset Source Reference:** Steven H. Swerdlow, et al. (2014). *Double-hit B-cell lymphomas: primary refractory status*. **Blood**.
-  - **DOI:** [10.1182/blood-2014-05-570077](https://doi.org/10.1182/blood-2014-05-570077)
-  - **PMID:** `24982507`
+- **Dataset Source Reference:** Petrich AM et al. (2014). *Impact of induction regimen and stem cell transplantation on outcomes in double-hit lymphoma: a multicenter retrospective analysis*. **Blood**.
+  - **DOI:** [10.1182/blood-2014-05-578963](https://doi.org/10.1182/blood-2014-05-578963)
+  - **PMID:** `25161267`
 - **Therapeutic / Mechanistic Reference:** Roland Schmitz, et al. (2018). *Genetics and Pathogenesis of Diffuse Large B-Cell Lymphoma*. **NEJM**.
   - **DOI:** [10.1056/NEJMoa1801445](https://doi.org/10.1056/NEJMoa1801445)
   - **PMID:** `29641966`

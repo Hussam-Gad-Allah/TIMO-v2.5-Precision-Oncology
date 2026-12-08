@@ -8,8 +8,8 @@
 ### 1. Clinical Data Provenance & Literature Grounding
 
 - **Primary Data Repository:** GRIFFIN Trial Cohort / CoMMpass Registry
-- **Dataset Source Reference:** Peter M. Voorhees, et al. (2020). *Daratumumab plus VRd in newly diagnosed multiple myeloma (GRIFFIN)*. **Blood**.
-  - **DOI:** [10.1182/blood.2020005044](https://doi.org/10.1182/blood.2020005044)
+- **Dataset Source Reference:** Voorhees PM et al. (2020). *Daratumumab, lenalidomide, bortezomib, and dexamethasone for transplant-eligible newly diagnosed multiple myeloma: the GRIFFIN trial*. **Blood**.
+  - **DOI:** [10.1182/blood.2020005288](https://doi.org/10.1182/blood.2020005288)
   - **PMID:** `32325490`
 - **Therapeutic / Mechanistic Reference:** Michael A. Chapman, et al. (2011). *Mutational spectrum of multiple myeloma*. **Nature**.
   - **DOI:** [10.1038/nature09837](https://doi.org/10.1038/nature09837)

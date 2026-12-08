@@ -8,12 +8,12 @@
 ### 1. Clinical Data Provenance & Literature Grounding
 
 - **Primary Data Repository:** TCGA-PAAD / CPTAC Pancreatic Consortium
-- **Dataset Source Reference:** Federica Eduati, et al. (2020). *Genomic Heterogeneity in Pancreatic Ductal Adenocarcinoma*. **Mol Syst Biol**.
-  - **DOI:** [10.15252/msb.20209477](https://doi.org/10.15252/msb.20209477)
-  - **PMID:** `32902166`
-- **Therapeutic / Mechanistic Reference:** David S. Hong, et al. (2023). *Targeting KRAS in Pancreatic Cancer: Challenges and Strategies*. **Cancer Cell**.
-  - **DOI:** [10.1016/j.ccell.2023.01.006](https://doi.org/10.1016/j.ccell.2023.01.006)
-  - **PMID:** `36706764`
+- **Dataset Source Reference:** Cancer Genome Atlas Research Network. Electronic address: andrew_aguirre@dfci.harvard.edu et al. (2017). *Integrated Genomic Characterization of Pancreatic Ductal Adenocarcinoma*. **Cancer cell**.
+  - **DOI:** [10.1016/j.ccell.2017.07.007](https://doi.org/10.1016/j.ccell.2017.07.007)
+  - **PMID:** `28810144`
+- **Therapeutic / Mechanistic Reference:** McIntyre CA et al. (2024). *Distinct clinical outcomes and biological features of specific KRAS mutants in human pancreatic cancer*. **Cancer cell**.
+  - **DOI:** [10.1016/j.ccell.2024.08.002](https://doi.org/10.1016/j.ccell.2024.08.002)
+  - **PMID:** `39214094`
 
 ---
 

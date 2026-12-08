@@ -8,12 +8,12 @@
 ### 1. Clinical Data Provenance & Literature Grounding
 
 - **Primary Data Repository:** MAMMOTH Study Cohort / CoMMpass
-- **Dataset Source Reference:** Ajai Chari, et al. (2019). *Outcomes of patients with multiple myeloma refractory to CD38 antibodies (MAMMOTH)*. **Clin Cancer Res**.
-  - **DOI:** [10.1158/1078-0432.CCR-19-1447](https://doi.org/10.1158/1078-0432.CCR-19-1447)
-  - **PMID:** `31395684`
-- **Therapeutic / Mechanistic Reference:** Hervé Avet-Loiseau, et al. (2013). *High-risk multiple myeloma: definition and management*. **Blood**.
-  - **DOI:** [10.1182/blood-2013-05-498709](https://doi.org/10.1182/blood-2013-05-498709)
-  - **PMID:** `23793741`
+- **Dataset Source Reference:** Cornell R et al. (2021). *Overall survival of patients with triple-class refractory multiple myeloma treated with selinexor plus dexamethasone vs standard of care in MAMMOTH*. **American journal of hematology**.
+  - **DOI:** [10.1002/ajh.26010](https://doi.org/10.1002/ajh.26010)
+  - **PMID:** `32974944`
+- **Therapeutic / Mechanistic Reference:** Lim SL et al. (2025). *European Myeloma Network Consensus Statement on Functional High-Risk Multiple Myeloma*. **American journal of hematology**.
+  - **DOI:** [10.1002/ajh.70070](https://doi.org/10.1002/ajh.70070)
+  - **PMID:** `40926508`
 
 ---
 

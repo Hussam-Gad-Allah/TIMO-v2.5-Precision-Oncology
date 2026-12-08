@@ -11,9 +11,9 @@
 - **Dataset Source Reference:** Trevor J. Pugh, et al. (2013). *The genomic landscape of neuroblastoma*. **Nature Genetics**.
   - **DOI:** [10.1038/ng.2529](https://doi.org/10.1038/ng.2529)
   - **PMID:** `23334666`
-- **Therapeutic / Mechanistic Reference:** Wendy B. London, et al. (2017). *Outcomes in infants with Stage 4S neuroblastoma*. **JCO**.
-  - **DOI:** [10.1097/PAS.0000000000001647](https://doi.org/10.1097/PAS.0000000000001647)
-  - **PMID:** `33739795`
+- **Therapeutic / Mechanistic Reference:** Twist CJ et al. (2019). *Defining Risk Factors for Chemotherapeutic Intervention in Infants With Stage 4S Neuroblastoma: A Report From Children's Oncology Group Study ANBL0531*. **Journal of clinical oncology : official journal of the American Society of Clinical Oncology**.
+  - **DOI:** [10.1200/JCO.18.00419](https://doi.org/10.1200/JCO.18.00419)
+  - **PMID:** `30444686`
 
 ---
 

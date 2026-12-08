@@ -11,7 +11,7 @@
 - **Dataset Source Reference:** TCGA Network (2015). *Comprehensive genomic characterization of head and neck squamous cell carcinomas*. **Nature**.
   - **DOI:** [10.1038/nature14129](https://doi.org/10.1038/nature14129)
   - **PMID:** `25631445`
-- **Therapeutic / Mechanistic Reference:** James A. Bonner, et al. (2006). *Radiotherapy plus cetuximab for squamous-cell carcinoma of the head and neck*. **NEJM**.
+- **Therapeutic / Mechanistic Reference:** Bonner JA et al. (2006). *Radiotherapy plus cetuximab for squamous-cell carcinoma of the head and neck*. **The New England journal of medicine**.
   - **DOI:** [10.1056/NEJMoa053422](https://doi.org/10.1056/NEJMoa053422)
   - **PMID:** `16467544`
 

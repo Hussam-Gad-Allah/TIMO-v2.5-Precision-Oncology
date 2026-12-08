@@ -11,9 +11,9 @@
 - **Dataset Source Reference:** Francesco Lo-Coco, et al. (2013). *Retinoic Acid and Arsenic Trioxide for Acute Promyelocytic Leukemia*. **NEJM**.
   - **DOI:** [10.1056/NEJMoa1300874](https://doi.org/10.1056/NEJMoa1300874)
   - **PMID:** `23841729`
-- **Therapeutic / Mechanistic Reference:** Alan K. Burnett, et al. (2015). *Arsenic Trioxide and ATRA in APL (AML17 Trial)*. **Lancet Oncol**.
-  - **DOI:** [10.1016/S1470-2045(15)00193-X](https://doi.org/10.1016/S1470-2045(15)00193-X)
-  - **PMID:** `26384238`
+- **Therapeutic / Mechanistic Reference:** Russell N et al. (2018). *Attenuated arsenic trioxide plus ATRA therapy for newly diagnosed and relapsed APL: long-term follow-up of the AML17 trial*. **Blood**.
+  - **DOI:** [10.1182/blood-2018-05-851824](https://doi.org/10.1182/blood-2018-05-851824)
+  - **PMID:** `30097508`
 
 ---
 

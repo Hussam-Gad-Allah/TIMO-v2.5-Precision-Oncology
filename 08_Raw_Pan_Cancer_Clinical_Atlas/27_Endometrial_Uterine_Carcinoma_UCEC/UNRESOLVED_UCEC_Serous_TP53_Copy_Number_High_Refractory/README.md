@@ -8,12 +8,12 @@
 ### 1. Clinical Data Provenance & Literature Grounding
 
 - **Primary Data Repository:** TCGA-UCEC Serous Subgroup
-- **Dataset Source Reference:** Diana P. English, et al. (2020). *Genomic profiling of uterine serous carcinoma*. **Cancer**.
-  - **DOI:** [10.1002/cncr.32630](https://doi.org/10.1002/cncr.32630)
-  - **PMID:** `31846061`
-- **Therapeutic / Mechanistic Reference:** Amanda N. Fader, et al. (2020). *Trastuzumab with chemotherapy in HER2-positive uterine serous carcinoma*. **Clin Cancer Res**.
-  - **DOI:** [10.1016/j.ygyno.2018.04.033](https://doi.org/10.1016/j.ygyno.2018.04.033)
-  - **PMID:** `32119598`
+- **Dataset Source Reference:** Yamane N et al. (2025). *A Case of Uterine Serous Carcinoma in a Patient with a Germline BRCA1 Mutation: Genomic Profiling Reveals an Ovarian Cancer-Like Molecular Signature*. **Case reports in oncology**.
+  - **DOI:** [10.1159/000547977](https://doi.org/10.1159/000547977)
+  - **PMID:** `41323040`
+- **Therapeutic / Mechanistic Reference:** Mao S et al. (2023). *Combined trastuzumab and radiation therapy for HER2-positive uterine serous carcinoma: A case report*. **Gynecologic oncology reports**.
+  - **DOI:** [10.1016/j.gore.2023.101250](https://doi.org/10.1016/j.gore.2023.101250)
+  - **PMID:** `37575611`
 
 ---
 

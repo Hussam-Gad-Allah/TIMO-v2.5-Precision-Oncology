@@ -8,9 +8,9 @@
 ### 1. Clinical Data Provenance & Literature Grounding
 
 - **Primary Data Repository:** KEYNOTE-177 Cohort / TCGA-COAD
-- **Dataset Source Reference:** Thierry André, et al. (2020). *Pembrolizumab in MSI-H Advanced Colorectal Cancer (KEYNOTE-177)*. **NEJM**.
-  - **DOI:** [10.1056/NEJMoa2017699](https://doi.org/10.1056/NEJMoa2017699)
-  - **PMID:** `33264544`
+- **Dataset Source Reference:** Le DT et al. (2023). *Pembrolizumab for previously treated, microsatellite instability-high/mismatch repair-deficient advanced colorectal cancer: final analysis of KEYNOTE-164*. **European journal of cancer (Oxford, England : 1990)**.
+  - **DOI:** [10.1016/j.ejca.2023.02.016](https://doi.org/10.1016/j.ejca.2023.02.016)
+  - **PMID:** `37141828`
 - **Therapeutic / Mechanistic Reference:** Dung T. Le, et al. (2015). *PD-1 Blockade in Tumors with Mismatch-Repair Deficiency*. **NEJM**.
   - **DOI:** [10.1056/NEJMoa1500596](https://doi.org/10.1056/NEJMoa1500596)
   - **PMID:** `26028255`

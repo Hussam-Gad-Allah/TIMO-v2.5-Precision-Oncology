@@ -8,9 +8,9 @@
 ### 1. Clinical Data Provenance & Literature Grounding
 
 - **Primary Data Repository:** FIGHT-202 Trial Cohort / TCGA-CHOL
-- **Dataset Source Reference:** TCGA Network (2017). *Integrated molecular analysis of cholangiocarcinoma*. **Nature Communications**.
-  - **DOI:** [10.1038/s41467-017-00491-0](https://doi.org/10.1038/s41467-017-00491-0)
-  - **PMID:** `28874665`
+- **Dataset Source Reference:** Sitthirak S et al. (2026). *Integrative Sequencing and Proteogenomic Approaches to Intratumoral Heterogeneity in Cholangiocarcinoma: Implications for Precision Diagnosis and Therapy*. **Medical sciences (Basel, Switzerland)**.
+  - **DOI:** [10.3390/medsci14010030](https://doi.org/10.3390/medsci14010030)
+  - **PMID:** `41562920`
 - **Therapeutic / Mechanistic Reference:** Ghassan K. Abou-Alfa, et al. (2020). *Pemigatinib for previously treated, locally advanced or metastatic cholangiocarcinoma (FIGHT-202)*. **Lancet Oncology**.
   - **DOI:** [10.1016/S1470-2045(20)30109-1](https://doi.org/10.1016/S1470-2045(20)30109-1)
   - **PMID:** `32203698`

@@ -8,12 +8,12 @@
 ### 1. Clinical Data Provenance & Literature Grounding
 
 - **Primary Data Repository:** TCGA-MESO Sarcomatoid Subgroup
-- **Dataset Source Reference:** Bueno et al. (2016). *NF2 and YAP/TAZ activation in malignant pleural mesothelioma*. **Nature Genetics**.
+- **Dataset Source Reference:** Bueno R et al. (2016). *Comprehensive genomic analysis of malignant pleural mesothelioma identifies recurrent mutations, gene fusions and splicing alterations*. **Nature genetics**.
   - **DOI:** [10.1038/ng.3520](https://doi.org/10.1038/ng.3520)
   - **PMID:** `26928227`
-- **Therapeutic / Mechanistic Reference:** Felley-Bosco et al. (2020). *Targeting the Hippo pathway in malignant mesothelioma*. **Nature Reviews Cancer**.
-  - **DOI:** [10.3390/cancers10040090](https://doi.org/10.3390/cancers10040090)
-  - **PMID:** `29565815`
+- **Therapeutic / Mechanistic Reference:** Weiss GJ et al. (2026). *Experimental assessment of computationally nominated small molecules targeting the YAP-TEAD interface in Hippo pathway-altered mesothelioma cell models*. **Frontiers in oncology**.
+  - **DOI:** [10.3389/fonc.2026.1908974](https://doi.org/10.3389/fonc.2026.1908974)
+  - **PMID:** `42806999`
 
 ---
 

@@ -8,12 +8,12 @@
 ### 1. Clinical Data Provenance & Literature Grounding
 
 - **Primary Data Repository:** Northcott et al. (Nature 2017) / HIT-SIOP Trials
-- **Dataset Source Reference:** Paul A. Northcott, et al. (2017). *The whole-genome landscape of medulloblastoma subtypes*. **Nature**.
-  - **DOI:** [10.1038/nature23263](https://doi.org/10.1038/nature23263)
+- **Dataset Source Reference:** Northcott PA et al. (2017). *The whole-genome landscape of medulloblastoma subtypes*. **Nature**.
+  - **DOI:** [10.1038/nature22973](https://doi.org/10.1038/nature22973)
   - **PMID:** `28726821`
-- **Therapeutic / Mechanistic Reference:** Amar Gajjar, et al. (2021). *Subgroup-specific therapy of medulloblastoma*. **Lancet Oncology**.
-  - **DOI:** [10.1016/S1470-2045(18)30242-0](https://doi.org/10.1016/S1470-2045(18)30242-0)
-  - **PMID:** `29753700`
+- **Therapeutic / Mechanistic Reference:** Dubuc AM et al. (2013). *Aberrant patterns of H3K4 and H3K27 histone lysine methylation occur across subgroups in medulloblastoma*. **Acta neuropathologica**.
+  - **DOI:** [10.1007/s00401-012-1070-9](https://doi.org/10.1007/s00401-012-1070-9)
+  - **PMID:** `23184418`
 
 ---
 

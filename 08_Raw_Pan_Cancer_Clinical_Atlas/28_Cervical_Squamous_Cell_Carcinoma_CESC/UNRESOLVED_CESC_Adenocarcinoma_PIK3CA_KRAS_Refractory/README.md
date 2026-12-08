@@ -8,9 +8,9 @@
 ### 1. Clinical Data Provenance & Literature Grounding
 
 - **Primary Data Repository:** TCGA-CESC Adenocarcinoma Cohort
-- **Dataset Source Reference:** Hodgson et al. (2019). *Molecular characterization of HPV-negative cervical adenocarcinoma*. **Modern Pathology**.
-  - **DOI:** [10.21037/tcr-2026-2114](https://doi.org/10.21037/tcr-2026-2114)
-  - **PMID:** `42997760`
+- **Dataset Source Reference:** Nafisah W et al. (2026). *Exploring the molecular biology of apoptosis in cervical cancer through proteomic signatures and computational analysis of Bacillus subtilis Lipopeptides*. **Molecular biology reports**.
+  - **DOI:** [10.1007/s11033-026-13174-y](https://doi.org/10.1007/s11033-026-13174-y)
+  - **PMID:** `43055989`
 - **Therapeutic / Mechanistic Reference:** Robert L. Coleman, et al. (2021). *Tisotumab Vedotin in Previously Treated Cervical Cancer (innovaTV 204)*. **Lancet Oncology**.
   - **DOI:** [10.1016/S1470-2045(21)00056-5](https://doi.org/10.1016/S1470-2045(21)00056-5)
   - **PMID:** `33845034`

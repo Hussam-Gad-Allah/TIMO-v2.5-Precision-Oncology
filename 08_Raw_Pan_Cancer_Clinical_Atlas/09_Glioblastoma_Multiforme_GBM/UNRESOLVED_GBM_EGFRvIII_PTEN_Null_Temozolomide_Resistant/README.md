@@ -11,9 +11,9 @@
 - **Dataset Source Reference:** Roel G.W. Verhaak, et al. (2010). *Integrated Genomic Analysis Identifies Subtypes of Glioblastoma*. **Cancer Cell**.
   - **DOI:** [10.1016/j.ccr.2009.12.020](https://doi.org/10.1016/j.ccr.2009.12.020)
   - **PMID:** `20129251`
-- **Therapeutic / Mechanistic Reference:** Hugo Fumiã & Marcelo L. Martins (2013). *A Boolean Model of the Regulatory Network Governing Glioblastoma*. **PLOS ONE**.
-  - **DOI:** [10.1371/journal.pone.0076246](https://doi.org/10.1371/journal.pone.0076246)
-  - **PMID:** `24116084`
+- **Therapeutic / Mechanistic Reference:** Woźnicki P et al. (2026). *Recent Advances in Nanoparticle-Based Strategies for Overcoming Hypoxia in Glioblastoma Photodynamic Therapy*. **International journal of molecular sciences**.
+  - **DOI:** [10.3390/ijms272110041](https://doi.org/10.3390/ijms272110041)
+  - **PMID:** `43028286`
 
 ---
 

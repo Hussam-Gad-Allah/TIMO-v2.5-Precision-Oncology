@@ -11,9 +11,9 @@
 - **Dataset Source Reference:** Shannon L. Maude, et al. (2018). *Tisagenlecleucel in Children and Young Adults with B-Cell ALL (ELIANA)*. **NEJM**.
   - **DOI:** [10.1056/NEJMoa1709866](https://doi.org/10.1056/NEJMoa1709866)
   - **PMID:** `29385370`
-- **Therapeutic / Mechanistic Reference:** Charles G. Mullighan, et al. (2008). *Genomic landscape of pediatric acute lymphoblastic leukemia*. **Nature**.
-  - **DOI:** [10.1038/nature07283](https://doi.org/10.1038/nature07283)
-  - **PMID:** `18776887`
+- **Therapeutic / Mechanistic Reference:** Mullighan CG et al. (2011). *New strategies in acute lymphoblastic leukemia: translating advances in genomics into clinical practice*. **Clinical cancer research : an official journal of the American Association for Cancer Research**.
+  - **DOI:** [10.1158/1078-0432.CCR-10-1203](https://doi.org/10.1158/1078-0432.CCR-10-1203)
+  - **PMID:** `21149616`
 
 ---
 

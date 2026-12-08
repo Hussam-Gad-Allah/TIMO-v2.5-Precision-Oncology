@@ -8,8 +8,8 @@
 ### 1. Clinical Data Provenance & Literature Grounding
 
 - **Primary Data Repository:** RESONATE Trial Cohort / ICGC CLLE-ES
-- **Dataset Source Reference:** John C. Byrd, et al. (2014). *Ibrutinib versus Ofatumumab in Previously Treated CLL (RESONATE)*. **NEJM**.
-  - **DOI:** [10.1056/NEJMoa1403260](https://doi.org/10.1056/NEJMoa1403260)
+- **Dataset Source Reference:** Byrd JC et al. (2014). *Ibrutinib versus ofatumumab in previously treated chronic lymphoid leukemia*. **The New England journal of medicine**.
+  - **DOI:** [10.1056/NEJMoa1400376](https://doi.org/10.1056/NEJMoa1400376)
   - **PMID:** `24881631`
 - **Therapeutic / Mechanistic Reference:** Hartmut Döhner, et al. (2000). *Genomic Aberrations and Survival in Chronic Lymphocytic Leukemia*. **NEJM**.
   - **DOI:** [10.1056/NEJM200012283432602](https://doi.org/10.1056/NEJM200012283432602)

@@ -11,9 +11,9 @@
 - **Dataset Source Reference:** Kenneth S. Thress, et al. (2015). *Acquired EGFR C797S mutation mediates resistance to osimertinib*. **Nature Medicine**.
   - **DOI:** [10.1038/nm.3854](https://doi.org/10.1038/nm.3854)
   - **PMID:** `25939061`
-- **Therapeutic / Mechanistic Reference:** Erika C. Le, et al. (2016). *Structural basis of osimertinib resistance mediated by EGFR C797S*. **Cancer Discovery**.
-  - **DOI:** [10.1158/2159-8290.CD-16-0312](https://doi.org/10.1158/2159-8290.CD-16-0312)
-  - **PMID:** `27147594`
+- **Therapeutic / Mechanistic Reference:** Thress KS et al. (2015). *Acquired EGFR C797S mutation mediates resistance to AZD9291 in non-small cell lung cancer harboring EGFR T790M*. **Nature medicine**.
+  - **DOI:** [10.1038/nm.3854](https://doi.org/10.1038/nm.3854)
+  - **PMID:** `25939061`
 
 ---
 

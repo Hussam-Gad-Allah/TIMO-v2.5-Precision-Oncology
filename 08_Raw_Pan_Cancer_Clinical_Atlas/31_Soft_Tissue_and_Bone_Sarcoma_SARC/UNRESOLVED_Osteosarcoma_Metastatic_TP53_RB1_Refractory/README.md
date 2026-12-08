@@ -8,9 +8,9 @@
 ### 1. Clinical Data Provenance & Literature Grounding
 
 - **Primary Data Repository:** TARGET-OS / TCGA-SARC Bone Subgroup
-- **Dataset Source Reference:** Lorenz et al. (2016). *The somatic genomic landscape of chromothripsis in osteosarcoma*. **Cell Reports**.
-  - **DOI:** [10.1016/j.celrep.2016.03.046](https://doi.org/10.1016/j.celrep.2016.03.046)
-  - **PMID:** `27068472`
+- **Dataset Source Reference:** Perry JA et al. (2014). *Complementary genomic approaches highlight the PI3K/mTOR pathway as a common vulnerability in osteosarcoma*. **Proceedings of the National Academy of Sciences of the United States of America**.
+  - **DOI:** [10.1073/pnas.1419260111](https://doi.org/10.1073/pnas.1419260111)
+  - **PMID:** `25512523`
 - **Therapeutic / Mechanistic Reference:** Marina Bielack, et al. (2015). *MAP chemotherapy in resectable osteosarcoma (EURAMOS-1)*. **JCO**.
   - **DOI:** [10.1200/JCO.2014.60.0734](https://doi.org/10.1016/j.jCO.2014.60.0734)
   - **PMID:** `26304899`

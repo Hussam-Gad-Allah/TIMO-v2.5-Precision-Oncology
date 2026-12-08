@@ -11,9 +11,9 @@
 - **Dataset Source Reference:** Luke Harding, et al. (2019). *Wnt/Beta-Catenin Activation and Immune Exclusion in Liver Cancer*. **Hepatology**.
   - **DOI:** [10.1002/hep.30252](https://doi.org/10.1002/hep.30252)
   - **PMID:** `30153326`
-- **Therapeutic / Mechanistic Reference:** Josep M. Llovet, et al. (2021). *Mechanisms of primary resistance to immunotherapy in hepatocellular carcinoma*. **Nature Reviews Clinical Oncology**.
-  - **DOI:** [10.1038/s41571-021-00490-9](https://doi.org/10.1038/s41571-021-00490-9)
-  - **PMID:** `33824424`
+- **Therapeutic / Mechanistic Reference:** Llovet JM et al. (2025). *Role of novel immunotherapy combinations in the management of advanced-stage hepatocellular carcinoma*. **Nature reviews. Clinical oncology**.
+  - **DOI:** [10.1038/s41571-025-01055-5](https://doi.org/10.1038/s41571-025-01055-5)
+  - **PMID:** `40588495`
 
 ---
 

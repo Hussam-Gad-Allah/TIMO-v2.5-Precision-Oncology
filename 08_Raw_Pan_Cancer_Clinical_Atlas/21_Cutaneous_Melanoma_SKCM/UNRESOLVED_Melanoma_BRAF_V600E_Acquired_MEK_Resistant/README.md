@@ -8,9 +8,9 @@
 ### 1. Clinical Data Provenance & Literature Grounding
 
 - **Primary Data Repository:** MSK-Melanoma Cohort / GEO GSE77940
-- **Dataset Source Reference:** Jonas Béal, et al. (2021). *Personalized logical models for BRAF resistance in melanoma*. **PLOS Comput Biol**.
-  - **DOI:** [10.1371/journal.pcbi.1009093](https://doi.org/10.1371/journal.pcbi.1009093)
-  - **PMID:** `34185782`
+- **Dataset Source Reference:** Del Mistro G et al. (2018). *Systemic network analysis identifies XIAP and IκBα as potential drug targets in TRAIL resistant BRAF mutated melanoma*. **NPJ systems biology and applications**.
+  - **DOI:** [10.1038/s41540-018-0075-y](https://doi.org/10.1038/s41540-018-0075-y)
+  - **PMID:** `30416750`
 - **Therapeutic / Mechanistic Reference:** Cory M. Johannessen, et al. (2010). *MAP3K8 (COT) drives resistance to RAF and MEK inhibitors in melanoma*. **Nature**.
   - **DOI:** [10.1038/nature09627](https://doi.org/10.1038/nature09627)
   - **PMID:** `21107320`

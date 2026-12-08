@@ -8,12 +8,12 @@
 ### 1. Clinical Data Provenance & Literature Grounding
 
 - **Primary Data Repository:** TCGA-STAD Diffuse Cohort
-- **Dataset Source Reference:** Hao-Xian Chen, et al. (2018). *Genomic landscape of diffuse-type gastric adenocarcinoma*. **Nature Communications**.
-  - **DOI:** [10.1007/s10120-022-01353-2](https://doi.org/10.1007/s10120-022-01353-2)
-  - **PMID:** `36450891`
-- **Therapeutic / Mechanistic Reference:** Yelena Y. Janjigian, et al. (2021). *Nivolumab plus chemotherapy in advanced gastric cancer (CheckMate 649)*. **Nature**.
-  - **DOI:** [10.1038/s41586-021-04161-3](https://doi.org/10.1038/s41586-021-04161-3)
-  - **PMID:** `34912120`
+- **Dataset Source Reference:** Matsumoto C et al. (2025). *Genomic and transcriptomic landscape of carcinogenesis in patients with gastric adenocarcinoma and proximal polyposis of the stomach (GAPPS)*. **Proceedings of the National Academy of Sciences of the United States of America**.
+  - **DOI:** [10.1073/pnas.2427133122](https://doi.org/10.1073/pnas.2427133122)
+  - **PMID:** `41171849`
+- **Therapeutic / Mechanistic Reference:** Janjigian YY et al. (2021). *First-line nivolumab plus chemotherapy versus chemotherapy alone for advanced gastric, gastro-oesophageal junction, and oesophageal adenocarcinoma (CheckMate 649): a randomised, open-label, phase 3 trial*. **Lancet (London, England)**.
+  - **DOI:** [10.1016/S0140-6736(21)00797-2](https://doi.org/10.1016/S0140-6736(21)00797-2)
+  - **PMID:** `34102137`
 
 ---
 

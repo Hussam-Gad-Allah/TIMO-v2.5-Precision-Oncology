@@ -8,12 +8,12 @@
 ### 1. Clinical Data Provenance & Literature Grounding
 
 - **Primary Data Repository:** TCGA-OV CCNE1 Subgroup
-- **Dataset Source Reference:** Gillian E. Konecny, et al. (2016). *CCNE1 copy number is a biomarker for platinum resistance in ovarian cancer*. **Clin Cancer Res**.
-  - **DOI:** [10.1038/s41467-023-39867-7](https://doi.org/10.1038/s41467-023-39867-7)
-  - **PMID:** `37474499`
-- **Therapeutic / Mechanistic Reference:** Robert L. Coleman, et al. (2019). *Ovarian Cancer: Strategies for Overcoming Platinum Resistance*. **Nature Reviews Clinical Oncology**.
-  - **DOI:** [10.1016/S0140-6736(26)00602-1](https://doi.org/10.1016/S0140-6736(26)00602-1)
-  - **PMID:** `41974150`
+- **Dataset Source Reference:** da Costa AABA et al. (2019). *Genomic profiling in ovarian cancer retreated with platinum based chemotherapy presented homologous recombination deficiency and copy number imbalances of CCNE1 and RB1 genes*. **BMC cancer**.
+  - **DOI:** [10.1186/s12885-019-5622-4](https://doi.org/10.1186/s12885-019-5622-4)
+  - **PMID:** `31060523`
+- **Therapeutic / Mechanistic Reference:** Zhu H et al. (2026). *Metabolism-driven chemoresistance in ovarian cancer: molecular mechanisms and emerging therapeutic strategies*. **Journal of ovarian research**.
+  - **DOI:** [10.1186/s13048-026-02255-y](https://doi.org/10.1186/s13048-026-02255-y)
+  - **PMID:** `43099706`
 
 ---
 

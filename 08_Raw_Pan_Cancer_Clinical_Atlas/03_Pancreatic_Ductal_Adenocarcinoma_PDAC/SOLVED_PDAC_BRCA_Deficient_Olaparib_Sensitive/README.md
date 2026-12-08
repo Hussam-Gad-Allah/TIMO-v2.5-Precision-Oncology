@@ -11,9 +11,9 @@
 - **Dataset Source Reference:** Talia Golan, et al. (2019). *Maintenance Olaparib for Germline BRCA-Mutated Metastatic Pancreatic Cancer*. **NEJM**.
   - **DOI:** [10.1056/NEJMoa1903387](https://doi.org/10.1056/NEJMoa1903387)
   - **PMID:** `31157963`
-- **Therapeutic / Mechanistic Reference:** Andrew V. Biankin, et al. (2012). *Synthetic Lethality in BRCA-Deficient Pancreatic Adenocarcinoma*. **Nature**.
-  - **DOI:** [10.1038/nature11547](https://doi.org/10.1038/nature11547)
-  - **PMID:** `23103869`
+- **Therapeutic / Mechanistic Reference:** Golan T et al. (2019). *Maintenance Olaparib for Metastatic Pancreatic Cancer. Reply*. **The New England journal of medicine**.
+  - **DOI:** [10.1056/NEJMc1911185](https://doi.org/10.1056/NEJMc1911185)
+  - **PMID:** `31597029`
 
 ---
 
